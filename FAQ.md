@@ -35,10 +35,21 @@ have hot reload (BepInEx). In the room, their name says "stage missing". Everyon
 - You need **hot reload** (BepInEx) turned on in **Mods**.
 - If you're in someone else's room, you see that room's scenarios; yours come back when you leave.
 
-### My avatar looks cropped, or like a bubble
+### My avatar looks cropped, like a bubble, or with gaps
 
-Avatars imported with older versions of the launcher were cut into a circle. Remove it and add it again:
-now the image takes the shape of the frame you pick.
+Update the launcher: the avatar now fills the frame you pick with no gaps, and it's prepared again at the
+start of every session, so there's no need to add it again.
+
+### How do I leave a match without closing the game?
+
+If you're the only person in the room (against AIs or in training), open the match settings (the wrench,
+top right) and press **"Surrender"**. It counts as a loss. With more people, the game only lets Moriarty
+surrender, from turn 4.
+
+### As Irene, how do I tell the AI Moriarty what to do?
+
+With the stamp "Here is your villain!" on a character, then the "Move" ping on the floor. Step by step in
+**[Revival features](https://github.com/Amras95/crimesight-revival/wiki/Revival-features#solo-helpers-for-irene-and-watson)**.
 
 ### Can I play with a controller?
 

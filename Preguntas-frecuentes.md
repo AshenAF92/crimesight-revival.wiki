@@ -37,10 +37,21 @@ escenario.
 - Necesitas la **recarga en caliente** (BepInEx) activada en **Mods**.
 - Si estás en la sala de otra persona, ves los escenarios de esa sala; los tuyos vuelven al salir.
 
-### Mi avatar se ve recortado o como una burbuja
+### Mi avatar se ve recortado, como una burbuja o con huecos
 
-Los avatares importados con versiones antiguas del lanzador se recortaban en círculo. Quítalo y vuelve a
-añadirlo: ahora la imagen toma la forma del marco que elijas.
+Actualiza el lanzador: ahora el avatar llena el marco que elijas, sin huecos, y se prepara de nuevo al
+empezar cada sesión, así que no hace falta volver a añadirlo.
+
+### ¿Cómo salgo de una partida sin cerrar el juego?
+
+Si eres la única persona de la sala (contra IAs o en el entrenamiento), abre los ajustes de la partida
+(la llave inglesa, arriba a la derecha) y pulsa **«Rendirse»**. Cuenta como derrota. Con más personas, el
+juego solo deja rendirse a Moriarty a partir del turno 4.
+
+### Siendo Irene, ¿cómo le digo a Moriarty IA qué hacer?
+
+Con el sticker «¡Aquí tienes a tu asesino!» sobre un personaje y luego el indicador «Moverse» en el suelo.
+Paso a paso en **[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival#ayudas-en-solitario-para-irene-y-watson)**.
 
 ### ¿Puedo jugar con mando?
 

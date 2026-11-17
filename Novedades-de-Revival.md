@@ -32,31 +32,51 @@ Necesita la recarga en caliente (BepInEx).
   hace tu compañero.
 - Si les dices que un personaje lo llevas tú («Yo controlaré a…»), lo dejan en paz y te contestan
   **«Entendido»**. Además, una orden tuya nunca la pisa la IA de tu propio bando.
-- **Contestan a tus stickers** con otro al azar, para que no parezca que juegas solo.
+- **Contestan a tus stickers** con el mismo («Hola» → «Hola»), para que no parezca que juegas solo. Si el
+  tuyo es de pago o de un mod, contestan con uno gratuito al azar.
 
 ## Ayudas en solitario para Irene y Watson
 
 Irene y Watson solo mueven a un personaje, así que en solitario dependes mucho de tu compañero IA. Cuando
 eres la única persona de la sala:
 
-- **Tu compañero IA juega en Difícil**, aunque la sala esté en Normal. Los rivales siguen en el nivel que
-  elijas.
+- **Tu compañero IA juega en Difícil**, aunque la sala esté en Normal (en la partida sale como
+  «(Difícil)»). Los rivales siguen en el nivel que elijas.
 - **Con Irene, das instrucciones a Moriarty:**
-  1. Pon **«¡Aquí tienes a tu asesino!»** sobre un personaje: Moriarty lo moverá este turno.
-  2. Después pon un indicador tuyo en el **suelo** («Moverse») donde quieras que vaya.
-  3. Puedes hacerlo con **dos personajes por turno** mientras tú controlas el tuyo.
-  4. Si eliges al **asesino armado** y lo mandas a la casilla de la víctima, **Moriarty ataca**.
+  1. Pon el **sticker** de Irene **«¡Aquí tienes a tu asesino!»** sobre un personaje. Moriarty lo moverá
+     este turno y te contesta «Entendido». Si el sticker no cae justo encima, cuenta el personaje más
+     cercano.
+  2. Justo después, pon el indicador de Irene **«Moverse»** en el **suelo**, donde quieras que vaya. Si no
+     pones ninguno, Moriarty lo mueve a su manera.
+  3. Puedes hacerlo con **dos personajes por turno** (sticker y «Moverse» para cada uno) mientras tú
+     controlas el tuyo.
+  4. **Para matar:** sticker sobre el **asesino** y «Moverse» en la **casilla de la víctima**. Si lleva arma
+     y llega este turno, **ataca**. Comprueba antes que no hay testigos: Moriarty hace lo que le pides
+     aunque los haya.
+  5. Si no le das órdenes, Moriarty juega solo y **ataca por su cuenta** cuando puede hacerlo sin que le
+     vean.
+  6. **«Yo controlaré a…»** sobre un personaje: Moriarty no lo toca este turno.
 - **Con Watson, guías a Sherlock:** pon **«Sospecho que es el asesino»** sobre alguien y Sherlock apartará
   de él a quien esté en su habitación, turno tras turno. Con **«No creo que sea el asesino»** sobre el
   mismo personaje, lo olvida.
 
 En partidas con más personas no cambia nada: ahí tu compañero eres tú… o tu amigo.
 
+## Salir de una partida y entrenamiento
+
+- **Rendirse para salir:** si eres la única persona de la sala (contra IAs o en el entrenamiento), en los
+  ajustes de la partida (la llave inglesa, arriba a la derecha) siempre tienes el botón **«Rendirse»**, con
+  cualquier papel y desde el primer turno. Te lleva a los resultados y de vuelta a la sala; cuenta como
+  derrota. Con más personas sigue como en el original: solo Moriarty y a partir del turno 4.
+- **Entrenamiento en solitario** (menú del juego): funciona, y Moriarty mueve al asesino y mata como en el
+  original, aunque no esté en la lista de jugadores.
+
 ## Mods: stickers y avatares
 
 - Añade **tus propios stickers y avatares** desde el lanzador (Mods), a partir de cualquier imagen. Una
   lámina con varios stickers se separa sola y se les quita el fondo.
-- Los avatares hechos con una foto **toman la forma del marco** que elijas en el juego.
+- Los avatares hechos con una foto **llenan el marco** que elijas en el juego, sin huecos: si la imagen se
+  corta por un lado, se continúa hasta el borde sin deformar la cara.
 - Se **comparten con la sala**: quien se une se descarga los del anfitrión, y tú puedes ofrecer los tuyos.
 - Nunca tocan los stickers ni avatares originales, tampoco los de pago.
 - Con la **recarga en caliente** (BepInEx, opcional) los cambios se ven sin reiniciar el juego.
