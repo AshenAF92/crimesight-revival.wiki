@@ -42,6 +42,11 @@ escenario.
 Los avatares importados con versiones antiguas del lanzador se recortaban en círculo. Quítalo y vuelve a
 añadirlo: ahora la imagen toma la forma del marco que elijas.
 
+### ¿Puedo jugar con mando?
+
+Sí, con la recarga en caliente (BepInEx) activada. Los botones y lo que necesitas según tu mando están en
+[Controles](https://github.com/Amras95/crimesight-revival/wiki/Mando).
+
 ### ¿Puedo jugar en Linux o Steam Deck?
 
 Sí, en pruebas. Descarga `CrimeSightRevival-linux` y sigue los pasos del

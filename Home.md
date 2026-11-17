@@ -13,7 +13,7 @@ cada papel, los peligros de la mansión y lo que Revival añade al juego origina
 
 1. **[Cómo se juega](https://github.com/Amras95/crimesight-revival/wiki/C%C3%B3mo-se-juega)**: el objetivo, los turnos y las reglas del asesinato. Si solo lees una
    página, que sea esta.
-2. **[Controles](https://github.com/Amras95/crimesight-revival/wiki/Controles)**: cámara, órdenes, iconos y atajos de teclado.
+2. **[Controles](https://github.com/Amras95/crimesight-revival/wiki/Controles)**: cámara, órdenes, iconos y atajos de teclado. ¿Con mando? **[Jugar con mando](https://github.com/Amras95/crimesight-revival/wiki/Mando)**.
 3. **[Papeles](https://github.com/Amras95/crimesight-revival/wiki/Papeles)**: Sherlock, Moriarty, Irene y Watson, y qué puede hacer cada uno.
 
 ## El resto de la guía

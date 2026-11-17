@@ -17,6 +17,13 @@ lanzador te la enseña antes de actualizar.
 - **En tu idioma:** los 11 idiomas del juego.
 - **Windows y Linux / Steam Deck** (este último, en pruebas).
 
+## Jugar con mando
+
+Revival añade controles con mando (Xbox, PlayStation, Switch, Steam Deck…): el stick izquierdo mueve el
+cursor, A y B hacen clic, la cámara va con el stick derecho, los bumpers y los gatillos, y Start finaliza el
+turno. Todos los botones, en [Controles](https://github.com/Amras95/crimesight-revival/wiki/Mando).
+Necesita la recarga en caliente (BepInEx).
+
 ## IA para todos los papeles
 
 - Sherlock, Moriarty, Irene y Watson pueden ser IA, con tres dificultades. En la sala, expulsar a una IA

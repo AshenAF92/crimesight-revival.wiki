@@ -40,6 +40,11 @@ have hot reload (BepInEx). In the room, their name says "stage missing". Everyon
 Avatars imported with older versions of the launcher were cut into a circle. Remove it and add it again:
 now the image takes the shape of the frame you pick.
 
+### Can I play with a controller?
+
+Yes, with hot reload (BepInEx) turned on. The buttons, and what you need for your controller, are in
+[Controls](https://github.com/Amras95/crimesight-revival/wiki/Controller).
+
 ### Can I play on Linux or Steam Deck?
 
 Yes, still being tested. Download `CrimeSightRevival-linux` and follow the steps in the

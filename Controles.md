@@ -44,6 +44,12 @@ Durante la partida, la barra de abajo te recuerda los principales.
 Los indicadores puestos sobre un personaje dicen algo de él («Moveré a…», «Sospecho que es el asesino»…).
 Puestos en el suelo o en un mueble, señalan ese sitio. Más en **[Comunicación](https://github.com/Amras95/crimesight-revival/wiki/Comunicaci%C3%B3n)**.
 
+## Con mando
+
+También se puede jugar con mando (Xbox, PlayStation, Switch, Steam Deck…): el stick izquierdo mueve el
+cursor, **A / ✕** hace clic y **Start / Options** finaliza el turno. Cómo configurarlo en Steam, todos los
+botones y la vibración, en **[Jugar con mando](https://github.com/Amras95/crimesight-revival/wiki/Mando)**.
+
 ## Fuera de la partida
 
 - **Ajustes del sistema → Ajustes de comunicación:** el avatar de cursor (marco, icono y color) que ven

@@ -44,6 +44,12 @@ match, the bar at the bottom reminds you of the main ones.
 Pings placed on a character say something about them ("I'll move…", "I suspect they are the villain"…).
 Placed on the floor or on furniture, they point at that spot. More in **[Communication](https://github.com/Amras95/crimesight-revival/wiki/Communication)**.
 
+## With a controller
+
+You can also play with a controller (Xbox, PlayStation, Switch, Steam Deck…): the left stick moves the
+cursor, **A / ✕** clicks and **Start / Options** commits your turn. How to set it up in Steam, every button
+and the rumble are in **[Playing with a controller](https://github.com/Amras95/crimesight-revival/wiki/Controller)**.
+
 ## Outside a match
 
 - **System Settings → Communication Settings:** the cursor avatar (frame, icon and colour) other players

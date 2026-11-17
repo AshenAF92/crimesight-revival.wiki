@@ -13,7 +13,7 @@ mansion's hazards and what Revival adds to the original game.
 
 1. **[How to play](https://github.com/Amras95/crimesight-revival/wiki/How-to-play)**: the goal, the turns and the murder rules. If you only read one page,
    make it this one.
-2. **[Controls](https://github.com/Amras95/crimesight-revival/wiki/Controls)**: camera, orders, pings and keyboard shortcuts.
+2. **[Controls](https://github.com/Amras95/crimesight-revival/wiki/Controls)**: camera, orders, pings and keyboard shortcuts. Using a controller? **[Playing with a controller](https://github.com/Amras95/crimesight-revival/wiki/Controller)**.
 3. **[Roles](https://github.com/Amras95/crimesight-revival/wiki/Roles)**: Sherlock, Moriarty, Irene and Watson, and what each can do.
 
 ## The rest of the guide

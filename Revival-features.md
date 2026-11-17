@@ -17,6 +17,13 @@ launcher shows it to you before updating.
 - **In your language:** all 11 of the game's languages.
 - **Windows and Linux / Steam Deck** (the latter still being tested).
 
+## Playing with a controller
+
+Revival adds controller support (Xbox, PlayStation, Switch, Steam Deck…): the left stick moves the cursor,
+A and B click, the camera uses the right stick, the bumpers and the triggers, and Start commits your turn.
+Every button is listed in [Controls](https://github.com/Amras95/crimesight-revival/wiki/Controller).
+Needs hot reload (BepInEx).
+
 ## AI for every role
 
 - Sherlock, Moriarty, Irene and Watson can all be AI, with three difficulties. In the room, kicking an AI
