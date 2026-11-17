@@ -1,0 +1,57 @@
+# FAQ
+
+[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home-EN) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Preguntas-frecuentes)
+
+### Do I need to buy anything?
+
+Only to own **CRIMESIGHT on Steam**. Revival is free and doesn't include any game files: it uses your own
+copy. Steam has to be running with your account.
+
+### Windows says "Windows protected your PC" when I open the launcher
+
+Click **More info → Run anyway**. It happens with any new program that doesn't carry a paid signature.
+
+### My friend can't join my match
+
+As the host, your router has to let port **18080 (TCP)** through. The launcher tries to open it by itself;
+if it can't, open it by hand in your router or use a free private network such as **Radmin VPN**,
+**Tailscale** or **ZeroTier**. Details are in the
+[README](https://github.com/Amras95/crimesight-revival/blob/main/README.en.md).
+
+### Do I lose my progress if I reinstall the game?
+
+No. It's saved in `%APPDATA%\CrimeSightRevival`, outside the game folder. With **Your progress** in the
+launcher you can export it or back it up automatically to the cloud.
+
+### I picked a custom scenario and a different one was played
+
+That happens when someone in the room didn't have it when the match started, usually because they don't
+have hot reload (BepInEx). In the room, their name says "stage missing". Everyone should turn it on in
+**Mods**, or pick another scenario.
+
+### I can't see my scenarios in the game's list
+
+- Check they're **turned on** in the creator (20 at most at once) and have no problems marked in red.
+- You need **hot reload** (BepInEx) turned on in **Mods**.
+- If you're in someone else's room, you see that room's scenarios; yours come back when you leave.
+
+### My avatar looks cropped, or like a bubble
+
+Avatars imported with older versions of the launcher were cut into a circle. Remove it and add it again:
+now the image takes the shape of the frame you pick.
+
+### Can I play on Linux or Steam Deck?
+
+Yes, still being tested. Download `CrimeSightRevival-linux` and follow the steps in the
+[README](https://github.com/Amras95/crimesight-revival/blob/main/README.en.md).
+
+### Can I run a server for my community?
+
+Yes, on any computer or VPS with Python. See the server section of the
+[README](https://github.com/Amras95/crimesight-revival/blob/main/README.en.md).
+
+### I found a bug
+
+Open an [issue on GitHub](https://github.com/Amras95/crimesight-revival/issues) explaining what happened,
+on which scenario and with which role. If you can, attach the server log
+(`%APPDATA%\CrimeSightRevival\data\server.log`).
