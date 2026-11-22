@@ -7,8 +7,8 @@
 Los muebles marcados con una luz son **puntos de interés**. Ordena **Buscar** en uno para ver qué hay
 dentro: comida, un arma, medicamentos, notas u otros objetos.
 
-- Moriarty sabe dónde están **todas las armas y toda la comida**. Irene ve toda la comida y Watson la va
-  descubriendo. Sherlock empieza conociendo solo un par de sitios con comida.
+- Moriarty sabe dónde están **todas las armas y toda la comida**. Sherlock e Irene empiezan conociendo solo
+  un par de sitios con comida; Watson también empieza con un par y va descubriendo más.
 - Un mueble ya registrado no vuelve a dar nada.
 
 ## Objetos

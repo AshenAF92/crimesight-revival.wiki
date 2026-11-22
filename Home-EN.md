@@ -20,10 +20,10 @@ mansion's hazards and what Revival adds to the original game.
 
 - **[Hazards and items](https://github.com/Amras95/crimesight-revival/wiki/Hazards-and-items)**: food, weapons, fuse boxes, gas, wild dogs, secret
   passages, traitors…
-- **[Communication](https://github.com/Amras95/crimesight-revival/wiki/Communication)**: pings, stickers, votes and Moriarty's secret channel.
+- **[Communication](https://github.com/Amras95/crimesight-revival/wiki/Communication)**: pings, stamps, votes and Moriarty's secret channel.
 - **[Tips and trivia](https://github.com/Amras95/crimesight-revival/wiki/Tips-and-trivia)**: tricks for each side and details the game doesn't tell you.
-- **[Revival features](https://github.com/Amras95/crimesight-revival/wiki/Revival-features)**: everything that wasn't in the original game (scenario
-  creator, mods, solo helpers…).
+- **[Revival features](https://github.com/Amras95/crimesight-revival/wiki/Revival-features)**: everything that wasn't in the original game (3D models,
+  new characters, scenario creator, mods, solo helpers…).
 - **[FAQ](https://github.com/Amras95/crimesight-revival/wiki/FAQ)**: common problems and how to solve them.
 
 ## In one sentence

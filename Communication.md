@@ -2,7 +2,7 @@
 
 [← Home](https://github.com/Amras95/crimesight-revival/wiki/Home-EN) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Comunicaci%C3%B3n)
 
-CRIMESIGHT has no chat: everything is said with **pings** and **stamps** (stickers). Open the menu with
+CRIMESIGHT has no chat: everything is said with **pings** and **stamps**. Open the menu with
 **Ctrl** or by **right-clicking** a character.
 
 ## Pings

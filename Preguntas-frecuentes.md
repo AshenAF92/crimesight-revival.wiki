@@ -69,6 +69,19 @@ Sí, en cualquier ordenador o VPS con Python. Mira
 [Montar un servidor](https://github.com/Amras95/crimesight-revival#montar-un-servidor-por-ejemplo-en-un-vps)
 en el README.
 
+### Mi modelo 3D o mi personaje nuevo no aparece
+
+- Comprueba que la **recarga en caliente** (BepInEx) está activada en **Mods → General**.
+- Si el juego está abierto, pulsa **Recargar** en la ventana de Mods después de añadir un modelo o de
+  volver a exportarlo.
+- Si el modelo se ve mal, `BepInEx\LogOutput.log` (en la carpeta del juego) tiene líneas que empiezan por
+  `[Modelos]` que dicen qué huesos se han reconocido.
+
+### ¿Cómo elijo qué personajes pueden salir?
+
+Si eres el anfitrión, pulsa **Selección de personajes** en la sala de espera del juego y marca quién puede
+salir (mínimo 6). En cada partida salen 6 de los marcados, al azar.
+
 ### He encontrado un fallo
 
 Abre una [incidencia en GitHub](https://github.com/Amras95/crimesight-revival/issues) contando qué pasó, en

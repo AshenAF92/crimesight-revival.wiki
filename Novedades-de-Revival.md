@@ -26,14 +26,18 @@ Necesita la recarga en caliente (BepInEx).
 
 ## IA para todos los papeles
 
-- Sherlock, Moriarty, Irene y Watson pueden ser IA, con tres dificultades. En la sala, expulsar a una IA
-  cambia su dificultad (Normal → Difícil → Fácil → hueco libre).
+- Sherlock, Moriarty, Irene y Watson pueden ser IA, con cinco dificultades: Fácil, Normal, Difícil, Experto
+  y Pesadilla. En la sala, expulsar a una IA abre una ventana en la que eliges su dificultad (con una frase
+  que explica cada una), la aplicas a todas las IA a la vez o dejas el hueco libre.
 - Las IA de tu bando **te avisan con un indicador** de qué personajes van a mover cada turno, así sabes qué
   hace tu compañero.
 - Si les dices que un personaje lo llevas tú («Yo controlaré a…»), lo dejan en paz y te contestan
   **«Entendido»**. Además, una orden tuya nunca la pisa la IA de tu propio bando.
-- **Contestan a tus stickers** con el mismo («Hola» → «Hola»), para que no parezca que juegas solo. Si el
-  tuyo es de pago o de un mod, contestan con uno gratuito al azar.
+- **A menudo contestan a tus stickers** con uno que pega («Hola» → «Hola»), para que no parezca que juegas
+  solo. Siempre contestan con un sticker gratuito, también a los de pago. Con los tuyos propios, se guían
+  por lo que hayas elegido en **Equivale a…** en el lanzador, y no contestan si está vacío.
+- **Watson IA señala cada sitio nuevo con comida** que descubre, justo encima y con las propias frases de
+  Watson.
 
 ## Ayudas en solitario para Irene y Watson
 
@@ -79,7 +83,44 @@ En partidas con más personas no cambia nada: ahí tu compañero eres tú… o t
   corta por un lado, se continúa hasta el borde sin deformar la cara.
 - Se **comparten con la sala**: quien se une se descarga los del anfitrión, y tú puedes ofrecer los tuyos.
 - Nunca tocan los stickers ni avatares originales, tampoco los de pago.
-- Con la **recarga en caliente** (BepInEx, opcional) los cambios se ven sin reiniciar el juego.
+- Con la **recarga en caliente** (BepInEx, activada por defecto) los cambios se ven sin reiniciar el juego.
+
+## Modelos 3D
+
+- Pon a los personajes **tus propios modelos 3D** desde el lanzador (**Mods → Modelos**): archivos `.fbx` o
+  `.glb`, o una carpeta con un modelo y sus texturas. Los modelos humanoides (Mixamo, VRChat/Unity, VRoid,
+  Blender, DAZ, MMD…) se ajustan solos, y en ellos se ven las animaciones del juego.
+- **Tus propias animaciones:** sustituye el reposo, el andar o el correr de cualquier personaje por una
+  animación (por ejemplo de Mixamo), en los modelos del juego o en los tuyos.
+- Se **comparten con la sala**: en tu sala todos ven tus modelos, y si entras en la sala de otro, los tuyos
+  se le ofrecen al anfitrión.
+- Necesita la recarga en caliente (BepInEx).
+
+## Personajes nuevos y Selección de personajes
+
+- Un modelo también puede ser un **personaje nuevo** que entra en el sorteo de cada partida en vez de
+  sustituir siempre a alguien: en cada partida salen 6 de los personajes activados, y los originales y los
+  nuevos tienen la misma probabilidad.
+- Ponle un nombre, un retrato, sus propias frases y animaciones. Sin nombre o sin frases, usa los del
+  personaje cuyo sitio ocupa; sin retrato, se hace uno a partir de su modelo; sin animaciones, se mueve
+  como el personaje elegido en **Animaciones de**. Siempre juega como el personaje cuyo sitio ocupa.
+- El botón **Selección de personajes** de la sala de espera enseña a todos los personajes con su retrato y
+  su modelo 3D girando. El anfitrión marca quién puede salir (mínimo 6); los demás pueden verlo, pero no
+  cambiarlo.
+- Los personajes de tipo **Traidor** todavía no salen en las partidas.
+- Necesita la recarga en caliente (BepInEx).
+
+## Cursor propio
+
+Convierte cualquier imagen en tu cursor del ratón en **Mods → Cursor propio**, y elige su punto de clic.
+Solo lo ves tú. Necesita la recarga en caliente (BepInEx).
+
+## Dentro del juego
+
+- **Guía Revival:** un botón en el menú Jugar, junto a Tutorial, que explica lo que añade Revival, con los
+  botones de tu mando si usas uno.
+- **Créditos Revival:** un botón en la ventana de Opciones, debajo de Títulos de crédito.
+- **Lista de jugadores:** Sherlock ve el icono de Watson junto a su nombre, y Watson ve el de Sherlock.
 
 ## Creador de escenarios
 
@@ -102,7 +143,7 @@ como uno nuevo:
 
 - **Watson descubre comida** cada turno, como en el original. La habilidad dependía del servidor oficial;
   Revival la ha vuelto a activar.
-- **Irene ve toda la comida** desde el principio.
+- **Irene conoce un par de sitios con comida** desde el principio, como Sherlock.
 - **Arreglos:** la niebla y la navegación de los personajes en escenarios personalizados, y un fallo del
   propio juego que a veces dejaba al asesino andando sin fin y colgaba el turno.
 - **Logros de Steam:** se siguen consiguiendo.

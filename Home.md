@@ -23,8 +23,8 @@ cada papel, los peligros de la mansión y lo que Revival añade al juego origina
 - **[Comunicación](https://github.com/Amras95/crimesight-revival/wiki/Comunicaci%C3%B3n)**: indicadores, stickers, votos y el canal secreto del equipo de Moriarty.
 - **[Consejos y curiosidades](https://github.com/Amras95/crimesight-revival/wiki/Consejos-y-curiosidades)**: trucos para cada bando y detalles que el juego
   no cuenta.
-- **[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival)**: todo lo que no estaba en el juego original (creador
-  de escenarios, mods, ayudas en solitario…).
+- **[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival)**: todo lo que no estaba en el juego original (modelos 3D,
+  personajes nuevos, creador de escenarios, mods, ayudas en solitario…).
 - **[Preguntas frecuentes](https://github.com/Amras95/crimesight-revival/wiki/Preguntas-frecuentes)**: problemas habituales y cómo resolverlos.
 
 ## En una frase

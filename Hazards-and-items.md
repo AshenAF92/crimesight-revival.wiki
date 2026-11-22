@@ -7,8 +7,8 @@
 Furniture marked with a light is a **point of interest**. Order **Search** on one to see what's inside:
 food, a weapon, medicine, notes or other items.
 
-- Moriarty knows where **every weapon and all the food** are. Irene sees all the food and Watson keeps
-  finding more. Sherlock starts out knowing only a couple of spots with food.
+- Moriarty knows where **every weapon and all the food** are. Sherlock and Irene start out knowing only a
+  couple of spots with food; Watson starts with a couple too and keeps finding more.
 - Furniture that has already been searched won't give anything else.
 
 ## Items

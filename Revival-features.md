@@ -26,14 +26,17 @@ Needs hot reload (BepInEx).
 
 ## AI for every role
 
-- Sherlock, Moriarty, Irene and Watson can all be AI, with three difficulties. In the room, kicking an AI
-  changes its difficulty (Normal → Hard → Easy → empty seat).
+- Sherlock, Moriarty, Irene and Watson can all be AI, with five difficulties: Easy, Normal, Hard, Expert
+  and Nightmare. In the room, kicking an AI opens a window where you choose its difficulty (with a line
+  explaining each one), apply it to every AI at once, or free the seat.
 - The AI on your side **pings** which characters it's going to move each turn, so you know what your
   teammate is doing.
 - If you tell them you're taking a character ("I'll command…"), they leave it alone and answer
   **"Understood"**. And an order of yours is never overridden by an AI on your own side.
-- **They answer your stamps** with the same one ("Hello" → "Hello"), so it doesn't feel like you're playing
-  alone. If yours is a paid or modded one, they answer with a random free one.
+- **They often reply to your stamps** with one that fits ("Hello" → "Hello"), so it doesn't feel like you're
+  playing alone. They always reply with a free stamp, also to paid ones. For your own stamps, they go by the
+  **Counts as…** you chose for each one in the launcher, and don't reply if it's empty.
+- **An AI Watson pings each new food spot** it finds, right on top of it and with Watson's own lines.
 
 ## Solo helpers for Irene and Watson
 
@@ -78,7 +81,43 @@ Nothing changes in matches with more people: there, your teammate is you… or y
   one side, it's continued to the edge without distorting the face.
 - They're **shared with the room**: whoever joins downloads the host's, and you can offer yours.
 - They never touch the original stamps or avatars, including the paid ones.
-- With **hot reload** (BepInEx, optional) changes show up without restarting the game.
+- With **hot reload** (BepInEx, on by default) changes show up without restarting the game.
+
+## 3D models
+
+- Give the characters **your own 3D models** from the launcher (**Mods → Models**): `.fbx` or `.glb` files,
+  or a folder with a model and its textures. Humanoid models (Mixamo, VRChat/Unity, VRoid, Blender, DAZ,
+  MMD…) are fitted automatically, and the game's animations play on them.
+- **Your own animations:** replace any character's idle, walk or run with an animation (for example from
+  Mixamo), on the game's models or yours.
+- They're **shared with the room**: everyone in your room sees your models, and if you join someone else's
+  room, yours are offered to the host.
+- Needs hot reload (BepInEx).
+
+## New characters and Character Selection
+
+- A model can also be a **new character** that joins the draw of every match instead of always replacing
+  someone: each match picks 6 of the enabled characters, and original and new ones have the same chance.
+- Give it a name, a portrait, its own lines and animations. Without a name or lines, it uses those of the
+  character whose place it takes; without a portrait, one is made from its model; without animations, it
+  moves like the character chosen in **Animations of**. It always plays like the character whose place it
+  takes.
+- The **Character Selection** button in the waiting room shows every character with their portrait and
+  spinning 3D model. The host ticks who can appear (at least 6); the others can look but can't change it.
+- Characters of the **Traitor** type don't appear in matches yet.
+- Needs hot reload (BepInEx).
+
+## Custom cursor
+
+Turn any image into your mouse cursor in **Mods → Custom cursor**, and choose its click point. Only you see
+it. Needs hot reload (BepInEx).
+
+## In the game
+
+- **Revival Guide:** a button in the Play menu, next to Tutorial, that explains what Revival adds, with
+  your controller's buttons if you use one.
+- **Revival Credits:** a button in the Options window, under Staff Credits.
+- **Player list:** Sherlock sees Watson's icon next to his name, and Watson sees Sherlock's.
 
 ## Scenario creator
 
@@ -101,7 +140,7 @@ one:
 
 - **Watson finds food** every turn, like in the original. The ability relied on the official server;
   Revival has turned it back on.
-- **Irene sees all the food** from the start.
+- **Irene knows a couple of food spots** from the start, like Sherlock.
 - **Fixes:** the fog and character navigation in custom scenarios, and a bug in the game itself that
   sometimes left the killer walking endlessly and froze the turn.
 - **Steam achievements:** you still earn them.

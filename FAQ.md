@@ -66,6 +66,18 @@ Yes, still being tested. Download `CrimeSightRevival-linux` and follow the steps
 Yes, on any computer or VPS with Python. See the server section of the
 [README](https://github.com/Amras95/crimesight-revival/blob/main/README.en.md).
 
+### My 3D model or new character doesn't show up
+
+- Check that **hot reload** (BepInEx) is turned on in **Mods → General**.
+- If the game is open, press **Reload** in the Mods window after adding a model or exporting it again.
+- If the model looks wrong, `BepInEx\LogOutput.log` (in the game folder) has lines starting with
+  `[Modelos]` that say which bones were recognised.
+
+### How do I choose which characters can appear?
+
+As the host, press **Character Selection** in the game's waiting room and tick who can appear (at least 6).
+Each match picks 6 of the ticked ones at random.
+
 ### I found a bug
 
 Open an [issue on GitHub](https://github.com/Amras95/crimesight-revival/issues) explaining what happened,

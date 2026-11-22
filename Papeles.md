@@ -39,7 +39,7 @@ Watson; los huecos sin persona los ocupa la IA.
 - **Órdenes:** 1 personaje por turno.
 - **Su habilidad:** si Irene y Sherlock dan órdenes al mismo personaje, gana Irene **sin que Sherlock lo
   note**. Para el resto de jugadores, Irene parece un investigador más.
-- **Ve dónde está toda la comida** (la marca con una luz verde).
+- **Conoce un par de sitios con comida**, como Sherlock (los marca con una luz verde).
 - **No puede:** dar la orden Atacar, romper cajas de fusibles ni controlar al objetivo.
 - **Comunicación secreta:** sus indicadores y stickers marcados como **Equipo Moriarty** solo los ve
   Moriarty (por ejemplo «¡Aquí tienes a tu asesino!»).
@@ -56,8 +56,9 @@ Watson; los huecos sin persona los ocupa la IA.
 
 ## Jugar contra la IA
 
-Revival trae IA para los cuatro papeles, con tres dificultades (**Fácil**, **Normal** y **Difícil**).
-En la sala, **expulsar a una IA** cambia su dificultad: Normal → Difícil → Fácil → hueco libre.
+Revival trae IA para los cuatro papeles, con cinco dificultades (**Fácil**, **Normal**, **Difícil**,
+**Experto** y **Pesadilla**). En la sala, **expulsar a una IA** abre una ventana para elegir su dificultad
+o dejar el hueco libre.
 
 Si juegas **en solitario con Irene o Watson**, tu compañero IA juega en Difícil y puedes darle
 instrucciones con tus indicadores. Lo explicamos en **[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival)**.
