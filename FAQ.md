@@ -42,9 +42,12 @@ start of every session, so there's no need to add it again.
 
 ### How do I leave a match without closing the game?
 
-If you're the only person in the room (against AIs or in training), open the match settings (the wrench,
-top right) and press **"Surrender"**. It counts as a loss. With more people, the game only lets Moriarty
-surrender, from turn 4.
+During the command phase, open **"System Settings"** (the wrench, top right) and press **"Forfeit"**. Any
+role can do it from the first turn; it counts as a loss. If another person is on your team, they're asked
+first and have 20 seconds to agree; if they say no or don't answer, the match goes on.
+
+If you simply leave (or close the game) while other people are still playing, you get the loss and an AI
+plays your role until the end.
 
 ### As Irene, how do I tell the AI Moriarty what to do?
 

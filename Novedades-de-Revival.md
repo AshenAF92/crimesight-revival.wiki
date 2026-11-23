@@ -44,8 +44,9 @@ Necesita la recarga en caliente (BepInEx).
 Irene y Watson solo mueven a un personaje, así que en solitario dependes mucho de tu compañero IA. Cuando
 eres la única persona de la sala:
 
-- **Tu compañero IA juega en Difícil**, aunque la sala esté en Normal (en la partida sale como
-  «(Difícil)»). Los rivales siguen en el nivel que elijas.
+- **Tu compañero IA juega en Difícil** (o en Experto si los rivales están en Experto o Pesadilla), aunque
+  la sala esté en Normal; su nivel sale junto a su nombre en la partida. Los rivales siguen en el nivel que
+  elijas.
 - **Con Irene, das instrucciones a Moriarty:**
   1. Pon el **sticker** de Irene **«¡Aquí tienes a tu asesino!»** sobre un personaje. Moriarty lo moverá
      este turno y te contesta «Entendido». Si el sticker no cae justo encima, cuenta el personaje más
@@ -68,10 +69,12 @@ En partidas con más personas no cambia nada: ahí tu compañero eres tú… o t
 
 ## Salir de una partida y entrenamiento
 
-- **Rendirse para salir:** si eres la única persona de la sala (contra IAs o en el entrenamiento), en los
-  ajustes de la partida (la llave inglesa, arriba a la derecha) siempre tienes el botón **«Rendirse»**, con
-  cualquier papel y desde el primer turno. Te lleva a los resultados y de vuelta a la sala; cuenta como
-  derrota. Con más personas sigue como en el original: solo Moriarty y a partir del turno 4.
+- **Rendirse:** en la fase de mando, los **«Ajustes del sistema»** (la llave inglesa, arriba a la derecha)
+  siempre tienen el botón **«Penalización»**, con cualquier papel, desde el primer turno y en cualquier
+  partida. Cuenta como derrota. Si en tu equipo hay otra persona, tiene que aceptar antes (tiene 20
+  segundos para contestar); si dice que no o no contesta, la partida sigue.
+- **Salir a mitad de partida:** te llevas la derrota y, si quedan otras personas, una IA llamada
+  «<tu nombre> (IA)» ocupa tu lugar hasta el final. Si no queda nadie más, cuenta como rendirse.
 - **Entrenamiento en solitario** (menú del juego): funciona, y Moriarty mueve al asesino y mata como en el
   original, aunque no esté en la lista de jugadores.
 
@@ -118,7 +121,7 @@ Solo lo ves tú. Necesita la recarga en caliente (BepInEx).
 ## Dentro del juego
 
 - **Guía Revival:** un botón en el menú Jugar, junto a Tutorial, que explica lo que añade Revival, con los
-  botones de tu mando si usas uno.
+  botones de tu mando si usas uno. Disponible en los 11 idiomas del juego.
 - **Créditos Revival:** un botón en la ventana de Opciones, debajo de Títulos de crédito.
 - **Lista de jugadores:** Sherlock ve el icono de Watson junto a su nombre, y Watson ve el de Sherlock.
 
@@ -144,6 +147,8 @@ como uno nuevo:
 - **Watson descubre comida** cada turno, como en el original. La habilidad dependía del servidor oficial;
   Revival la ha vuelto a activar.
 - **Irene conoce un par de sitios con comida** desde el principio, como Sherlock.
+- **Acusaciones distintas:** si Sherlock y Watson acusan a personajes distintos, solo gana el que acierta;
+  el otro empata.
 - **Arreglos:** la niebla y la navegación de los personajes en escenarios personalizados, y un fallo del
   propio juego que a veces dejaba al asesino andando sin fin y colgaba el turno.
 - **Logros de Steam:** se siguen consiguiendo.

@@ -43,8 +43,9 @@ Needs hot reload (BepInEx).
 Irene and Watson only move one character, so solo you depend a lot on your AI teammate. When you're the
 only person in the room:
 
-- **Your AI teammate plays on Hard**, even if the room is on Normal (in the match it shows as "(Hard)").
-  Your opponents stay on the level you picked.
+- **Your AI teammate plays on Hard** (or Expert if your opponents are on Expert or Nightmare), even if the
+  room is on Normal; its level shows next to its name in the match. Your opponents stay on the level you
+  picked.
 - **As Irene, you give Moriarty instructions:**
   1. Place Irene's **stamp "Here is your villain!"** on a character. Moriarty will move them this turn and
      answers "Understood". If the stamp doesn't land right on top, the nearest character counts.
@@ -66,10 +67,12 @@ Nothing changes in matches with more people: there, your teammate is you… or y
 
 ## Leaving a match and training
 
-- **Surrender to leave:** if you're the only person in the room (against AIs or in training), the match
-  settings (the wrench, top right) always have the **"Surrender"** button, with any role and from the first
-  turn. It takes you to the results and back to the room; it counts as a loss. With more people it stays
-  as in the original: Moriarty only, from turn 4.
+- **Forfeit:** in the command phase, **"System Settings"** (the wrench, top right) always has the
+  **"Forfeit"** button, with any role, from the first turn and in every match. It counts as a loss. If
+  another person is on your team, they must agree first (they have 20 seconds to answer); if they say no
+  or don't answer, the match goes on.
+- **Leaving mid-match:** you get the loss and, if other people are still playing, an AI named
+  "<your name> (AI)" takes your place until the end. If no one else is left, it counts as forfeiting.
 - **Solo training** (game menu): it works, and Moriarty moves the killer and kills like in the original,
   even though it isn't in the player list.
 
@@ -115,19 +118,19 @@ it. Needs hot reload (BepInEx).
 ## In the game
 
 - **Revival Guide:** a button in the Play menu, next to Tutorial, that explains what Revival adds, with
-  your controller's buttons if you use one.
+  your controller's buttons if you use one. Available in all 11 of the game's languages.
 - **Revival Credits:** a button in the Options window, under Staff Credits.
 - **Player list:** Sherlock sees Watson's icon next to his name, and Watson sees Sherlock's.
 
-## Scenario creator
+## Scenario Creator
 
-In **Mods → Scenario creator** you rearrange the rooms of one of the game's scenarios and save it as a new
+In **Mods → Scenario Creator** you rearrange the rooms of one of the game's scenarios and save it as a new
 one:
 
 - Move, rotate, remove or repeat rooms; swap doors for furniture or secret passages; choose which windows
   the dogs come in through, where the gas is and where the characters start. The creator warns you about
   anything that would make the scenario unplayable.
-- **Quick test:** see it in the game in the "Test scenario (CSR)" slot without saving it.
+- **Quick test:** see it in the game in the "Test Stage (CSR)" slot without saving it.
 - Each saved scenario shows up in the **game's scenario list** with its name, and its name appears in the
   case title when the match starts. The originals are never changed.
 - Up to **20 turned on** at once; the ones turned off keep their design.
@@ -141,6 +144,8 @@ one:
 - **Watson finds food** every turn, like in the original. The ability relied on the official server;
   Revival has turned it back on.
 - **Irene knows a couple of food spots** from the start, like Sherlock.
+- **Different accusations:** if Sherlock and Watson accuse different characters, only the one who is right
+  wins; the other gets a draw.
 - **Fixes:** the fog and character navigation in custom scenarios, and a bug in the game itself that
   sometimes left the killer walking endlessly and froze the turn.
 - **Steam achievements:** you still earn them.

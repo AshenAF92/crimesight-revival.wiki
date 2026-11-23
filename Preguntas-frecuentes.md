@@ -44,9 +44,13 @@ empezar cada sesión, así que no hace falta volver a añadirlo.
 
 ### ¿Cómo salgo de una partida sin cerrar el juego?
 
-Si eres la única persona de la sala (contra IAs o en el entrenamiento), abre los ajustes de la partida
-(la llave inglesa, arriba a la derecha) y pulsa **«Rendirse»**. Cuenta como derrota. Con más personas, el
-juego solo deja rendirse a Moriarty a partir del turno 4.
+En la fase de mando, abre los **«Ajustes del sistema»** (la llave inglesa, arriba a la derecha) y pulsa
+**«Penalización»**. Puedes hacerlo con cualquier papel desde el primer turno; cuenta como derrota. Si en tu
+equipo hay otra persona, se le pregunta primero y tiene 20 segundos para aceptar; si dice que no o no
+contesta, la partida sigue.
+
+Si simplemente te vas (o cierras el juego) mientras otras personas siguen jugando, te llevas la derrota y
+una IA lleva tu papel hasta el final.
 
 ### Siendo Irene, ¿cómo le digo a Moriarty IA qué hacer?
 
