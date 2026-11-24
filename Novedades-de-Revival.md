@@ -123,7 +123,9 @@ Solo lo ves tú. Necesita la recarga en caliente (BepInEx).
 - **Guía Revival:** un botón en el menú Jugar, junto a Tutorial, que explica lo que añade Revival, con los
   botones de tu mando si usas uno. Disponible en los 11 idiomas del juego.
 - **Créditos Revival:** un botón en la ventana de Opciones, debajo de Títulos de crédito.
-- **Lista de jugadores:** Sherlock ve el icono de Watson junto a su nombre, y Watson ve el de Sherlock.
+- **Lista de jugadores:** si el anfitrión activa **Revelar compañero (equipo detective)** en los Ajustes del
+  juego de la sala (desactivado por defecto, como en el juego original), Sherlock ve el icono de Watson junto a
+  su nombre, y Watson ve el de Sherlock.
 
 ## Creador de escenarios
 

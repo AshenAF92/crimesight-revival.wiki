@@ -120,7 +120,8 @@ it. Needs hot reload (BepInEx).
 - **Revival Guide:** a button in the Play menu, next to Tutorial, that explains what Revival adds, with
   your controller's buttons if you use one. Available in all 11 of the game's languages.
 - **Revival Credits:** a button in the Options window, under Staff Credits.
-- **Player list:** Sherlock sees Watson's icon next to his name, and Watson sees Sherlock's.
+- **Player list:** if the host turns on **Reveal Partner (Detective Team)** in the Match Settings (off by
+  default, as in the original game), Sherlock sees Watson's icon next to his name, and Watson sees Sherlock's.
 
 ## Scenario Creator
 
