@@ -1,6 +1,6 @@
 # Cómo se juega
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home) · [English](https://github.com/Amras95/crimesight-revival/wiki/How-to-play)
+[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/How-to-play)
 
 CRIMESIGHT transcurre en **V221B**, una simulación de una mansión aislada por una tormenta de nieve. Dentro
 hay seis personajes (Agatha, Berkeley, Catherine, Dorothy, Ellery y Freeman). Ninguno de ellos es tuyo:

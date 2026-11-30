@@ -1,6 +1,6 @@
 # Roles
 
-[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home-EN) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Papeles)
+[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Papeles)
 
 There are four roles, two per side. When you create a room you choose how many players there are and
 whether there will be an Irene and a Watson; empty seats are filled by the AI.

@@ -1,34 +1,33 @@
 # CRIMESIGHT Revival — Wiki
 
-**Español** · [English](https://github.com/Amras95/crimesight-revival/wiki/Home-EN)
+**English** · [Español](https://github.com/Amras95/crimesight-revival/wiki/Home-ES)
 
-Bienvenido a la guía de CRIMESIGHT Revival. Si hace tiempo que no juegas, o nunca llegaste a jugar mucho
-antes del cierre, aquí tienes todo lo necesario para no sentirte perdido: cómo se juega, los controles,
-cada papel, los peligros de la mansión y lo que Revival añade al juego original.
+Welcome to the CRIMESIGHT Revival guide. If it's been a while since you played, or you never got to play
+much before the shutdown, everything you need is here: how the game works, the controls, each role, the
+mansion's hazards and what Revival adds to the original game.
 
-> CRIMESIGHT Revival es un proyecto de la comunidad, sin relación con KONAMI. Necesitas tener CRIMESIGHT
-> en tu biblioteca de Steam. Para instalar el lanzador, mira el [README](https://github.com/Amras95/crimesight-revival#readme).
+> CRIMESIGHT Revival is a community project, not affiliated with KONAMI. You need to own CRIMESIGHT on
+> Steam. To install the launcher, see the [README](https://github.com/Amras95/crimesight-revival/blob/main/README.en.md).
 
-## Por dónde empezar
+## Where to start
 
-1. **[Cómo se juega](https://github.com/Amras95/crimesight-revival/wiki/C%C3%B3mo-se-juega)**: el objetivo, los turnos y las reglas del asesinato. Si solo lees una
-   página, que sea esta.
-2. **[Controles](https://github.com/Amras95/crimesight-revival/wiki/Controles)**: cámara, órdenes, iconos y atajos de teclado. ¿Con mando? **[Jugar con mando](https://github.com/Amras95/crimesight-revival/wiki/Mando)**.
-3. **[Papeles](https://github.com/Amras95/crimesight-revival/wiki/Papeles)**: Sherlock, Moriarty, Irene y Watson, y qué puede hacer cada uno.
+1. **[How to play](https://github.com/Amras95/crimesight-revival/wiki/How-to-play)**: the goal, the turns and the murder rules. If you only read one page,
+   make it this one.
+2. **[Controls](https://github.com/Amras95/crimesight-revival/wiki/Controls)**: camera, orders, pings and keyboard shortcuts. Using a controller? **[Playing with a controller](https://github.com/Amras95/crimesight-revival/wiki/Controller)**.
+3. **[Roles](https://github.com/Amras95/crimesight-revival/wiki/Roles)**: Sherlock, Moriarty, Irene and Watson, and what each can do.
 
-## El resto de la guía
+## The rest of the guide
 
-- **[Peligros y objetos](https://github.com/Amras95/crimesight-revival/wiki/Peligros-y-objetos)**: comida, armas, cajas de fusibles, gas, perros salvajes,
-  pasadizos, traidores…
-- **[Comunicación](https://github.com/Amras95/crimesight-revival/wiki/Comunicaci%C3%B3n)**: indicadores, stickers, votos y el canal secreto del equipo de Moriarty.
-- **[Consejos y curiosidades](https://github.com/Amras95/crimesight-revival/wiki/Consejos-y-curiosidades)**: trucos para cada bando y detalles que el juego
-  no cuenta.
-- **[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival)**: todo lo que no estaba en el juego original (modelos 3D,
-  personajes nuevos, creador de escenarios, mods, ayudas en solitario…).
-- **[Preguntas frecuentes](https://github.com/Amras95/crimesight-revival/wiki/Preguntas-frecuentes)**: problemas habituales y cómo resolverlos.
+- **[Hazards and items](https://github.com/Amras95/crimesight-revival/wiki/Hazards-and-items)**: food, weapons, fuse boxes, gas, wild dogs, secret
+  passages, traitors…
+- **[Communication](https://github.com/Amras95/crimesight-revival/wiki/Communication)**: pings, stamps, votes and Moriarty's secret channel.
+- **[Tips and trivia](https://github.com/Amras95/crimesight-revival/wiki/Tips-and-trivia)**: tricks for each side and details the game doesn't tell you.
+- **[Revival features](https://github.com/Amras95/crimesight-revival/wiki/Revival-features)**: everything that wasn't in the original game (3D models,
+  new characters, Scenario Creator, mods, solo helpers…).
+- **[FAQ](https://github.com/Amras95/crimesight-revival/wiki/FAQ)**: common problems and how to solve them.
 
-## En una frase
+## In one sentence
 
-Moriarty quiere que un personaje (el **asesino**) mate a otro (el **objetivo**) sin testigos. Sherlock no
-sabe quiénes son, pero puede dar órdenes a los personajes para proteger al objetivo hasta que llegue el
-rescate. Los dos bandos mueven a los mismos personajes, y quien mira con atención descubre quién es quién.
+Moriarty wants one character (the **killer**) to murder another (the **target**) with no witnesses.
+Sherlock doesn't know who they are, but can give orders to the characters to protect the target until
+rescue arrives. Both sides move the same characters, and whoever watches closely works out who is who.

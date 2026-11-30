@@ -1,6 +1,6 @@
 # FAQ
 
-[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home-EN) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Preguntas-frecuentes)
+[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Preguntas-frecuentes)
 
 ### Do I need to buy anything?
 

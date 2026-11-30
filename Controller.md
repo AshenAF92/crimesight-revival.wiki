@@ -1,6 +1,6 @@
 # Playing with a controller
 
-[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home-EN) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Mando)
+[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Mando)
 
 CRIMESIGHT was designed to be played with a mouse, but with Revival you can play with a controller: Xbox,
 DualSense (PS5), DualShock (PS4), Switch Pro, Steam Deck and similar. The controller moves a cursor around

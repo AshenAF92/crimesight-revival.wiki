@@ -1,6 +1,6 @@
 # Papeles
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home) · [English](https://github.com/Amras95/crimesight-revival/wiki/Roles)
+[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/Roles)
 
 Hay cuatro papeles, dos por bando. Al crear una sala eliges cuántos jugadores hay y si habrá Irene y
 Watson; los huecos sin persona los ocupa la IA.

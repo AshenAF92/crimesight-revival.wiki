@@ -1,6 +1,6 @@
 # Hazards and items
 
-[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home-EN) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Peligros-y-objetos)
+[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Peligros-y-objetos)
 
 ## Points of interest
 

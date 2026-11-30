@@ -1,6 +1,6 @@
 # Comunicación
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home) · [English](https://github.com/Amras95/crimesight-revival/wiki/Communication)
+[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/Communication)
 
 CRIMESIGHT no tiene chat: todo se dice con **indicadores** (pings) y **stickers**. Abre el menú con
 **Ctrl** o con **clic derecho** sobre un personaje.

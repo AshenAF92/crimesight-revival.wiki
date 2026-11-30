@@ -1,6 +1,6 @@
 # Controls
 
-[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home-EN) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Controles)
+[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Controles)
 
 These are the default keyboard and mouse controls. You can rebind them in **System Settings**. During a
 match, the bar at the bottom reminds you of the main ones.

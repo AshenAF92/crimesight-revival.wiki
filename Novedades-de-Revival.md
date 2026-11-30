@@ -1,6 +1,6 @@
 # Novedades de Revival
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home) · [English](https://github.com/Amras95/crimesight-revival/wiki/Revival-features)
+[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/Revival-features)
 
 Todo lo que CRIMESIGHT Revival añade o cambia respecto al juego original. La lista de cambios de cada
 versión está en el [CHANGELOG](https://github.com/Amras95/crimesight-revival/blob/main/CHANGELOG.md), y el

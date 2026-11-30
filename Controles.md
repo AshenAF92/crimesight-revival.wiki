@@ -1,6 +1,6 @@
 # Controles
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home) · [English](https://github.com/Amras95/crimesight-revival/wiki/Controls)
+[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/Controls)
 
 Estos son los controles por defecto con teclado y ratón. Puedes cambiarlos en **Ajustes del sistema**.
 Durante la partida, la barra de abajo te recuerda los principales.
