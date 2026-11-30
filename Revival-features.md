@@ -56,7 +56,7 @@ only person in the room:
      Moriarty moves them its own way.
   3. You can do this with **two characters per turn** (stamp and "Move" for each) while you control your
      own.
-  4. **To kill:** stamp on the **killer** and "Move" on the **victim's tile**. If they're armed and can get
+  4. **To kill:** stamp on the **villain** and "Move" on the **target's tile**. If they're armed and can get
      there this turn, **Moriarty Assails**. Check for witnesses first: Moriarty does what you ask even if
      there are some.
   5. If you don't give orders, Moriarty plays on its own and **Assails by itself** when it can do it
@@ -82,7 +82,7 @@ Nothing changes in matches with more people: there, your teammate is you… or y
   session again) and press **Play**: a window asks whether to rejoin. The match plays back quickly up to
   where it is and you take your role back. After 15 minutes, the AI keeps your role and it counts as a loss.
   Needs hot reload (BepInEx).
-- **Solo training** (game menu): it works, and Moriarty moves the killer and kills like in the original,
+- **Solo training** (game menu): it works, and Moriarty moves the villain and kills like in the original,
   even though it isn't in the player list.
 
 ## Mods: stamps and avatars
@@ -159,7 +159,7 @@ one:
 - **Different accusations:** if Sherlock and Watson accuse different characters, only the one who is right
   wins; the other gets a draw.
 - **Fixes:** the fog and character navigation in custom scenarios, and a bug in the game itself that
-  sometimes left the killer walking endlessly and froze the turn.
+  sometimes left the villain walking endlessly and froze the turn.
 - **Quick Match:** with "No preference", one of the game's modes is picked at random (2, 3 or 4 players,
   or 4 with Irene and Watson) and AIs fill the free seats.
 - **Steam achievements:** you still earn them.

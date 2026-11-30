@@ -10,23 +10,23 @@ give orders to the same characters**.
 
 | Side | Who | Wins if… |
 |---|---|---|
-| **Sherlock** | Sherlock and Watson | The target is still alive when rescue arrives, or the killer is arrested after a failed Assail. |
-| **Moriarty** | Moriarty and Irene | The killer murders the target. |
+| **Sherlock** | Sherlock and Watson | The target is still alive when rescue arrives, or the villain is arrested after a failed Assail. |
+| **Moriarty** | Moriarty and Irene | The villain murders the target. |
 
-At the start, Moriarty (and Irene) know who the **killer** (the game calls them the *villain*) and the
+At the start, Moriarty (and Irene) know who the **villain** and the
 **target** are. Sherlock and Watson
 don't: they have to work it out by watching how the characters move.
 
 ## The three murder conditions
 
-The killer can only murder the target when **all three** are true at once:
+The villain can only murder the target when **all three** are true at once:
 
-1. **The killer has a weapon.**
-2. **The killer and the target are in the same area** (an area is one tile of a room).
+1. **The villain has a weapon.**
+2. **The villain and the target are in the same area** (an area is one tile of a room).
 3. **There are no witnesses**: nobody else in the room or in line of sight. A room is a space separated
    from the others by doors.
 
-Sherlock's side has two ways to stop it: keep the target away from the killer, or make sure someone else is
+Sherlock's side has two ways to stop it: keep the target away from the villain, or make sure someone else is
 always with them. Careful: a character with impaired vision (in critical condition, or in the dark during a
 blackout) **doesn't count as a witness**.
 
@@ -82,27 +82,27 @@ If two players order the same character:
 | **Critical** | Two or more conditions at once: moves 1 area and can barely see. **Can't act as a witness.** | Remove the conditions. |
 
 Hungry or injured characters **can't be controlled by anyone** (not even Moriarty), so they're unlikely to be
-the killer.
+the villain.
 
 ## Moriarty's Assail and the final turn
 
-- **Assail** is an order only Moriarty can give, and only to the killer. The killer chases the target at a
+- **Assail** is an order only Moriarty can give, and only to the villain. The villain chases the target at a
   run: they always catch up if they can reach them.
 - If the Assail meets the three conditions, Moriarty wins.
-- If it fails, **the killer is exposed** and the **final turn** begins. In it, Moriarty gets **1 extra
-  order**. If the target survives that turn, Sherlock arrests the killer and wins.
+- If it fails, **the villain is exposed** and the **final turn** begins. In it, Moriarty gets **1 extra
+  order**. If the target survives that turn, Sherlock arrests the villain and wins.
 
 ## Sherlock's deductions
 
-- At the end of each day, Sherlock analyses the data and rules out killer–target pairs.
-- His analysis can only tell whether the killer is **within 3 areas** of the target.
-- The top right shows each character's **probability** of being the killer. A **red** icon marks a
-  possible killer; a **blue** one, a possible victim.
-- Hover over a portrait to see who could be their killer if that character were the target.
+- At the end of each day, Sherlock analyses the data and rules out villain–target pairs.
+- His analysis can only tell whether the villain is **within 3 areas** of the target.
+- The top right shows each character's **probability** of being the villain. A **red** icon marks a
+  possible villain; a **blue** one, a possible target.
+- Hover over a portrait to see who could be the villain if that character were the target.
 
 ## At the end
 
-The match ends with a **final deduction**: Sherlock's side picks who they think the killer is (a correct
+The match ends with a **final deduction**: Sherlock's side picks who they think the villain is (a correct
 guess earns points) and Moriarty points at someone as a decoy. Then you see the result and the points
 earned. The points Revival awards are listed in the
 [README](https://github.com/Amras95/crimesight-revival/blob/main/README.en.md).

@@ -15,26 +15,26 @@ whether there will be an Irene and a Watson; empty seats are filled by the AI.
 
 ## Sherlock
 
-- **Side:** Sherlock. Doesn't know who the killer or the target is.
+- **Side:** Sherlock. Doesn't know who the villain or the target is.
 - **Orders:** 3 characters per turn (split if there are several Sherlocks).
 - **His job:** protect everyone at once and deduce. Every night he makes his **deductions** and shows the
-  probability of each character being the killer.
+  probability of each character being the villain.
 - **Clues to watch for:** characters that don't obey (Moriarty controls them, so they aren't the target),
   characters following someone, who runs or gets fatigued for no reason.
 
 ## Moriarty
 
-- **Side:** Moriarty. Knows who the killer and the target are.
+- **Side:** Moriarty. Knows who the villain and the target are.
 - **Orders:** 2 characters per turn. Wins any order conflict, **except with the target**, whom he can't
   control.
 - **Knows where every weapon and all the food are.**
-- **Exclusive actions:** **Assail** (only with the killer) and **Break Fuse Box** to cause a blackout.
-- **The challenge:** get a weapon, bring the killer close to the target and clear the witnesses away
+- **Exclusive actions:** **Assail** (only with the villain) and **Break Fuse Box** to cause a blackout.
+- **The challenge:** get a weapon, bring the villain close to the target and clear the witnesses away
   without giving himself away. Every time he overrides one of Sherlock's orders, he gives a clue.
 
 ## Irene
 
-- **Side:** Moriarty. Like him, she knows who the killer and the target are.
+- **Side:** Moriarty. Like him, she knows who the villain and the target are.
 - **Orders:** 1 character per turn.
 - **Her ability:** if Irene and Sherlock order the same character, Irene wins **without Sherlock
   noticing**. To the other players, Irene looks like just another investigator.

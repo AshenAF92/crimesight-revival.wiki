@@ -16,7 +16,7 @@ food, a weapon, medicine, notes or other items.
 | Item | What it does |
 |---|---|
 | **Food** (a can of beans) | Whoever carries it eats it at the end of the day and avoids **hunger**. |
-| **Weapon** (hammer, kitchen knife, deer antler, trophy, blade, antique statue, adze) | The killer needs one to murder. Others can carry them too. |
+| **Weapon** (hammer, kitchen knife, deer antler, trophy, blade, antique statue, adze) | The villain needs one to murder. Others can carry them too. |
 | **Medicine** | Cures **injuries**. Can be used on yourself or on another character in the same area. |
 | **Tear Gas Spray** | Fills an area with harmful gas, or is sprayed straight at someone: it hurts whoever breathes it. |
 | **Note** | Reveals where a point of interest is and whether it holds a weapon or food. |
@@ -46,7 +46,7 @@ food, a weapon, medicine, notes or other items.
 ## Secret passages
 
 - Some furniture hides a **passage** that lets you go through a wall.
-- They give the target more ways to escape, but also give the killer more ways in. Use them wisely.
+- They give the target more ways to escape, but also give the villain more ways in. Use them wisely.
 
 ## Traitor
 

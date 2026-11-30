@@ -96,7 +96,7 @@ poco probable que sean el asesino. Los que están mal también bajan en el orden
 - Al final de cada día, Sherlock analiza los datos y descarta parejas de asesino y objetivo.
 - Su análisis solo detecta si el asesino está **a 3 áreas o menos** del objetivo.
 - Arriba a la derecha ves la **probabilidad** de que cada personaje sea el asesino. Un icono **rojo** marca
-  a un posible asesino; uno **azul**, a una posible víctima.
+  a un posible asesino; uno **azul**, a un posible objetivo.
 - Pasa el cursor sobre un retrato para ver quién podría ser su asesino si ese personaje fuera el objetivo.
 
 ## Al terminar

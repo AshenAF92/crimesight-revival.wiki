@@ -28,6 +28,6 @@ mansion's hazards and what Revival adds to the original game.
 
 ## In one sentence
 
-Moriarty wants one character (the **killer**) to murder another (the **target**) with no witnesses.
+Moriarty wants one character (the **villain**) to murder another (the **target**) with no witnesses.
 Sherlock doesn't know who they are, but can give orders to the characters to protect the target until
 rescue arrives. Both sides move the same characters, and whoever watches closely works out who is who.

@@ -58,7 +58,7 @@ eres la única persona de la sala:
      pones ninguno, Moriarty lo mueve a su manera.
   3. Puedes hacerlo con **dos personajes por turno** (sticker y «Moverse» para cada uno) mientras tú
      controlas el tuyo.
-  4. **Para matar:** sticker sobre el **asesino** y «Moverse» en la **casilla de la víctima**. Si lleva arma
+  4. **Para matar:** sticker sobre el **asesino** y «Moverse» en la **casilla del objetivo**. Si lleva arma
      y llega este turno, **ataca**. Comprueba antes que no hay testigos: Moriarty hace lo que le pides
      aunque los haya.
   5. Si no le das órdenes, Moriarty juega solo y **ataca por su cuenta** cuando puede hacerlo sin que le
