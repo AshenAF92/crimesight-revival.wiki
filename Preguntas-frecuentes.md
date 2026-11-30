@@ -22,7 +22,8 @@ lo consigue, ábrelo a mano en el router o usad una red privada gratuita como **
 ### ¿Pierdo mi progreso si reinstalo el juego?
 
 No. Se guarda en `%APPDATA%\CrimeSightRevival`, fuera de la carpeta del juego. Con **Tu progreso** en el
-lanzador puedes exportarlo o hacer copia automática en la nube.
+lanzador puedes exportarlo o hacer copia automática en la nube. Para empezar de cero a propósito, usa
+**Reiniciar perfil…** en esa misma ventana.
 
 ### Elegí un escenario personalizado y se jugó otro
 
@@ -49,8 +50,15 @@ En la fase de mando, abre los **«Ajustes del sistema»** (la llave inglesa, arr
 equipo hay otra persona, se le pregunta primero y tiene 20 segundos para aceptar; si dice que no o no
 contesta, la partida sigue.
 
-Si simplemente te vas (o cierras el juego) mientras otras personas siguen jugando, te llevas la derrota y
-una IA lleva tu papel hasta el final.
+Si simplemente te vas mientras otras personas siguen jugando, te llevas la derrota y una IA lleva tu papel
+hasta el final.
+
+### El juego se me cerró o se colgó en mitad de una partida
+
+Tu sitio se guarda 15 minutos y, si hay más personas jugando, una IA cubre tu papel mientras tanto. Abre el
+juego de nuevo (como anfitrión o en solitario, pulsa **Reabrir el juego** en el lanzador; en la sala de un
+amigo, vuelve a unirte a su sesión) y pulsa **Jugar**: una ventana te pregunta si quieres volver. Más
+detalles en **[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival#salir-de-una-partida-y-entrenamiento)**.
 
 ### Siendo Irene, ¿cómo le digo a Moriarty IA qué hacer?
 
@@ -75,7 +83,7 @@ en el README.
 
 ### Mi modelo 3D o mi personaje nuevo no aparece
 
-- Comprueba que la **recarga en caliente** (BepInEx) está activada en **Mods → General**.
+- Comprueba que la **recarga en caliente** (BepInEx) está activada en **Mods → Ajustes**.
 - Si el juego está abierto, pulsa **Recargar** en la ventana de Mods después de añadir un modelo o de
   volver a exportarlo.
 - Si el modelo se ve mal, `BepInEx\LogOutput.log` (en la carpeta del juego) tiene líneas que empiezan por

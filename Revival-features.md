@@ -14,6 +14,9 @@ launcher shows it to you before updating.
   or "Not now".
 - **Your progress is yours:** matches, wins and points are saved on your PC. You can export them to a
   `.csrsave` file or back them up automatically to OneDrive, Google Drive or Dropbox.
+- **Start from zero:** **Reset profile…** in "Your progress" deletes all your matches, wins and points.
+  Servers and friends' PCs drop your old profile the next time they sync with you, so it never comes back.
+  It can't be undone.
 - **In your language:** all 11 of the game's languages.
 - **Windows and Linux / Steam Deck** (the latter still being tested).
 
@@ -45,7 +48,7 @@ only person in the room:
 
 - **Your AI teammate plays on Hard** (or Expert if your opponents are on Expert or Nightmare), even if the
   room is on Normal; its level shows next to its name in the match. Your opponents stay on the level you
-  picked.
+  picked, and your points go by their level, not your teammate's.
 - **As Irene, you give Moriarty instructions:**
   1. Place Irene's **stamp "Here is your villain!"** on a character. Moriarty will move them this turn and
      answers "Understood". If the stamp doesn't land right on top, the nearest character counts.
@@ -73,6 +76,12 @@ Nothing changes in matches with more people: there, your teammate is you… or y
   or don't answer, the match goes on.
 - **Leaving mid-match:** you get the loss and, if other people are still playing, an AI named
   "<your name> (AI)" takes your place until the end. If no one else is left, it counts as forfeiting.
+- **Rejoining a match:** if your game closes, crashes or loses its connection mid-match, your seat is kept
+  for **15 minutes**. If others are playing, an AI covers your role meanwhile; solo, the match waits. Open
+  the game again (hosting or solo, the launcher shows **Reopen game**; in a friend's room, join their
+  session again) and press **Play**: a window asks whether to rejoin. The match plays back quickly up to
+  where it is and you take your role back. After 15 minutes, the AI keeps your role and it counts as a loss.
+  Needs hot reload (BepInEx).
 - **Solo training** (game menu): it works, and Moriarty moves the killer and kills like in the original,
   even though it isn't in the player list.
 
@@ -84,6 +93,7 @@ Nothing changes in matches with more people: there, your teammate is you… or y
   one side, it's continued to the edge without distorting the face.
 - They're **shared with the room**: whoever joins downloads the host's, and you can offer yours.
 - They never touch the original stamps or avatars, including the paid ones.
+- **Turn your stamps or avatars on or off** with their switch in **Mods → Stamps & avatars**.
 - With **hot reload** (BepInEx, on by default) changes show up without restarting the game.
 
 ## 3D models
@@ -93,6 +103,7 @@ Nothing changes in matches with more people: there, your teammate is you… or y
   MMD…) are fitted automatically, and the game's animations play on them.
 - **Your own animations:** replace any character's idle, walk or run with an animation (for example from
   Mixamo), on the game's models or yours.
+- **Transparent materials** (glass, lenses…) stay see-through, in `.fbx` models too.
 - They're **shared with the room**: everyone in your room sees your models, and if you join someone else's
   room, yours are offered to the host.
 - Needs hot reload (BepInEx).
@@ -112,8 +123,8 @@ Nothing changes in matches with more people: there, your teammate is you… or y
 
 ## Custom cursor
 
-Turn any image into your mouse cursor in **Mods → Custom cursor**, and choose its click point. Only you see
-it. Needs hot reload (BepInEx).
+Turn any image into your mouse cursor in **Mods → Settings → Cursor**, and choose its click point. Only you
+see it. Needs hot reload (BepInEx).
 
 ## In the game
 
@@ -149,6 +160,8 @@ one:
   wins; the other gets a draw.
 - **Fixes:** the fog and character navigation in custom scenarios, and a bug in the game itself that
   sometimes left the killer walking endlessly and froze the turn.
+- **Quick Match:** with "No preference", one of the game's modes is picked at random (2, 3 or 4 players,
+  or 4 with Irene and Watson) and AIs fill the free seats.
 - **Steam achievements:** you still earn them.
 - **The "Project Winter" event** stays open, with its avatar unlocked. Paid content still requires owning
   it on Steam.

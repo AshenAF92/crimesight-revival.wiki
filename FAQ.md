@@ -21,7 +21,8 @@ if it can't, open it by hand in your router or use a free private network such a
 ### Do I lose my progress if I reinstall the game?
 
 No. It's saved in `%APPDATA%\CrimeSightRevival`, outside the game folder. With **Your progress** in the
-launcher you can export it or back it up automatically to the cloud.
+launcher you can export it or back it up automatically to the cloud. To start from zero on purpose, use
+**Reset profile…** in that same window.
 
 ### I picked a custom scenario and a different one was played
 
@@ -46,8 +47,15 @@ During the command phase, open **"System Settings"** (the wrench, top right) and
 role can do it from the first turn; it counts as a loss. If another person is on your team, they're asked
 first and have 20 seconds to agree; if they say no or don't answer, the match goes on.
 
-If you simply leave (or close the game) while other people are still playing, you get the loss and an AI
-plays your role until the end.
+If you simply leave while other people are still playing, you get the loss and an AI plays your role until
+the end.
+
+### My game crashed or closed in the middle of a match
+
+Your seat is kept for 15 minutes, and if other people are playing, an AI covers your role meanwhile. Open
+the game again (as the host or solo, press **Reopen game** in the launcher; in a friend's room, join their
+session again) and press **Play**: a window asks whether to rejoin. Details in
+**[Revival features](https://github.com/Amras95/crimesight-revival/wiki/Revival-features#leaving-a-match-and-training)**.
 
 ### As Irene, how do I tell the AI Moriarty what to do?
 
@@ -71,7 +79,7 @@ Yes, on any computer or VPS with Python. See the server section of the
 
 ### My 3D model or new character doesn't show up
 
-- Check that **hot reload** (BepInEx) is turned on in **Mods → General**.
+- Check that **hot reload** (BepInEx) is turned on in **Mods → Settings**.
 - If the game is open, press **Reload** in the Mods window after adding a model or exporting it again.
 - If the model looks wrong, `BepInEx\LogOutput.log` (in the game folder) has lines starting with
   `[Modelos]` that say which bones were recognised.

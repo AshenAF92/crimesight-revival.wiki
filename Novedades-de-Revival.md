@@ -14,6 +14,9 @@ lanzador te la enseña antes de actualizar.
   «Actualizar ahora» o «Ahora no».
 - **Tu progreso es tuyo:** partidas, victorias y puntos se guardan en tu PC. Puedes exportarlos a un archivo
   `.csrsave` o hacer copia automática en OneDrive, Google Drive o Dropbox.
+- **Empieza de cero:** **Reiniciar perfil…** en «Tu progreso» borra todas tus partidas, victorias y puntos.
+  Los servidores y los PC de tus amigos descartan tu perfil antiguo la próxima vez que se sincronizan
+  contigo, así que no vuelve nunca. No se puede deshacer.
 - **En tu idioma:** los 11 idiomas del juego.
 - **Windows y Linux / Steam Deck** (este último, en pruebas).
 
@@ -46,7 +49,7 @@ eres la única persona de la sala:
 
 - **Tu compañero IA juega en Difícil** (o en Experto si los rivales están en Experto o Pesadilla), aunque
   la sala esté en Normal; su nivel sale junto a su nombre en la partida. Los rivales siguen en el nivel que
-  elijas.
+  elijas, y tus puntos van por su nivel, no por el de tu compañero.
 - **Con Irene, das instrucciones a Moriarty:**
   1. Pon el **sticker** de Irene **«¡Aquí tienes a tu asesino!»** sobre un personaje. Moriarty lo moverá
      este turno y te contesta «Entendido». Si el sticker no cae justo encima, cuenta el personaje más
@@ -75,6 +78,12 @@ En partidas con más personas no cambia nada: ahí tu compañero eres tú… o t
   segundos para contestar); si dice que no o no contesta, la partida sigue.
 - **Salir a mitad de partida:** te llevas la derrota y, si quedan otras personas, una IA llamada
   «<tu nombre> (IA)» ocupa tu lugar hasta el final. Si no queda nadie más, cuenta como rendirse.
+- **Volver a una partida:** si el juego se cierra, se cuelga o pierde la conexión en mitad de una partida,
+  tu sitio se guarda **15 minutos**. Si hay más personas jugando, una IA cubre tu papel mientras tanto; en
+  solitario, la partida te espera. Abre el juego de nuevo (como anfitrión o en solitario, el lanzador enseña
+  **Reabrir el juego**; en la sala de un amigo, vuelve a unirte a su sesión) y pulsa **Jugar**: una ventana
+  te pregunta si quieres volver. La partida se reproduce rápido hasta donde va y recuperas tu papel. Pasados
+  15 minutos, la IA se queda con tu papel y cuenta como derrota. Necesita la recarga en caliente (BepInEx).
 - **Entrenamiento en solitario** (menú del juego): funciona, y Moriarty mueve al asesino y mata como en el
   original, aunque no esté en la lista de jugadores.
 
@@ -86,6 +95,7 @@ En partidas con más personas no cambia nada: ahí tu compañero eres tú… o t
   corta por un lado, se continúa hasta el borde sin deformar la cara.
 - Se **comparten con la sala**: quien se une se descarga los del anfitrión, y tú puedes ofrecer los tuyos.
 - Nunca tocan los stickers ni avatares originales, tampoco los de pago.
+- **Activa o desactiva tus stickers o tus avatares** con su interruptor en **Mods → Stickers y avatares**.
 - Con la **recarga en caliente** (BepInEx, activada por defecto) los cambios se ven sin reiniciar el juego.
 
 ## Modelos 3D
@@ -95,6 +105,8 @@ En partidas con más personas no cambia nada: ahí tu compañero eres tú… o t
   Blender, DAZ, MMD…) se ajustan solos, y en ellos se ven las animaciones del juego.
 - **Tus propias animaciones:** sustituye el reposo, el andar o el correr de cualquier personaje por una
   animación (por ejemplo de Mixamo), en los modelos del juego o en los tuyos.
+- **Los materiales transparentes** (cristal, lentes…) mantienen su transparencia, también en los modelos
+  `.fbx`.
 - Se **comparten con la sala**: en tu sala todos ven tus modelos, y si entras en la sala de otro, los tuyos
   se le ofrecen al anfitrión.
 - Necesita la recarga en caliente (BepInEx).
@@ -115,8 +127,8 @@ En partidas con más personas no cambia nada: ahí tu compañero eres tú… o t
 
 ## Cursor propio
 
-Convierte cualquier imagen en tu cursor del ratón en **Mods → Cursor propio**, y elige su punto de clic.
-Solo lo ves tú. Necesita la recarga en caliente (BepInEx).
+Convierte cualquier imagen en tu cursor del ratón en **Mods → Ajustes → Cursor**, y elige su punto de
+clic. Solo lo ves tú. Necesita la recarga en caliente (BepInEx).
 
 ## Dentro del juego
 
@@ -153,6 +165,8 @@ como uno nuevo:
   el otro empata.
 - **Arreglos:** la niebla y la navegación de los personajes en escenarios personalizados, y un fallo del
   propio juego que a veces dejaba al asesino andando sin fin y colgaba el turno.
+- **Partida rápida:** con «Sin preferencias», se elige al azar uno de los modos del juego (2, 3 o 4
+  jugadores, o 4 con Irene y Watson) y las IA llenan los huecos libres.
 - **Logros de Steam:** se siguen consiguiendo.
 - **El evento «Project Winter»** queda abierto, con su avatar desbloqueado. El contenido de pago sigue
   dependiendo de tenerlo en Steam.
