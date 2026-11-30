@@ -27,7 +27,7 @@ cada papel, los peligros de la mansión y lo que Revival añade al juego origina
   personajes nuevos, creador de escenarios, mods, ayudas en solitario…).
 - **[Preguntas frecuentes](https://github.com/Amras95/crimesight-revival/wiki/Preguntas-frecuentes)**: problemas habituales y cómo resolverlos.
 
-## En una frase
+## En resumen
 
 Moriarty quiere que un personaje (el **asesino**) mate a otro (el **objetivo**) sin testigos. Sherlock no
 sabe quiénes son, pero puede dar órdenes a los personajes para proteger al objetivo hasta que llegue el

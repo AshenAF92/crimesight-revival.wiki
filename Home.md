@@ -26,7 +26,7 @@ mansion's hazards and what Revival adds to the original game.
   new characters, Scenario Creator, mods, solo helpers…).
 - **[FAQ](https://github.com/Amras95/crimesight-revival/wiki/FAQ)**: common problems and how to solve them.
 
-## In one sentence
+## In short
 
 Moriarty wants one character (the **villain**) to murder another (the **target**) with no witnesses.
 Sherlock doesn't know who they are, but can give orders to the characters to protect the target until
