@@ -14,9 +14,9 @@ lanzador te la enseña antes de actualizar.
   «Actualizar ahora» o «Ahora no».
 - **Tu progreso es tuyo:** partidas, victorias y puntos se guardan en tu PC. Puedes exportarlos a un archivo
   `.csrsave` o hacer copia automática en OneDrive, Google Drive o Dropbox.
-- **Empieza de cero:** **Reiniciar perfil…** en «Tu progreso» borra todas tus partidas, victorias y puntos.
-  Los servidores y los PC de tus amigos descartan tu perfil antiguo la próxima vez que se sincronizan
-  contigo, así que no vuelve nunca. No se puede deshacer.
+- **Empieza de cero:** **Reiniciar perfil…** en «Tu progreso» borra todas tus partidas, victorias,
+  puntos y el progreso del tutorial. Los servidores y los PC de tus amigos descartan tu perfil antiguo la
+  próxima vez que se sincronizan contigo, así que no vuelve nunca. No se puede deshacer.
 - **En tu idioma:** los 11 idiomas del juego.
 - **Windows y Linux / Steam Deck** (este último, en pruebas).
 

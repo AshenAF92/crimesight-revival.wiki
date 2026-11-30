@@ -14,9 +14,9 @@ launcher shows it to you before updating.
   or "Not now".
 - **Your progress is yours:** matches, wins and points are saved on your PC. You can export them to a
   `.csrsave` file or back them up automatically to OneDrive, Google Drive or Dropbox.
-- **Start from zero:** **Reset profile…** in "Your progress" deletes all your matches, wins and points.
-  Servers and friends' PCs drop your old profile the next time they sync with you, so it never comes back.
-  It can't be undone.
+- **Start from zero:** **Reset profile…** in "Your progress" deletes all your matches, wins, points
+  and tutorial progress. Servers and friends' PCs drop your old profile the next time they sync with you,
+  so it never comes back. It can't be undone.
 - **In your language:** all 11 of the game's languages.
 - **Windows and Linux / Steam Deck** (the latter still being tested).
 
