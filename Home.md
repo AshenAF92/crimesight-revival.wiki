@@ -7,7 +7,7 @@ much before the shutdown, everything you need is here: how the game works, the c
 mansion's hazards and what Revival adds to the original game.
 
 > CRIMESIGHT Revival is a community project, not affiliated with KONAMI. You need to own CRIMESIGHT on
-> Steam. To install the launcher, see the [README](https://github.com/Amras95/crimesight-revival/blob/main/README.en.md).
+> Steam. To install the launcher, see the [README](https://github.com/Amras95/crimesight-revival/blob/main/README.md).
 
 ## Where to start
 
@@ -22,8 +22,8 @@ mansion's hazards and what Revival adds to the original game.
   passages, traitors…
 - **[Communication](https://github.com/Amras95/crimesight-revival/wiki/Communication)**: pings, stamps, votes and Moriarty's secret channel.
 - **[Tips and trivia](https://github.com/Amras95/crimesight-revival/wiki/Tips-and-trivia)**: tricks for each side and details the game doesn't tell you.
-- **[Revival features](https://github.com/Amras95/crimesight-revival/wiki/Revival-features)**: everything that wasn't in the original game (3D models,
-  new characters, Scenario Creator, mods, solo helpers…).
+- **[Revival features](https://github.com/Amras95/crimesight-revival/wiki/Revival-features)**: everything that wasn't in the original game (async matches,
+  3D models, new characters, Scenario Creator, mods, solo helpers…).
 - **[FAQ](https://github.com/Amras95/crimesight-revival/wiki/FAQ)**: common problems and how to solve them.
 
 ## In short

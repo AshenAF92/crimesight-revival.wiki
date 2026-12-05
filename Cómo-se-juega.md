@@ -104,6 +104,6 @@ poco probable que sean el asesino. Los que están mal también bajan en el orden
 Al final de la partida hay una **deducción final**: el bando de Sherlock elige quién cree que es el asesino
 (acertar da puntos) y Moriarty señala a alguien para despistar. Después ves el resultado y los puntos
 ganados. Los puntos que da Revival están en el
-[README](https://github.com/Amras95/crimesight-revival#qué-funciona).
+[README](https://github.com/Amras95/crimesight-revival/blob/main/README.es.md#qué-funciona).
 
 Siguiente: **[Controles](https://github.com/Amras95/crimesight-revival/wiki/Controles)**.

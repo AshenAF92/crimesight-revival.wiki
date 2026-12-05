@@ -16,7 +16,7 @@ Click **More info → Run anyway**. It happens with any new program that doesn't
 As the host, your router has to let port **18080 (TCP)** through. The launcher tries to open it by itself;
 if it can't, open it by hand in your router or use a free private network such as **Radmin VPN**,
 **Tailscale** or **ZeroTier**. Details are in the
-[README](https://github.com/Amras95/crimesight-revival/blob/main/README.en.md).
+[README](https://github.com/Amras95/crimesight-revival/blob/main/README.md#if-your-friend-cant-get-in).
 
 ### Do I lose my progress if I reinstall the game?
 
@@ -57,6 +57,24 @@ the game again (as the host or solo, press **Reopen game** in the launcher; in a
 session again) and press **Play**: a window asks whether to rejoin. Details in
 **[Revival features](https://github.com/Amras95/crimesight-revival/wiki/Revival-features#leaving-a-match-and-training)**.
 
+In an async match there's no 15-minute limit and no AI takes your role: the match waits for you. Go back to
+it from **Room Selection**.
+
+### How do I play a match over several days?
+
+On a community server, tick **Async match** when you create the room. Everyone sends their commands when
+they have time; to leave until later, use **Leave for now** in **System Settings** (it isn't a loss), and
+come back from **Room Selection**. Each turn, a side has 3 days to play. Details in
+**[Revival features](https://github.com/Amras95/crimesight-revival/wiki/Revival-features#async-matches)**.
+
+### I'm not getting Discord pings
+
+- The server has to have them: if it does, **Link Discord** shows in the launcher's Custom server panel
+  once you've entered its address. Press it and sign in with Discord.
+- You're only pinged in async matches, when a match has been waiting for you for a few minutes and you're
+  not in it, and with the result when it ends.
+- Check that you can see the server's Discord channel and that its notifications aren't muted.
+
 ### As Irene, how do I tell the AI Moriarty what to do?
 
 With the stamp "Here is your villain!" on a character, then the "Move" ping on the floor. Step by step in
@@ -70,19 +88,19 @@ Yes, with hot reload (BepInEx) turned on. The buttons, and what you need for you
 ### Can I play on Linux or Steam Deck?
 
 Yes, still being tested. Download `CrimeSightRevival-linux` and follow the steps in the
-[README](https://github.com/Amras95/crimesight-revival/blob/main/README.en.md).
+[README](https://github.com/Amras95/crimesight-revival/blob/main/README.md#linux--steam-deck-testing).
 
 ### Can I run a server for my community?
 
 Yes, on any computer or VPS with Python. See the server section of the
-[README](https://github.com/Amras95/crimesight-revival/blob/main/README.en.md).
+[README](https://github.com/Amras95/crimesight-revival/blob/main/README.md#running-a-server-for-example-on-a-vps).
 
 ### My 3D model or new character doesn't show up
 
 - Check that **hot reload** (BepInEx) is turned on in **Mods → Settings**.
 - If the game is open, press **Reload** in the Mods window after adding a model or exporting it again.
 - If the model looks wrong, `BepInEx\LogOutput.log` (in the game folder) has lines starting with
-  `[Modelos]` that say which bones were recognised.
+  `[Models]` that say which bones were recognised.
 
 ### How do I choose which characters can appear?
 

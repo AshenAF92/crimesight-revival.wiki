@@ -17,7 +17,7 @@ firma de pago.
 Como anfitrión, tu router debe dejar pasar el puerto **18080 (TCP)**. El lanzador lo intenta solo; si no
 lo consigue, ábrelo a mano en el router o usad una red privada gratuita como **Radmin VPN**, **Tailscale** o
 **ZeroTier**. Los detalles están en el
-[README](https://github.com/Amras95/crimesight-revival#si-tu-amigo-no-puede-entrar).
+[README](https://github.com/Amras95/crimesight-revival/blob/main/README.es.md#si-tu-amigo-no-puede-entrar).
 
 ### ¿Pierdo mi progreso si reinstalo el juego?
 
@@ -60,6 +60,25 @@ juego de nuevo (como anfitrión o en solitario, pulsa **Reabrir el juego** en el
 amigo, vuelve a unirte a su sesión) y pulsa **Jugar**: una ventana te pregunta si quieres volver. Más
 detalles en **[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival#salir-de-una-partida-y-entrenamiento)**.
 
+En una partida asíncrona no hay límite de 15 minutos y ninguna IA ocupa tu papel: la partida te espera.
+Vuelve a ella desde **Selección de sala**.
+
+### ¿Cómo juego una partida durante varios días?
+
+En un servidor de la comunidad, marca **Partida asíncrona** al crear la sala. Cada uno manda sus órdenes
+cuando tiene tiempo; para dejarla hasta luego, usa **Salir por ahora** en los **Ajustes del sistema** (no
+cuenta como derrota), y vuelve desde **Selección de sala**. En cada turno, un bando tiene 3 días para jugar.
+Más detalles en
+**[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival#partidas-asíncronas)**.
+
+### No me llegan los avisos de Discord
+
+- El servidor tiene que tenerlos: si los tiene, **Vincular Discord** sale en el panel de Servidor propio del
+  lanzador cuando has escrito su dirección. Púlsalo y entra con Discord.
+- Solo avisa en las partidas asíncronas, cuando una partida lleva unos minutos esperándote y no estás en
+  ella, y con el resultado cuando acaba.
+- Comprueba que ves el canal de Discord del servidor y que no tienes sus notificaciones silenciadas.
+
 ### Siendo Irene, ¿cómo le digo a Moriarty IA qué hacer?
 
 Con el sticker «¡Aquí tienes a tu asesino!» sobre un personaje y luego el indicador «Moverse» en el suelo.
@@ -73,12 +92,12 @@ Sí, con la recarga en caliente (BepInEx) activada. Los botones y lo que necesit
 ### ¿Puedo jugar en Linux o Steam Deck?
 
 Sí, en pruebas. Descarga `CrimeSightRevival-linux` y sigue los pasos del
-[README](https://github.com/Amras95/crimesight-revival#linux--steam-deck-en-pruebas).
+[README](https://github.com/Amras95/crimesight-revival/blob/main/README.es.md#linux--steam-deck-en-pruebas).
 
 ### ¿Puedo montar un servidor para mi comunidad?
 
 Sí, en cualquier ordenador o VPS con Python. Mira
-[Montar un servidor](https://github.com/Amras95/crimesight-revival#montar-un-servidor-por-ejemplo-en-un-vps)
+[Montar un servidor](https://github.com/Amras95/crimesight-revival/blob/main/README.es.md#montar-un-servidor-por-ejemplo-en-un-vps)
 en el README.
 
 ### Mi modelo 3D o mi personaje nuevo no aparece
@@ -87,7 +106,7 @@ en el README.
 - Si el juego está abierto, pulsa **Recargar** en la ventana de Mods después de añadir un modelo o de
   volver a exportarlo.
 - Si el modelo se ve mal, `BepInEx\LogOutput.log` (en la carpeta del juego) tiene líneas que empiezan por
-  `[Modelos]` que dicen qué huesos se han reconocido.
+  `[Models]` que dicen qué huesos se han reconocido.
 
 ### ¿Cómo elijo qué personajes pueden salir?
 
