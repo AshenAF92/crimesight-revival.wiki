@@ -25,7 +25,8 @@ launcher shows it to you before updating.
 Revival adds controller support (Xbox, PlayStation, Switch, Steam Deck…): the left stick moves the cursor,
 A and B click, the camera uses the right stick, the bumpers and the triggers, and Start commits your turn.
 Every button is listed in [Controls](https://github.com/Amras95/crimesight-revival/wiki/Controller).
-Needs hot reload (BepInEx).
+Menus and Revival's own windows work with it too: each button you can press shows your controller's icon
+right in front of its text. Needs hot reload (BepInEx).
 
 ## AI for every role
 
@@ -84,6 +85,30 @@ Nothing changes in matches with more people: there, your teammate is you… or y
   Needs hot reload (BepInEx).
 - **Solo training** (game menu): it works, and Moriarty moves the villain and kills like in the original,
   even though it isn't in the player list.
+
+## Async matches
+
+On a community server, tick **Async match** when you create a room: nobody has to play in one sitting.
+Everyone sends their commands when they have time, and the match waits for them.
+
+- **Leave for now:** in **System Settings**, next to **Forfeit** (**Y** on a controller). It isn't a loss,
+  and nobody plays for you while you're away: no AI takes your role.
+- **Come back:** your async matches are listed in **Room Selection**, only to their players. They show
+  **Your turn** when they're waiting for you; pointing at one shows its players, their roles, who it's
+  waiting for and the time left. Click one: the match plays back quickly up to where it is and you take
+  your role back.
+- **Time limit:** each turn, a side has **3 days** to send its commands. If it doesn't, it forfeits (if
+  nobody plays at all, the match ends with no result). Up to **5** async matches at once.
+- **Forfeit from the list:** right-click the match in Room Selection (**Y** on a controller), when you're
+  alone on your side. With a teammate, you forfeit together from inside the match, as usual.
+- **News:** back on the home screen, the game tells you which matches are waiting for you and how the ones
+  that ended while you were away went.
+- **Discord pings:** on servers that have them, **Link Discord** appears in the launcher's Custom server
+  panel. Sign in with Discord (only your account name and ID are shared) and the server mentions you on its
+  Discord channel when a match is waiting for you, once more when less than a day is left, and with the
+  result when it ends.
+- Hosting from the launcher (Host a game, Play solo) has no async matches: the server has to stay on for
+  days. Needs hot reload (BepInEx).
 
 ## Mods: stamps and avatars
 

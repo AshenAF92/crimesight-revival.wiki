@@ -25,7 +25,8 @@ lanzador te la enseña antes de actualizar.
 Revival añade controles con mando (Xbox, PlayStation, Switch, Steam Deck…): el stick izquierdo mueve el
 cursor, A y B hacen clic, la cámara va con el stick derecho, los bumpers y los gatillos, y Start finaliza el
 turno. Todos los botones, en [Controles](https://github.com/Amras95/crimesight-revival/wiki/Mando).
-Necesita la recarga en caliente (BepInEx).
+Los menús y las ventanas propias de Revival también funcionan con él: cada botón que puedes pulsar enseña el
+icono de tu mando justo delante de su texto. Necesita la recarga en caliente (BepInEx).
 
 ## IA para todos los papeles
 
@@ -86,6 +87,29 @@ En partidas con más personas no cambia nada: ahí tu compañero eres tú… o t
   15 minutos, la IA se queda con tu papel y cuenta como derrota. Necesita la recarga en caliente (BepInEx).
 - **Entrenamiento en solitario** (menú del juego): funciona, y Moriarty mueve al asesino y mata como en el
   original, aunque no esté en la lista de jugadores.
+
+## Partidas asíncronas
+
+En un servidor de la comunidad, marca **Partida asíncrona** al crear la sala: nadie tiene que jugar de una
+sentada. Cada uno manda sus órdenes cuando tiene tiempo, y la partida le espera.
+
+- **Salir por ahora:** en los **Ajustes del sistema**, junto a **Penalización** (**Y** con el mando). No
+  cuenta como derrota, y nadie juega por ti mientras no estás: ninguna IA ocupa tu papel.
+- **Volver:** tus partidas asíncronas salen en **Selección de sala**, solo para sus jugadores. Enseñan
+  **Tu turno** cuando te esperan; al señalar una ves sus jugadores, sus papeles, a quién espera y el tiempo
+  que queda. Pulsa una: la partida se reproduce rápido hasta donde va y recuperas tu papel.
+- **Tiempo límite:** en cada turno, un bando tiene **3 días** para mandar sus órdenes. Si no, se rinde (si
+  nadie juega, la partida acaba sin resultado). Hasta **5** partidas asíncronas a la vez.
+- **Rendirse desde la lista:** clic derecho en la partida en Selección de sala (**Y** con el mando), si
+  estás solo en tu bando. Con un compañero, os rendís juntos dentro de la partida, como siempre.
+- **Novedades:** al volver a la pantalla de inicio, el juego te dice qué partidas te esperan y cómo acabaron
+  las que terminaron mientras no estabas.
+- **Avisos por Discord:** en los servidores que los tienen, aparece **Vincular Discord** en el panel de
+  Servidor propio del lanzador. Entra con Discord (solo se comparten el nombre y el ID de tu cuenta) y el
+  servidor te menciona en su canal de Discord cuando una partida te espera, otra vez cuando queda menos de un
+  día, y con el resultado cuando acaba.
+- Al jugar desde el lanzador (Ser anfitrión, Jugar solo) no hay partidas asíncronas: el servidor tiene que
+  estar encendido durante días. Necesita la recarga en caliente (BepInEx).
 
 ## Mods: stickers y avatares
 

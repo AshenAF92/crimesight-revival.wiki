@@ -74,7 +74,30 @@ rápida**. El mando vibra 1, 2 o 3 veces para decirte en cuál estás. Se guarda
 
 La cámara es analógica: cuanto menos inclines el stick derecho, más despacio se mueve.
 
-## 4. Iconos en pantalla
+## 4. Menús y ventanas
+
+Fuera de la partida (y en las ventanas propias de Revival), cada botón que puedes pulsar enseña el icono de
+tu mando justo delante de su texto.
+
+| Dónde | Botones |
+|---|---|
+| Cualquier menú o ventana | **Start** acepta, **B** vuelve o cierra |
+| Sala de espera | **Start** empieza la partida, **B** sale, **Back** abre los ajustes de partida |
+| Sala de espera, jugadores | **Y** elige jugador, **cruceta izquierda** lo expulsa (en una IA, abre su dificultad), **cruceta derecha** añade jugadores, **cruceta abajo** quita los huecos vacíos |
+| Ventana de dificultad de la IA | **Y** solo esta IA / todas, **X** libera el sitio, **B** cancela |
+| Pantalla de inicio | **Start** Jugar, **Back** Perfil |
+| Ajustes | **LB / RB** cambian de pestaña, **Back** restablece |
+| Perfil | **Y** cambia el avatar, **Back** enseña tus resultados |
+| Selección de sala | **Y** te rinde en la partida asíncrona que señalas |
+| Ajustes del sistema en una partida asíncrona | **Y** Salir por ahora |
+| Selección de personajes | **Start** guarda (anfitrión), **B** cancela, **LB / RB** cambian de página |
+| Stickers y avatares de un invitado | **Start** descarga, **Y** aceptar siempre, **B** no, gracias |
+| Votación de rendición de tu compañero | **Start** sí, **B** no |
+| Rueda de ajustes (la llave inglesa en la partida) | **Cruceta arriba** |
+| Diálogo de un personaje | **B** lo salta |
+| En la partida | **Cruceta izquierda / derecha** cambia de personaje |
+
+## 5. Iconos en pantalla
 
 Mientras juegas con mando, la barra de ayuda de abajo cambia las teclas por los **botones de tu mando**
 (Xbox, PlayStation o Switch, según el mando conectado; aunque Steam Input lo haga pasar por uno de Xbox,
@@ -91,7 +114,7 @@ Las acciones que no se pueden usar en ese momento (como Cancelar) salen apagadas
 Si salen los iconos de otra marca, puedes fijarlos: en la carpeta del juego, abre
 `BepInEx\csr_live\pad.txt` y pon como tercer valor `xbox`, `ps` o `sw` (por ejemplo `1,1,ps`).
 
-## 5. Vibración
+## 6. Vibración
 
 | Momento | Vibración |
 |---|---|
@@ -110,10 +133,10 @@ vibración esté activada en la configuración del mando de Steam.
   ratón. Repite el paso 2.
 - **El mando no hace nada:** comprueba que Steam Input está activado para tu mando y que la recarga en
   caliente está activada en Mods. En el registro de BepInEx (`BepInEx\LogOutput.log`) debe aparecer
-  «[Mando] mando conectado».
+  «[Pad] controller connected».
 - **Sin iconos de mando abajo:** se cargan unos segundos después de abrir el juego; mueve el stick para que
-  la barra se actualice. En el registro de BepInEx debe aparecer «[Mando] iconos de mando listos».
+  la barra se actualice. En el registro de BepInEx debe aparecer «[Pad] controller icons ready».
 - **Salen los iconos de Xbox con un mando de PlayStation o Switch:** en el registro debe aparecer «Steam
-  dice que el mando es de tipo…». Si no aparece, fíjalos a mano con `pad.txt` (paso 4).
+  says the controller is of type…». Si no aparece, fíjalos a mano con `pad.txt` (paso 5).
 - **Start no termina el turno:** solo funciona cuando el botón «Finalizar turno» de la pantalla está
   encendido.

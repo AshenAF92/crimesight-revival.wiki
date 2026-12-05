@@ -73,7 +73,30 @@ The controller rumbles 1, 2 or 3 times to tell you which one you're on. It's rem
 
 The camera is analogue: the less you tilt the right stick, the slower it moves.
 
-## 4. On-screen icons
+## 4. Menus and windows
+
+Outside the match (and in Revival's own windows), each button you can press shows your controller's icon
+right in front of its text.
+
+| Where | Buttons |
+|---|---|
+| Any menu or window | **Start** accepts, **B** goes back or closes |
+| Waiting room | **Start** starts the match, **B** leaves, **Back** opens the game settings |
+| Waiting room, players | **Y** picks a player, **D-pad left** kicks them (on an AI, opens its difficulty), **D-pad right** adds players, **D-pad down** removes the empty seats |
+| AI difficulty window | **Y** only this AI / all of them, **X** frees the seat, **B** cancels |
+| Home screen | **Start** Play, **Back** Profile |
+| Settings | **LB / RB** switch tabs, **Back** resets |
+| Profile | **Y** changes your avatar, **Back** shows your results |
+| Room Selection | **Y** forfeits the async match you point at |
+| System Settings in an async match | **Y** Leave for now |
+| Character Selection | **Start** saves (host), **B** cancels, **LB / RB** change page |
+| A guest's stamps and avatars | **Start** downloads, **Y** always accept, **B** no thanks |
+| Teammate's forfeit vote | **Start** yes, **B** no |
+| Settings cog (the wrench in the match) | **D-pad up** |
+| A character's dialogue | **B** skips it |
+| In the match | **D-pad left / right** switches character |
+
+## 5. On-screen icons
 
 While you play with a controller, the help bar at the bottom swaps the keys for **your controller's
 buttons** (Xbox, PlayStation or Switch, depending on the controller connected; even if Steam Input presents it as
@@ -90,7 +113,7 @@ Actions you can't use at that moment (like Cancel) are greyed out, just as with 
 If you get another brand's icons, you can set them: in the game folder, open `BepInEx\csr_live\pad.txt`
 and put `xbox`, `ps` or `sw` as the third value (for example `1,1,ps`).
 
-## 5. Rumble
+## 6. Rumble
 
 | Moment | Rumble |
 |---|---|
@@ -108,9 +131,9 @@ anything, check that rumble is on in Steam's controller settings.
 - **The right stick moves the cursor and R2/L2 click:** Steam is still on the keyboard and mouse template.
   Repeat step 2.
 - **The controller does nothing:** check that Steam Input is on for your controller and that hot reload
-  is on in Mods. The BepInEx log (`BepInEx\LogOutput.log`) should say "[Mando] mando conectado".
+  is on in Mods. The BepInEx log (`BepInEx\LogOutput.log`) should say "[Pad] controller connected".
 - **No controller icons at the bottom:** they load a few seconds after the game starts; move a stick so
-  the bar refreshes. The BepInEx log should say "[Mando] iconos de mando listos".
-- **Xbox icons with a PlayStation or Switch controller:** the log should say "Steam dice que el mando es
-  de tipo…". If it doesn't, set them by hand with `pad.txt` (step 4).
+  the bar refreshes. The BepInEx log should say "[Pad] controller icons ready".
+- **Xbox icons with a PlayStation or Switch controller:** the log should say "Steam says the controller
+  is of type…". If it doesn't, set them by hand with `pad.txt` (step 5).
 - **Start doesn't end the turn:** it only works while the on-screen "Commit Command" button is lit.
