@@ -26,7 +26,7 @@ la opción de su izquierda o su derecha.
 
 Los stickers son reacciones: «¡Hola!», «¡Bien hecho!», «¿En serio?», «¡Por favor!»… Se eligen en la rueda
 de stickers (la configuras en los ajustes) y en Revival puedes añadir los tuyos con
-**[mods](https://github.com/AshenAF92/crimesight-revival/wiki/Novedades-de-Revival#mods-stickers-y-avatares)**.
+**[mods](https://github.com/AshenAF92/crimesight-revival/wiki/Stickers-avatares-y-cursor)**.
 
 ## El canal secreto de Moriarty
 
@@ -51,6 +51,6 @@ de stickers (la configuras en los ajustes) y en Revival puedes añadir los tuyos
   «Entendido» cuando les dices que un personaje lo llevas tú.
 - Si les mandas un sticker, a veces te contestan con otro.
 - En solitario con Irene o Watson, tus indicadores sirven para darle instrucciones a la IA: lo tienes en
-  **[Novedades de Revival](https://github.com/AshenAF92/crimesight-revival/wiki/Novedades-de-Revival#ayudas-en-solitario-para-irene-y-watson)**.
+  **[IA y juego en solitario](https://github.com/AshenAF92/crimesight-revival/wiki/IA-y-juego-en-solitario#en-solitario-con-irene-o-watson)**.
 
 Siguiente: **[Consejos y curiosidades](https://github.com/AshenAF92/crimesight-revival/wiki/Consejos-y-curiosidades)**.

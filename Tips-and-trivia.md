@@ -28,7 +28,7 @@
 - **Move witnesses away bit by bit.** Better towards a hazard (gas, dogs) than into a corner.
 - **A blackout is your best moment.** In the dark, being in the same room isn't enough for Sherlock.
 - **Assail is all or nothing.** If it fails, the villain is exposed and you only have one turn left.
-- **Irene:** your strength is that nobody notices when you steal a character. Use it to pull away
+- **Irene:** when your order wins over Sherlock's, nobody is told. Use it to pull away
   whoever is with the target right on the key turn.
 
 ## Trivia

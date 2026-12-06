@@ -68,8 +68,9 @@ Si dos jugadores dan órdenes al mismo personaje:
   ignorado.
 - **Moriarty no tiene poder sobre el objetivo.** Así que, si un personaje obedece a Moriarty en vez de a
   ti, **ese personaje no es el objetivo**. Esta es una de las pistas más importantes del juego.
-- **Irene** gana a Sherlock y a Watson, pero **sin que se note**.
-- Entre jugadores del mismo bando (por ejemplo, dos Sherlocks) se decide al azar.
+- Entre **Irene** y Sherlock o Watson se decide al azar. Cuando gana la orden de Irene, **no se nota**:
+  Sherlock no se entera.
+- Entre jugadores del mismo bando (por ejemplo, dos Sherlocks) también se decide al azar.
 
 ## Estados de los personajes
 
@@ -102,8 +103,13 @@ poco probable que sean el asesino. Los que están mal también bajan en el orden
 ## Al terminar
 
 Al final de la partida hay una **deducción final**: el bando de Sherlock elige quién cree que es el asesino
-(acertar da puntos) y Moriarty señala a alguien para despistar. Después ves el resultado y los puntos
-ganados. Los puntos que da Revival están en el
-[README](https://github.com/AshenAF92/crimesight-revival/blob/main/README.es.md#qué-funciona).
+y Moriarty señala a alguien para despistar.
+
+- Si alguien del bando de Sherlock acierta quién es el asesino, gana el bando de Sherlock.
+- Si Sherlock y Watson acusan a personajes distintos, solo gana el que acierta; el otro empata.
+- Si nadie acierta, es empate.
+
+Después ves el resultado y los puntos ganados: mira
+[Progreso y puntos](https://github.com/AshenAF92/crimesight-revival/wiki/Progreso-y-puntos).
 
 Siguiente: **[Controles](https://github.com/AshenAF92/crimesight-revival/wiki/Controles)**.

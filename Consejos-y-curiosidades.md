@@ -26,7 +26,7 @@
 - **Aparta a los testigos poco a poco.** Mejor llevarlos hacia un peligro (gas, perros) que a una esquina.
 - **El apagón es tu mejor momento.** A oscuras, a Sherlock no le basta con estar en la misma habitación.
 - **Atacar es un todo o nada.** Si falla, el asesino queda al descubierto y solo te queda un turno.
-- **Irene:** tu fuerza es que no se nota cuando robas un personaje. Úsala para apartar a quien acompañe al
+- **Irene:** cuando tu orden gana a la de Sherlock, nadie se entera. Úsalo para apartar a quien acompañe al
   objetivo justo en el turno clave.
 
 ## Curiosidades

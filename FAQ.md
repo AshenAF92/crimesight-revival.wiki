@@ -11,50 +11,48 @@ copy. Steam has to be running with your account.
 
 Click **More info → Run anyway**. It happens with any new program that doesn't carry a paid signature.
 
+### Something from Revival doesn't show up in the game
+
+Replays, the controller, 3D models, custom scenarios, the Revival Guide and most other in-game extras need
+**BepInEx**. Check it's turned on in **Mods → Settings**. More in
+[Getting started](https://github.com/AshenAF92/crimesight-revival/wiki/Getting-started#bepinex-hot-reload).
+
 ### My friend can't join my match
 
 As the host, your router has to let port **18080 (TCP)** through. The launcher tries to open it by itself;
 if it can't, open it by hand in your router or use a free private network such as **Radmin VPN**,
-**Tailscale** or **ZeroTier**. Details are in the
-[README](https://github.com/AshenAF92/crimesight-revival/blob/main/README.md#if-your-friend-cant-get-in).
+**Tailscale** or **ZeroTier**. Details in
+[Getting started](https://github.com/AshenAF92/crimesight-revival/wiki/Getting-started#if-your-friend-cant-join).
 
 ### Do I lose my progress if I reinstall the game?
 
 No. It's saved in `%APPDATA%\CrimeSightRevival`, outside the game folder. With **Your progress** in the
-launcher you can export it or back it up automatically to the cloud. To start from zero on purpose, use
-**Reset profile…** in that same window.
+launcher you can export it or back it up automatically to the cloud. See
+[Progress and points](https://github.com/AshenAF92/crimesight-revival/wiki/Progress-and-points).
 
-### I can't see my scenarios in the game's list
+### Do achievements and the Project Winter event still work?
 
-- Check they're **turned on** in the creator (20 at most at once) and have no problems marked in red.
-- You need **hot reload** (BepInEx) turned on in **Mods**.
-- If you're in someone else's room, you see that room's scenarios; yours come back when you leave.
+Yes. Steam achievements can still be earned, and the Project Winter event stays open with its avatar
+unlocked. Paid content still depends on owning it on Steam.
 
 ### How do I leave a match without closing the game?
 
-During the command phase, open **"System Settings"** (the wrench, top right) and press **"Forfeit"**. Any
-role can do it from the first turn; it counts as a loss. If another person is on your team, they're asked
-first and have 20 seconds to agree; if they say no or don't answer, the match goes on.
-
-If you simply leave while other people are still playing, you get the loss and an AI plays your role until
-the end.
+During the command phase, open **System Settings** (the wrench, top right) and press **Forfeit**. It counts
+as a loss. If another person is on your team, they're asked first. See
+[Forfeit and rejoining](https://github.com/AshenAF92/crimesight-revival/wiki/Forfeit-and-rejoining).
 
 ### My game crashed or closed in the middle of a match
 
-Your seat is kept for 15 minutes, and if other people are playing, an AI covers your role meanwhile. Open
-the game again (as the host or solo, press **Reopen game** in the launcher; in a friend's room, join their
-session again) and press **Play**: a window asks whether to rejoin. Details in
-**[Revival features](https://github.com/AshenAF92/crimesight-revival/wiki/Revival-features#leaving-a-match-and-training)**.
+Your seat is kept for 15 minutes. Open the game again (as the host or solo, press **Reopen game** in the
+launcher; in a friend's room, join their session again) and press **Play**: a window asks whether to rejoin.
+See [Forfeit and rejoining](https://github.com/AshenAF92/crimesight-revival/wiki/Forfeit-and-rejoining#rejoining-after-a-crash).
 
-In an async match there's no 15-minute limit and no AI takes your role: the match waits for you. Go back to
-it from **Room Selection**.
+In an async match there's no time limit like that: go back to it from **Room Selection**.
 
 ### How do I play a match over several days?
 
-On a community server, tick **Async match** when you create the room. Everyone sends their commands when
-they have time; to leave until later, use **Leave for now** in **System Settings** (it isn't a loss), and
-come back from **Room Selection**. Each turn, a side has 3 days to play. Details in
-**[Revival features](https://github.com/AshenAF92/crimesight-revival/wiki/Revival-features#async-matches)**.
+On a community server, tick **Async match** when you create the room. See
+[Async matches](https://github.com/AshenAF92/crimesight-revival/wiki/Async-matches).
 
 ### I'm not getting Discord pings
 
@@ -67,26 +65,26 @@ come back from **Room Selection**. Each turn, a side has 3 days to play. Details
 ### As Irene, how do I tell the AI Moriarty what to do?
 
 With the stamp "Here is your villain!" on a character, then the "Move" ping on the floor. Step by step in
-**[Revival features](https://github.com/AshenAF92/crimesight-revival/wiki/Revival-features#solo-helpers-for-irene-and-watson)**.
+[AI and solo play](https://github.com/AshenAF92/crimesight-revival/wiki/AI-and-solo-play#irene-telling-moriarty-what-to-do).
 
 ### Can I play with a controller?
 
-Yes, with hot reload (BepInEx) turned on. The buttons, and what you need for your controller, are in
-[Controls](https://github.com/AshenAF92/crimesight-revival/wiki/Controller).
+Yes. The buttons, and what you need for your controller, are in
+[Playing with a controller](https://github.com/AshenAF92/crimesight-revival/wiki/Controller).
 
 ### Can I play on Linux or Steam Deck?
 
-Yes, still being tested. Download `CrimeSightRevival-linux` and follow the steps in the
-[README](https://github.com/AshenAF92/crimesight-revival/blob/main/README.md#linux--steam-deck-testing).
+Yes, though it's still being tested. Download `CrimeSightRevival-linux` and follow the steps in
+[Getting started](https://github.com/AshenAF92/crimesight-revival/wiki/Getting-started#linux--steam-deck-testing).
 
 ### Can I run a server for my community?
 
-Yes, on any computer or VPS with Python. See the server section of the
-[README](https://github.com/AshenAF92/crimesight-revival/blob/main/README.md#running-a-server-for-example-on-a-vps).
+Yes, on any computer or VPS with Python. See
+[Running a server](https://github.com/AshenAF92/crimesight-revival/wiki/Running-a-server).
 
 ### My 3D model or new character doesn't show up
 
-- Check that **hot reload** (BepInEx) is turned on in **Mods → Settings**.
+- Check that BepInEx is turned on in **Mods → Settings**.
 - If the game is open, press **Reload** in the Mods window after adding a model or exporting it again.
 - If the model looks wrong, `BepInEx\LogOutput.log` (in the game folder) has lines starting with
   `[Models]` that say which bones were recognised.
@@ -95,6 +93,12 @@ Yes, on any computer or VPS with Python. See the server section of the
 
 As the host, press **Character Selection** in the game's waiting room and tick who can appear (at least 6).
 Each match picks 6 of the ticked ones at random.
+
+### I can't see my scenarios in the game's list
+
+- Check they're **turned on** in the creator (20 at most at once) and have no problems marked in red.
+- Check that BepInEx is turned on in **Mods → Settings**.
+- If you're in someone else's room, you see that room's scenarios; yours come back when you leave.
 
 ### I found a bug
 

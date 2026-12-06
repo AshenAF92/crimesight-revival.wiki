@@ -36,8 +36,8 @@ whether there will be an Irene and a Watson; empty seats are filled by the AI.
 
 - **Side:** Moriarty. Like him, she knows who the villain and the target are.
 - **Orders:** 1 character per turn.
-- **Her ability:** if Irene and Sherlock order the same character, Irene wins **without Sherlock
-  noticing**. To the other players, Irene looks like just another investigator.
+- **Her ability:** to the other players, Irene looks like just another investigator. If she and Sherlock
+  order the same character, it's decided at random, and when Irene's order wins, **Sherlock isn't told**.
 - **Knows a couple of spots with food**, like Sherlock (marked with a green light).
 - **Can't:** give the Assail order, break fuse boxes or control the target.
 - **Secret communication:** her pings and stamps marked **Team Moriarty** are only seen by Moriarty (for
@@ -59,6 +59,6 @@ Revival has AI for all four roles, with five difficulties (**Easy**, **Normal**,
 **Nightmare**). In the room, **kicking an AI** opens a window to choose its difficulty or free the seat.
 
 If you play **solo as Irene or Watson**, your AI teammate plays on Hard and you can give it instructions
-with your pings. See **[Revival features](https://github.com/AshenAF92/crimesight-revival/wiki/Revival-features)**.
+with your pings. See **[AI and solo play](https://github.com/AshenAF92/crimesight-revival/wiki/AI-and-solo-play)**.
 
 Next: **[Hazards and items](https://github.com/AshenAF92/crimesight-revival/wiki/Hazards-and-items)**.

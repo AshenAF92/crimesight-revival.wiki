@@ -27,7 +27,7 @@ right.
 
 Stamps are reactions: "Hello!", "Nice!", "Really?", "Please!"… You pick them from the stamp wheel (set it up
 in the settings), and in Revival you can add your own with
-**[mods](https://github.com/AshenAF92/crimesight-revival/wiki/Revival-features#mods-stamps-and-avatars)**.
+**[mods](https://github.com/AshenAF92/crimesight-revival/wiki/Stamps-avatars-and-cursor)**.
 
 ## Moriarty's secret channel
 
@@ -52,6 +52,6 @@ in the settings), and in Revival you can add your own with
   you tell them you're taking a character.
 - If you send them a stamp, they sometimes answer with one of their own.
 - Solo as Irene or Watson, your pings give the AI instructions: see
-  **[Revival features](https://github.com/AshenAF92/crimesight-revival/wiki/Revival-features#solo-helpers-for-irene-and-watson)**.
+  **[AI and solo play](https://github.com/AshenAF92/crimesight-revival/wiki/AI-and-solo-play#solo-as-irene-or-watson)**.
 
 Next: **[Tips and trivia](https://github.com/AshenAF92/crimesight-revival/wiki/Tips-and-trivia)**.

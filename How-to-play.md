@@ -69,8 +69,9 @@ If two players order the same character:
   ignored.
 - **Moriarty has no power over the target.** So if a character obeys Moriarty instead of you, **that
   character is not the target**. This is one of the most important clues in the game.
-- **Irene** beats Sherlock and Watson, but **without it showing**.
-- Between players on the same side (two Sherlocks, for example), it's decided at random.
+- Between **Irene** and Sherlock or Watson, it's decided at random. When Irene's order wins, **it doesn't
+  show**: Sherlock isn't told.
+- Between players on the same side (two Sherlocks, for example), it's also decided at random.
 
 ## Character conditions
 
@@ -102,9 +103,15 @@ the villain.
 
 ## At the end
 
-The match ends with a **final deduction**: Sherlock's side picks who they think the villain is (a correct
-guess earns points) and Moriarty points at someone as a decoy. Then you see the result and the points
-earned. The points Revival awards are listed in the
-[README](https://github.com/AshenAF92/crimesight-revival/blob/main/README.md#what-works).
+The match ends with a **final deduction**: Sherlock's side picks who they think the villain is and
+Moriarty points at someone as a decoy.
+
+- If someone on Sherlock's side names the villain, Sherlock's side wins.
+- If Sherlock and Watson accuse different characters, only the one who is right wins; the other gets a
+  draw.
+- If nobody is right, it's a draw.
+
+Then you see the result and the points earned: see
+[Progress and points](https://github.com/AshenAF92/crimesight-revival/wiki/Progress-and-points).
 
 Next: **[Controls](https://github.com/AshenAF92/crimesight-revival/wiki/Controls)**.
