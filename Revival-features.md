@@ -1,9 +1,9 @@
 # Revival features
 
-[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival)
+[← Home](https://github.com/AshenAF92/crimesight-revival/wiki/Home) · [Español](https://github.com/AshenAF92/crimesight-revival/wiki/Novedades-de-Revival)
 
 Everything CRIMESIGHT Revival adds or changes compared to the original game. Each version's list of
-changes is in the [CHANGELOG](https://github.com/Amras95/crimesight-revival/blob/main/CHANGELOG.md), and the
+changes is in the [CHANGELOG](https://github.com/AshenAF92/crimesight-revival/blob/main/CHANGELOG.md), and the
 launcher shows it to you before updating.
 
 ## The launcher
@@ -22,11 +22,9 @@ launcher shows it to you before updating.
 
 ## Playing with a controller
 
-Revival adds controller support (Xbox, PlayStation, Switch, Steam Deck…): the left stick moves the cursor,
-A and B click, the camera uses the right stick, the bumpers and the triggers, and Start commits your turn.
-Every button is listed in [Controls](https://github.com/Amras95/crimesight-revival/wiki/Controller).
-Menus and Revival's own windows work with it too: each button you can press shows your controller's icon
-right in front of its text. Needs hot reload (BepInEx).
+Xbox, PlayStation, Switch and Steam Deck controllers work in matches, menus and Revival's own windows.
+Setup and every button: [Playing with a controller](https://github.com/AshenAF92/crimesight-revival/wiki/Controller).
+Needs hot reload (BepInEx).
 
 ## AI for every role
 
@@ -83,8 +81,6 @@ Nothing changes in matches with more people: there, your teammate is you… or y
   session again) and press **Play**: a window asks whether to rejoin. The match plays back quickly up to
   where it is and you take your role back. After 15 minutes, the AI keeps your role and it counts as a loss.
   Needs hot reload (BepInEx).
-- **Solo training** (game menu): it works, and Moriarty moves the villain and kills like in the original,
-  even though it isn't in the player list.
 
 ## Async matches
 
@@ -110,12 +106,32 @@ Everyone sends their commands when they have time, and the match waits for them.
 - Hosting from the launcher (Host a game, Play solo) has no async matches: the server has to stay on for
   days. Needs hot reload (BepInEx).
 
+## Replays
+
+Every match you finish is saved on your PC, the last 10, and plays again in the game's own replay viewer.
+The Results screen's **Replay** button works again too.
+
+- **Replays**, in the Play menu, lists them with the date, scenario, who played which role and your result.
+  **Delete** removes one, after asking.
+- In the viewer, the arrows change the turn, **Switch Ping Display** shows or hides everyone's orders and
+  **Quit** goes back. With a controller: the D-pad and X.
+- Replays use the game's original look: no 3D models, new characters or avatars.
+- Needs hot reload (BepInEx).
+
+## Discord
+
+- **Rich Presence**: while the game is open from the launcher, your Discord friends see what you're doing
+  (in the menus, in a room or in a match, never your role). Turn it off in **Mods → Settings → Discord Rich
+  Presence**.
+- **Invites**: while your room waits for players, pick **Invite to CRIMESIGHT Revival** from the **+**
+  button in a Discord chat. When your friend accepts, their launcher joins your server and the game asks
+  them to join your room.
+
 ## Mods: stamps and avatars
 
 - Add **your own stamps and avatars** from the launcher (Mods), from any image. A sheet with several stamps
   is split up automatically and their background is removed.
-- Avatars made from a photo **fill the frame** you pick in the game with no gaps: if the picture is cut on
-  one side, it's continued to the edge without distorting the face.
+- Avatars **fill the frame** you pick in the game, with no gaps.
 - They're **shared with the room**: whoever joins downloads the host's, and you can offer yours.
 - They never touch the original stamps or avatars, including the paid ones.
 - **Turn your stamps or avatars on or off** with their switch in **Mods → Stamps & avatars**.
@@ -183,12 +199,10 @@ one:
 - **Irene knows a couple of food spots** from the start, like Sherlock.
 - **Different accusations:** if Sherlock and Watson accuse different characters, only the one who is right
   wins; the other gets a draw.
-- **Fixes:** the fog and character navigation in custom scenarios, and a bug in the game itself that
-  sometimes left the villain walking endlessly and froze the turn.
 - **Quick Match:** with "No preference", one of the game's modes is picked at random (2, 3 or 4 players,
   or 4 with Irene and Watson) and AIs fill the free seats.
 - **Steam achievements:** you still earn them.
 - **The "Project Winter" event** stays open, with its avatar unlocked. Paid content still requires owning
   it on Steam.
 
-Next: **[FAQ](https://github.com/Amras95/crimesight-revival/wiki/FAQ)**.
+Next: **[FAQ](https://github.com/AshenAF92/crimesight-revival/wiki/FAQ)**.

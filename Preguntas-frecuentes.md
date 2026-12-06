@@ -1,6 +1,6 @@
 # Preguntas frecuentes
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/FAQ)
+[← Inicio](https://github.com/AshenAF92/crimesight-revival/wiki/Home-ES) · [English](https://github.com/AshenAF92/crimesight-revival/wiki/FAQ)
 
 ### ¿Necesito comprar algo?
 
@@ -17,7 +17,7 @@ firma de pago.
 Como anfitrión, tu router debe dejar pasar el puerto **18080 (TCP)**. El lanzador lo intenta solo; si no
 lo consigue, ábrelo a mano en el router o usad una red privada gratuita como **Radmin VPN**, **Tailscale** o
 **ZeroTier**. Los detalles están en el
-[README](https://github.com/Amras95/crimesight-revival/blob/main/README.es.md#si-tu-amigo-no-puede-entrar).
+[README](https://github.com/AshenAF92/crimesight-revival/blob/main/README.es.md#si-tu-amigo-no-puede-entrar).
 
 ### ¿Pierdo mi progreso si reinstalo el juego?
 
@@ -25,23 +25,12 @@ No. Se guarda en `%APPDATA%\CrimeSightRevival`, fuera de la carpeta del juego. C
 lanzador puedes exportarlo o hacer copia automática en la nube. Para empezar de cero a propósito, usa
 **Reiniciar perfil…** en esa misma ventana.
 
-### Elegí un escenario personalizado y se jugó otro
-
-Pasa si alguien de la sala no lo tenía al empezar, normalmente porque no tiene la recarga en caliente
-(BepInEx). En la sala, junto a su nombre pone «sin el escenario». Activadla todos en **Mods** o elegid otro
-escenario.
-
 ### No veo mis escenarios en la lista del juego
 
 - Comprueba que están **activados** en el creador (máximo 20 a la vez) y que no tienen problemas marcados
   en rojo.
 - Necesitas la **recarga en caliente** (BepInEx) activada en **Mods**.
 - Si estás en la sala de otra persona, ves los escenarios de esa sala; los tuyos vuelven al salir.
-
-### Mi avatar se ve recortado, como una burbuja o con huecos
-
-Actualiza el lanzador: ahora el avatar llena el marco que elijas, sin huecos, y se prepara de nuevo al
-empezar cada sesión, así que no hace falta volver a añadirlo.
 
 ### ¿Cómo salgo de una partida sin cerrar el juego?
 
@@ -58,7 +47,7 @@ hasta el final.
 Tu sitio se guarda 15 minutos y, si hay más personas jugando, una IA cubre tu papel mientras tanto. Abre el
 juego de nuevo (como anfitrión o en solitario, pulsa **Reabrir el juego** en el lanzador; en la sala de un
 amigo, vuelve a unirte a su sesión) y pulsa **Jugar**: una ventana te pregunta si quieres volver. Más
-detalles en **[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival#salir-de-una-partida-y-entrenamiento)**.
+detalles en **[Novedades de Revival](https://github.com/AshenAF92/crimesight-revival/wiki/Novedades-de-Revival#salir-de-una-partida-y-entrenamiento)**.
 
 En una partida asíncrona no hay límite de 15 minutos y ninguna IA ocupa tu papel: la partida te espera.
 Vuelve a ella desde **Selección de sala**.
@@ -69,7 +58,7 @@ En un servidor de la comunidad, marca **Partida asíncrona** al crear la sala. C
 cuando tiene tiempo; para dejarla hasta luego, usa **Salir por ahora** en los **Ajustes del sistema** (no
 cuenta como derrota), y vuelve desde **Selección de sala**. En cada turno, un bando tiene 3 días para jugar.
 Más detalles en
-**[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival#partidas-asíncronas)**.
+**[Novedades de Revival](https://github.com/AshenAF92/crimesight-revival/wiki/Novedades-de-Revival#partidas-asíncronas)**.
 
 ### No me llegan los avisos de Discord
 
@@ -82,22 +71,22 @@ Más detalles en
 ### Siendo Irene, ¿cómo le digo a Moriarty IA qué hacer?
 
 Con el sticker «¡Aquí tienes a tu asesino!» sobre un personaje y luego el indicador «Moverse» en el suelo.
-Paso a paso en **[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival#ayudas-en-solitario-para-irene-y-watson)**.
+Paso a paso en **[Novedades de Revival](https://github.com/AshenAF92/crimesight-revival/wiki/Novedades-de-Revival#ayudas-en-solitario-para-irene-y-watson)**.
 
 ### ¿Puedo jugar con mando?
 
 Sí, con la recarga en caliente (BepInEx) activada. Los botones y lo que necesitas según tu mando están en
-[Controles](https://github.com/Amras95/crimesight-revival/wiki/Mando).
+[Controles](https://github.com/AshenAF92/crimesight-revival/wiki/Mando).
 
 ### ¿Puedo jugar en Linux o Steam Deck?
 
 Sí, en pruebas. Descarga `CrimeSightRevival-linux` y sigue los pasos del
-[README](https://github.com/Amras95/crimesight-revival/blob/main/README.es.md#linux--steam-deck-en-pruebas).
+[README](https://github.com/AshenAF92/crimesight-revival/blob/main/README.es.md#linux--steam-deck-en-pruebas).
 
 ### ¿Puedo montar un servidor para mi comunidad?
 
 Sí, en cualquier ordenador o VPS con Python. Mira
-[Montar un servidor](https://github.com/Amras95/crimesight-revival/blob/main/README.es.md#montar-un-servidor-por-ejemplo-en-un-vps)
+[Montar un servidor](https://github.com/AshenAF92/crimesight-revival/blob/main/README.es.md#montar-un-servidor-por-ejemplo-en-un-vps)
 en el README.
 
 ### Mi modelo 3D o mi personaje nuevo no aparece
@@ -115,6 +104,6 @@ salir (mínimo 6). En cada partida salen 6 de los marcados, al azar.
 
 ### He encontrado un fallo
 
-Abre una [incidencia en GitHub](https://github.com/Amras95/crimesight-revival/issues) contando qué pasó, en
+Abre una [incidencia en GitHub](https://github.com/AshenAF92/crimesight-revival/issues) contando qué pasó, en
 qué escenario y con qué papel. Si puedes, adjunta el registro del servidor
 (`%APPDATA%\CrimeSightRevival\data\server.log`).

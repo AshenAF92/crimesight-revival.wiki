@@ -1,6 +1,6 @@
 # Controles
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/Controls)
+[← Inicio](https://github.com/AshenAF92/crimesight-revival/wiki/Home-ES) · [English](https://github.com/AshenAF92/crimesight-revival/wiki/Controls)
 
 Estos son los controles por defecto con teclado y ratón. Puedes cambiarlos en **Ajustes del sistema**.
 Durante la partida, la barra de abajo te recuerda los principales.
@@ -42,13 +42,13 @@ Durante la partida, la barra de abajo te recuerda los principales.
 | Responder a un indicador de un aliado | Clic en la opción de la izquierda (**de acuerdo**) o la derecha (**no de acuerdo**) |
 
 Los indicadores puestos sobre un personaje dicen algo de él («Moveré a…», «Sospecho que es el asesino»…).
-Puestos en el suelo o en un mueble, señalan ese sitio. Más en **[Comunicación](https://github.com/Amras95/crimesight-revival/wiki/Comunicaci%C3%B3n)**.
+Puestos en el suelo o en un mueble, señalan ese sitio. Más en **[Comunicación](https://github.com/AshenAF92/crimesight-revival/wiki/Comunicaci%C3%B3n)**.
 
 ## Con mando
 
 También se puede jugar con mando (Xbox, PlayStation, Switch, Steam Deck…): el stick izquierdo mueve el
 cursor, **A / ✕** hace clic y **Start / Options** finaliza el turno. Cómo configurarlo en Steam, todos los
-botones y la vibración, en **[Jugar con mando](https://github.com/Amras95/crimesight-revival/wiki/Mando)**.
+botones y la vibración, en **[Jugar con mando](https://github.com/AshenAF92/crimesight-revival/wiki/Mando)**.
 
 ## Fuera de la partida
 
@@ -57,4 +57,4 @@ botones y la vibración, en **[Jugar con mando](https://github.com/Amras95/crime
 - **Tutorial:** el juego trae un tutorial por pasos (también en **Consejos**, con explicaciones de cada
   peligro). Funciona en Revival y es la mejor forma de refrescar las reglas en diez minutos.
 
-Siguiente: **[Papeles](https://github.com/Amras95/crimesight-revival/wiki/Papeles)**.
+Siguiente: **[Papeles](https://github.com/AshenAF92/crimesight-revival/wiki/Papeles)**.

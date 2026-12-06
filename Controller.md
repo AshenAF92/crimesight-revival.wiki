@@ -1,6 +1,6 @@
 # Playing with a controller
 
-[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Mando)
+[← Home](https://github.com/AshenAF92/crimesight-revival/wiki/Home) · [Español](https://github.com/AshenAF92/crimesight-revival/wiki/Mando)
 
 CRIMESIGHT was designed to be played with a mouse, but with Revival you can play with a controller: Xbox,
 DualSense (PS5), DualShock (PS4), Switch Pro, Steam Deck and similar. The controller moves a cursor around
@@ -76,7 +76,7 @@ The camera is analogue: the less you tilt the right stick, the slower it moves.
 ## 4. Menus and windows
 
 Outside the match (and in Revival's own windows), each button you can press shows your controller's icon
-right in front of its text.
+right in front of its text (**B** has none).
 
 | Where | Buttons |
 |---|---|
@@ -90,6 +90,8 @@ right in front of its text.
 | Room Selection | **Y** forfeits the async match you point at |
 | System Settings in an async match | **Y** Leave for now |
 | Character Selection | **Start** saves (host), **B** cancels, **LB / RB** change page |
+| Replays list | **D-pad up / down** next / previous replay, **D-pad left / right** the replay or its Delete, **B** closes |
+| Watching a replay | **D-pad left / right** previous / next turn, **X** Switch Ping Display, **B** Quit |
 | A guest's stamps and avatars | **Start** downloads, **Y** always accept, **B** no thanks |
 | Teammate's forfeit vote | **Start** yes, **B** no |
 | Settings cog (the wrench in the match) | **D-pad up** |

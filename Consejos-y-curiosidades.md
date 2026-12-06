@@ -1,6 +1,6 @@
 # Consejos y curiosidades
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/Tips-and-trivia)
+[← Inicio](https://github.com/AshenAF92/crimesight-revival/wiki/Home-ES) · [English](https://github.com/AshenAF92/crimesight-revival/wiki/Tips-and-trivia)
 
 ## Si juegas con Sherlock o Watson
 

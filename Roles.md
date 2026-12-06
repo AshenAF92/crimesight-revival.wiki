@@ -1,6 +1,6 @@
 # Roles
 
-[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Papeles)
+[← Home](https://github.com/AshenAF92/crimesight-revival/wiki/Home) · [Español](https://github.com/AshenAF92/crimesight-revival/wiki/Papeles)
 
 There are four roles, two per side. When you create a room you choose how many players there are and
 whether there will be an Irene and a Watson; empty seats are filled by the AI.
@@ -59,6 +59,6 @@ Revival has AI for all four roles, with five difficulties (**Easy**, **Normal**,
 **Nightmare**). In the room, **kicking an AI** opens a window to choose its difficulty or free the seat.
 
 If you play **solo as Irene or Watson**, your AI teammate plays on Hard and you can give it instructions
-with your pings. See **[Revival features](https://github.com/Amras95/crimesight-revival/wiki/Revival-features)**.
+with your pings. See **[Revival features](https://github.com/AshenAF92/crimesight-revival/wiki/Revival-features)**.
 
-Next: **[Hazards and items](https://github.com/Amras95/crimesight-revival/wiki/Hazards-and-items)**.
+Next: **[Hazards and items](https://github.com/AshenAF92/crimesight-revival/wiki/Hazards-and-items)**.

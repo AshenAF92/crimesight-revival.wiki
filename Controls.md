@@ -1,6 +1,6 @@
 # Controls
 
-[← Home](https://github.com/Amras95/crimesight-revival/wiki/Home) · [Español](https://github.com/Amras95/crimesight-revival/wiki/Controles)
+[← Home](https://github.com/AshenAF92/crimesight-revival/wiki/Home) · [Español](https://github.com/AshenAF92/crimesight-revival/wiki/Controles)
 
 These are the default keyboard and mouse controls. You can rebind them in **System Settings**. During a
 match, the bar at the bottom reminds you of the main ones.
@@ -42,13 +42,13 @@ match, the bar at the bottom reminds you of the main ones.
 | Answer an ally's ping | Click the option on its left (**agree**) or right (**disagree**) |
 
 Pings placed on a character say something about them ("I'll move…", "I suspect they are the villain"…).
-Placed on the floor or on furniture, they point at that spot. More in **[Communication](https://github.com/Amras95/crimesight-revival/wiki/Communication)**.
+Placed on the floor or on furniture, they point at that spot. More in **[Communication](https://github.com/AshenAF92/crimesight-revival/wiki/Communication)**.
 
 ## With a controller
 
 You can also play with a controller (Xbox, PlayStation, Switch, Steam Deck…): the left stick moves the
 cursor, **A / ✕** clicks and **Start / Options** commits your turn. How to set it up in Steam, every button
-and the rumble are in **[Playing with a controller](https://github.com/Amras95/crimesight-revival/wiki/Controller)**.
+and the rumble are in **[Playing with a controller](https://github.com/AshenAF92/crimesight-revival/wiki/Controller)**.
 
 ## Outside a match
 
@@ -57,4 +57,4 @@ and the rumble are in **[Playing with a controller](https://github.com/Amras95/c
 - **Tutorial:** the game has a step-by-step tutorial (and **Tips**, explaining each hazard). It works in
   Revival and is the best way to brush up on the rules in ten minutes.
 
-Next: **[Roles](https://github.com/Amras95/crimesight-revival/wiki/Roles)**.
+Next: **[Roles](https://github.com/AshenAF92/crimesight-revival/wiki/Roles)**.

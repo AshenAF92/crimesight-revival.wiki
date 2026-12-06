@@ -1,6 +1,6 @@
 # Cómo se juega
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/How-to-play)
+[← Inicio](https://github.com/AshenAF92/crimesight-revival/wiki/Home-ES) · [English](https://github.com/AshenAF92/crimesight-revival/wiki/How-to-play)
 
 CRIMESIGHT transcurre en **V221B**, una simulación de una mansión aislada por una tormenta de nieve. Dentro
 hay seis personajes (Agatha, Berkeley, Catherine, Dorothy, Ellery y Freeman). Ninguno de ellos es tuyo:
@@ -104,6 +104,6 @@ poco probable que sean el asesino. Los que están mal también bajan en el orden
 Al final de la partida hay una **deducción final**: el bando de Sherlock elige quién cree que es el asesino
 (acertar da puntos) y Moriarty señala a alguien para despistar. Después ves el resultado y los puntos
 ganados. Los puntos que da Revival están en el
-[README](https://github.com/Amras95/crimesight-revival/blob/main/README.es.md#qué-funciona).
+[README](https://github.com/AshenAF92/crimesight-revival/blob/main/README.es.md#qué-funciona).
 
-Siguiente: **[Controles](https://github.com/Amras95/crimesight-revival/wiki/Controles)**.
+Siguiente: **[Controles](https://github.com/AshenAF92/crimesight-revival/wiki/Controles)**.

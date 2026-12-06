@@ -1,6 +1,6 @@
 # Jugar con mando
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/Controller)
+[← Inicio](https://github.com/AshenAF92/crimesight-revival/wiki/Home-ES) · [English](https://github.com/AshenAF92/crimesight-revival/wiki/Controller)
 
 CRIMESIGHT se diseñó para jugarse con ratón, pero con Revival puedes jugar con mando: Xbox, DualSense
 (PS5), DualShock (PS4), Switch Pro, Steam Deck y similares. El mando mueve un cursor por la pantalla, la
@@ -77,7 +77,7 @@ La cámara es analógica: cuanto menos inclines el stick derecho, más despacio 
 ## 4. Menús y ventanas
 
 Fuera de la partida (y en las ventanas propias de Revival), cada botón que puedes pulsar enseña el icono de
-tu mando justo delante de su texto.
+tu mando justo delante de su texto (**B** no lleva).
 
 | Dónde | Botones |
 |---|---|
@@ -91,6 +91,8 @@ tu mando justo delante de su texto.
 | Selección de sala | **Y** te rinde en la partida asíncrona que señalas |
 | Ajustes del sistema en una partida asíncrona | **Y** Salir por ahora |
 | Selección de personajes | **Start** guarda (anfitrión), **B** cancela, **LB / RB** cambian de página |
+| Lista de repeticiones | **Cruceta arriba / abajo** repetición siguiente / anterior, **cruceta izquierda / derecha** la repetición o su Eliminar, **B** cierra |
+| Viendo una repetición | **Cruceta izquierda / derecha** turno anterior / siguiente, **X** Cambiar visualización de indicador, **B** Abandonar |
 | Stickers y avatares de un invitado | **Start** descarga, **Y** aceptar siempre, **B** no, gracias |
 | Votación de rendición de tu compañero | **Start** sí, **B** no |
 | Rueda de ajustes (la llave inglesa en la partida) | **Cruceta arriba** |

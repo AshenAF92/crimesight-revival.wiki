@@ -1,9 +1,9 @@
 # Novedades de Revival
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/Revival-features)
+[← Inicio](https://github.com/AshenAF92/crimesight-revival/wiki/Home-ES) · [English](https://github.com/AshenAF92/crimesight-revival/wiki/Revival-features)
 
 Todo lo que CRIMESIGHT Revival añade o cambia respecto al juego original. La lista de cambios de cada
-versión está en el [CHANGELOG](https://github.com/Amras95/crimesight-revival/blob/main/CHANGELOG.md), y el
+versión está en el [CHANGELOG](https://github.com/AshenAF92/crimesight-revival/blob/main/CHANGELOG.md), y el
 lanzador te la enseña antes de actualizar.
 
 ## El lanzador
@@ -22,11 +22,9 @@ lanzador te la enseña antes de actualizar.
 
 ## Jugar con mando
 
-Revival añade controles con mando (Xbox, PlayStation, Switch, Steam Deck…): el stick izquierdo mueve el
-cursor, A y B hacen clic, la cámara va con el stick derecho, los bumpers y los gatillos, y Start finaliza el
-turno. Todos los botones, en [Controles](https://github.com/Amras95/crimesight-revival/wiki/Mando).
-Los menús y las ventanas propias de Revival también funcionan con él: cada botón que puedes pulsar enseña el
-icono de tu mando justo delante de su texto. Necesita la recarga en caliente (BepInEx).
+Los mandos de Xbox, PlayStation, Switch y Steam Deck funcionan en las partidas, los menús y las ventanas
+propias de Revival. Cómo configurarlo y todos los botones: [Jugar con mando](https://github.com/AshenAF92/crimesight-revival/wiki/Mando).
+Necesita la recarga en caliente (BepInEx).
 
 ## IA para todos los papeles
 
@@ -85,8 +83,6 @@ En partidas con más personas no cambia nada: ahí tu compañero eres tú… o t
   **Reabrir el juego**; en la sala de un amigo, vuelve a unirte a su sesión) y pulsa **Jugar**: una ventana
   te pregunta si quieres volver. La partida se reproduce rápido hasta donde va y recuperas tu papel. Pasados
   15 minutos, la IA se queda con tu papel y cuenta como derrota. Necesita la recarga en caliente (BepInEx).
-- **Entrenamiento en solitario** (menú del juego): funciona, y Moriarty mueve al asesino y mata como en el
-  original, aunque no esté en la lista de jugadores.
 
 ## Partidas asíncronas
 
@@ -111,12 +107,32 @@ sentada. Cada uno manda sus órdenes cuando tiene tiempo, y la partida le espera
 - Al jugar desde el lanzador (Ser anfitrión, Jugar solo) no hay partidas asíncronas: el servidor tiene que
   estar encendido durante días. Necesita la recarga en caliente (BepInEx).
 
+## Repeticiones
+
+Cada partida que terminas se guarda en tu PC, las 10 últimas, y se vuelve a ver en el visor de repeticiones
+del propio juego. El botón **Repetición** de la pantalla de resultados también vuelve a funcionar.
+
+- **Repeticiones**, en el menú Jugar, las muestra con la fecha, el escenario, quién llevó cada papel y tu
+  resultado. **Eliminar** borra una, tras preguntar.
+- En el visor, las flechas cambian de turno, **Cambiar visualización de indicador** muestra u oculta las
+  órdenes de todos y **Abandonar** vuelve. Con mando: la cruceta y X.
+- Las repeticiones usan el aspecto original del juego: sin modelos 3D, personajes nuevos ni avatares.
+- Necesita la recarga en caliente (BepInEx).
+
+## Discord
+
+- **Rich Presence**: mientras el juego está abierto desde el lanzador, tus amigos de Discord ven qué haces
+  (en los menús, en una sala o en una partida, nunca tu papel). Se quita en **Mods → Ajustes → Discord Rich
+  Presence**.
+- **Invitaciones**: mientras tu sala espera jugadores, elige **Invitar a CRIMESIGHT Revival** en el botón
+  **+** de un chat de Discord. Cuando tu amigo acepta, su lanzador entra en tu servidor y el juego le pregunta
+  si quiere unirse a tu sala.
+
 ## Mods: stickers y avatares
 
 - Añade **tus propios stickers y avatares** desde el lanzador (Mods), a partir de cualquier imagen. Una
   lámina con varios stickers se separa sola y se les quita el fondo.
-- Los avatares hechos con una foto **llenan el marco** que elijas en el juego, sin huecos: si la imagen se
-  corta por un lado, se continúa hasta el borde sin deformar la cara.
+- Los avatares **llenan el marco** que elijas en el juego, sin huecos.
 - Se **comparten con la sala**: quien se une se descarga los del anfitrión, y tú puedes ofrecer los tuyos.
 - Nunca tocan los stickers ni avatares originales, tampoco los de pago.
 - **Activa o desactiva tus stickers o tus avatares** con su interruptor en **Mods → Stickers y avatares**.
@@ -187,12 +203,10 @@ como uno nuevo:
 - **Irene conoce un par de sitios con comida** desde el principio, como Sherlock.
 - **Acusaciones distintas:** si Sherlock y Watson acusan a personajes distintos, solo gana el que acierta;
   el otro empata.
-- **Arreglos:** la niebla y la navegación de los personajes en escenarios personalizados, y un fallo del
-  propio juego que a veces dejaba al asesino andando sin fin y colgaba el turno.
 - **Partida rápida:** con «Sin preferencias», se elige al azar uno de los modos del juego (2, 3 o 4
   jugadores, o 4 con Irene y Watson) y las IA llenan los huecos libres.
 - **Logros de Steam:** se siguen consiguiendo.
 - **El evento «Project Winter»** queda abierto, con su avatar desbloqueado. El contenido de pago sigue
   dependiendo de tenerlo en Steam.
 
-Siguiente: **[Preguntas frecuentes](https://github.com/Amras95/crimesight-revival/wiki/Preguntas-frecuentes)**.
+Siguiente: **[Preguntas frecuentes](https://github.com/AshenAF92/crimesight-revival/wiki/Preguntas-frecuentes)**.

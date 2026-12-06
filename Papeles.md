@@ -1,6 +1,6 @@
 # Papeles
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/Roles)
+[← Inicio](https://github.com/AshenAF92/crimesight-revival/wiki/Home-ES) · [English](https://github.com/AshenAF92/crimesight-revival/wiki/Roles)
 
 Hay cuatro papeles, dos por bando. Al crear una sala eliges cuántos jugadores hay y si habrá Irene y
 Watson; los huecos sin persona los ocupa la IA.
@@ -61,6 +61,6 @@ Revival trae IA para los cuatro papeles, con cinco dificultades (**Fácil**, **N
 o dejar el hueco libre.
 
 Si juegas **en solitario con Irene o Watson**, tu compañero IA juega en Difícil y puedes darle
-instrucciones con tus indicadores. Lo explicamos en **[Novedades de Revival](https://github.com/Amras95/crimesight-revival/wiki/Novedades-de-Revival)**.
+instrucciones con tus indicadores. Lo explicamos en **[Novedades de Revival](https://github.com/AshenAF92/crimesight-revival/wiki/Novedades-de-Revival)**.
 
-Siguiente: **[Peligros y objetos](https://github.com/Amras95/crimesight-revival/wiki/Peligros-y-objetos)**.
+Siguiente: **[Peligros y objetos](https://github.com/AshenAF92/crimesight-revival/wiki/Peligros-y-objetos)**.

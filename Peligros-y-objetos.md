@@ -1,6 +1,6 @@
 # Peligros y objetos
 
-[← Inicio](https://github.com/Amras95/crimesight-revival/wiki/Home-ES) · [English](https://github.com/Amras95/crimesight-revival/wiki/Hazards-and-items)
+[← Inicio](https://github.com/AshenAF92/crimesight-revival/wiki/Home-ES) · [English](https://github.com/AshenAF92/crimesight-revival/wiki/Hazards-and-items)
 
 ## Puntos de interés
 
@@ -59,4 +59,4 @@ dentro: comida, un arma, medicamentos, notas u otros objetos.
 
 Corretean de una habitación a otra y, a veces, atacan a los personajes.
 
-Siguiente: **[Comunicación](https://github.com/Amras95/crimesight-revival/wiki/Comunicaci%C3%B3n)**.
+Siguiente: **[Comunicación](https://github.com/AshenAF92/crimesight-revival/wiki/Comunicaci%C3%B3n)**.
