@@ -17,6 +17,9 @@ Pon a los personajes tus propios modelos 3D y animaciones desde **Mods → Model
 - **Se comparten con la sala:** en tu sala todos ven tus modelos. Si entras en la sala de otro con los tuyos,
   se le ofrecen al anfitrión; si los acepta, todos los ven en los personajes que el anfitrión no ha cambiado.
   Los modelos descargados se borran al cerrarse la sala.
+- **Mods de los invitados** (**Mods → Ajustes**): cuando hosteas y alguien entra con sus propios modelos,
+  elige **Preguntarme** (se te pregunta en el juego y en el lanzador), **Aceptar siempre** o **No aceptar
+  nunca**. Solo afecta a los modelos 3D: los stickers y avatares de los invitados se añaden siempre.
 
 ## Personajes nuevos
 
