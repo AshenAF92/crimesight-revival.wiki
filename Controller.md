@@ -92,7 +92,7 @@ right in front of its text (**B** has none).
 | Character Selection | **Start** saves (host), **B** cancels, **LB / RB** change page |
 | Replays list | **D-pad up / down** next / previous replay, **D-pad left / right** the replay or its Delete, **B** closes |
 | Watching a replay | **D-pad left / right** previous / next turn, **X** Switch Ping Display, **B** Quit |
-| A guest's stamps and avatars | **Start** downloads, **Y** always accept, **B** no thanks |
+| A guest's 3D models | **Start** downloads, **Y** always accept, **B** no thanks |
 | Teammate's forfeit vote | **Start** yes, **B** no |
 | Settings cog (the wrench in the match) | **D-pad up** |
 | A character's dialogue | **B** skips it |

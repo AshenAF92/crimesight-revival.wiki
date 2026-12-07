@@ -40,8 +40,8 @@ mods\
 - Before you join someone's room, you see their mods: **Download and join** or **Don't join**. Their mods are
   downloaded as temporary ones, yours are paused during the match, and when you leave the temporary ones are
   deleted and yours come back.
-- If you join with mods of your own, they're offered to the host, who can accept them (or choose **Always
-  accept**). Then everyone in the room sees them.
+- If you join with stamps and avatars of your own, they're added to the room and everyone sees them (the
+  host needs hot reload on). Only 3D models ask the host first.
 - Mod changes never apply mid-match: they wait for the menu, so everyone keeps the same list.
 
 ## Custom cursor

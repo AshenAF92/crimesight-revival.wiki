@@ -31,7 +31,8 @@ todo lo que cambia Revival.
 
 Cuando sale una versión nueva, el lanzador te avisa al abrirlo, te enseña las novedades y eliges
 **Actualizar ahora** o **Ahora no** (queda un aviso junto al número de versión). Para jugar con otras
-personas, lo mejor es que todos tengáis la misma versión.
+personas, todos necesitáis la misma versión: solo puedes entrar en un servidor con la misma versión que tu
+lanzador, y el lanzador te avisa si no coinciden.
 
 ## BepInEx (recarga en caliente)
 

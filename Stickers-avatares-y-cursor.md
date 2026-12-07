@@ -41,8 +41,8 @@ mods\
 - Antes de entrar en la sala de alguien, ves sus mods: **Descargar y unirme** o **No unirme**. Sus mods se
   descargan como temporales, los tuyos quedan en pausa durante la partida, y al salir se borran los
   temporales y vuelven los tuyos.
-- Si entras con mods tuyos, se le ofrecen al anfitrión, que puede aceptarlos (o elegir **Aceptar
-  siempre**). Entonces los ve toda la sala.
+- Si entras con stickers y avatares tuyos, se añaden a la sala y los ve todo el mundo (el anfitrión
+  necesita la recarga en caliente activada). Solo los modelos 3D se le preguntan antes al anfitrión.
 - Los cambios de mods nunca se aplican en mitad de una partida: esperan al menú, para que todos tengan la
   misma lista.
 

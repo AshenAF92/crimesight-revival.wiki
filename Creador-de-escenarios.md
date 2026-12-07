@@ -8,7 +8,11 @@ como uno nuevo. Los escenarios originales no se tocan nunca.
 - Mueve, gira, quita o repite habitaciones; cambia puertas por muebles o pasadizos; elige por qué ventanas
   entran los perros salvajes, dónde hay gas y dónde empiezan los personajes. El creador avisa de lo que
   impediría jugar el escenario.
-- **Prueba rápida** lo enseña en el juego, en el «Escenario de pruebas (CSR)», sin guardarlo.
+- Las habitaciones pueden venir de **cualquier escenario del juego**, elegidas de una lista agrupada por
+  tamaño. Clic derecho en una pared para puertas, ventanas y gas; arrastra el **Área de salida** donde
+  quieras. **Deshacer** y **Rehacer** funcionan con cada cambio.
+- Al guardar sigues en el mismo escenario, y el creador pregunta antes de salir con cambios sin guardar o de
+  borrar uno.
 - Cada escenario guardado aparece en la **lista de escenarios del juego** con su nombre, y su nombre sale en
   el título del caso al empezar.
 - Guarda todos los que quieras, con hasta **20 activados** a la vez. Los desactivados conservan su diseño.

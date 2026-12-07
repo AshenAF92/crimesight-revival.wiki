@@ -31,8 +31,9 @@ everything Revival changed.
 ## Updates
 
 When a new version is out, the launcher tells you on launch, shows what's new and lets you choose
-**Update now** or **Not now** (a notice stays next to the version number). To play with other people, it's
-best if everyone has the same version.
+**Update now** or **Not now** (a notice stays next to the version number). To play with other people,
+everyone needs the same version: you can only join a server running the same version as your launcher,
+and the launcher tells you if they differ.
 
 ## BepInEx (hot reload)
 

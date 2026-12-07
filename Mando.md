@@ -93,7 +93,7 @@ tu mando justo delante de su texto (**B** no lleva).
 | Selección de personajes | **Start** guarda (anfitrión), **B** cancela, **LB / RB** cambian de página |
 | Lista de repeticiones | **Cruceta arriba / abajo** repetición siguiente / anterior, **cruceta izquierda / derecha** la repetición o su Eliminar, **B** cierra |
 | Viendo una repetición | **Cruceta izquierda / derecha** turno anterior / siguiente, **X** Cambiar visualización de indicador, **B** Abandonar |
-| Stickers y avatares de un invitado | **Start** descarga, **Y** aceptar siempre, **B** no, gracias |
+| Modelos 3D de un invitado | **Start** descarga, **Y** aceptar siempre, **B** no, gracias |
 | Votación de rendición de tu compañero | **Start** sí, **B** no |
 | Rueda de ajustes (la llave inglesa en la partida) | **Cruceta arriba** |
 | Diálogo de un personaje | **B** lo salta |
