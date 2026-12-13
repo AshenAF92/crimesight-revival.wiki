@@ -19,6 +19,8 @@ enseña antes de actualizar.
   por Discord. [Partidas asíncronas](https://github.com/AshenAF92/crimesight-revival/wiki/Partidas-as%C3%ADncronas)
 - **Repeticiones** de tus 10 últimas partidas, Rich Presence e invitaciones de Discord.
   [Repeticiones y Discord](https://github.com/AshenAF92/crimesight-revival/wiki/Repeticiones-y-Discord)
+- **Ver partidas** públicas en curso, con hasta 4 espectadores cada una.
+  [Ver partidas](https://github.com/AshenAF92/crimesight-revival/wiki/Ver-partidas)
 - **Mando:** Xbox, PlayStation, Switch y Steam Deck.
   [Jugar con mando](https://github.com/AshenAF92/crimesight-revival/wiki/Mando)
 - **Tu progreso en tu PC**, con exportación, copia en la nube y reinicio, y los puntos de cada resultado y

@@ -23,4 +23,4 @@ The Results screen's **Replay** button works again too.
   them to join your room.
 - **Async match pings:** see [Async matches](https://github.com/AshenAF92/crimesight-revival/wiki/Async-matches#discord-pings).
 
-Next: **[Stamps, avatars and cursor](https://github.com/AshenAF92/crimesight-revival/wiki/Stamps-avatars-and-cursor)**.
+Next: **[Watching matches](https://github.com/AshenAF92/crimesight-revival/wiki/Watching-matches)**.

@@ -38,6 +38,7 @@ todos los papeles, partidas asíncronas, repeticiones, mods y más. Necesitas te
 - **[Rendirse y volver](https://github.com/AshenAF92/crimesight-revival/wiki/Rendirse-y-volver)**
 - **[Partidas asíncronas](https://github.com/AshenAF92/crimesight-revival/wiki/Partidas-as%C3%ADncronas)**
 - **[Repeticiones y Discord](https://github.com/AshenAF92/crimesight-revival/wiki/Repeticiones-y-Discord)**
+- **[Ver partidas](https://github.com/AshenAF92/crimesight-revival/wiki/Ver-partidas)**
 - **[Stickers, avatares y cursor](https://github.com/AshenAF92/crimesight-revival/wiki/Stickers-avatares-y-cursor)**
 - **[Modelos 3D y personajes nuevos](https://github.com/AshenAF92/crimesight-revival/wiki/Modelos-3D-y-personajes-nuevos)**
 - **[Creador de escenarios](https://github.com/AshenAF92/crimesight-revival/wiki/Creador-de-escenarios)**

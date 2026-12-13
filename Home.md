@@ -38,6 +38,7 @@ role, async matches, replays, mods and more. You need to own CRIMESIGHT on Steam
 - **[Forfeit and rejoining](https://github.com/AshenAF92/crimesight-revival/wiki/Forfeit-and-rejoining)**
 - **[Async matches](https://github.com/AshenAF92/crimesight-revival/wiki/Async-matches)**
 - **[Replays and Discord](https://github.com/AshenAF92/crimesight-revival/wiki/Replays-and-Discord)**
+- **[Watching matches](https://github.com/AshenAF92/crimesight-revival/wiki/Watching-matches)**
 - **[Stamps, avatars and cursor](https://github.com/AshenAF92/crimesight-revival/wiki/Stamps-avatars-and-cursor)**
 - **[3D models and new characters](https://github.com/AshenAF92/crimesight-revival/wiki/3D-models-and-new-characters)**
 - **[Scenario Creator](https://github.com/AshenAF92/crimesight-revival/wiki/Scenario-Creator)**

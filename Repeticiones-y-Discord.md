@@ -23,4 +23,4 @@ del propio juego. El botón **Repetición** de la pantalla de resultados tambié
   si quiere unirse a tu sala.
 - **Avisos de partidas asíncronas:** mira [Partidas asíncronas](https://github.com/AshenAF92/crimesight-revival/wiki/Partidas-as%C3%ADncronas#avisos-por-discord).
 
-Siguiente: **[Stickers, avatares y cursor](https://github.com/AshenAF92/crimesight-revival/wiki/Stickers-avatares-y-cursor)**.
+Siguiente: **[Ver partidas](https://github.com/AshenAF92/crimesight-revival/wiki/Ver-partidas)**.

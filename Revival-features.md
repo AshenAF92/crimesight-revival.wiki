@@ -19,6 +19,8 @@ them before updating.
   [Async matches](https://github.com/AshenAF92/crimesight-revival/wiki/Async-matches)
 - **Replays** of your last 10 matches, Discord Rich Presence and invites.
   [Replays and Discord](https://github.com/AshenAF92/crimesight-revival/wiki/Replays-and-Discord)
+- **Watch** public matches in progress, up to 4 spectators each.
+  [Watching matches](https://github.com/AshenAF92/crimesight-revival/wiki/Watching-matches)
 - **Controller support:** Xbox, PlayStation, Switch and Steam Deck.
   [Playing with a controller](https://github.com/AshenAF92/crimesight-revival/wiki/Controller)
 - **Your progress on your PC**, with export, cloud backup and reset, and the points for every result and
