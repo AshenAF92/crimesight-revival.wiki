@@ -17,7 +17,8 @@ enseña antes de actualizar.
   [Rendirse y volver](https://github.com/AshenAF92/crimesight-revival/wiki/Rendirse-y-volver)
 - **Partidas asíncronas** en servidores de la comunidad: una partida a lo largo de varios días, con avisos
   por Discord. [Partidas asíncronas](https://github.com/AshenAF92/crimesight-revival/wiki/Partidas-as%C3%ADncronas)
-- **Repeticiones** de tus 10 últimas partidas, Rich Presence e invitaciones de Discord.
+- **Repeticiones** de tus 10 últimas partidas (con candado para las que quieras guardar), tal como se
+  jugaron; Rich Presence e invitaciones de Discord.
   [Repeticiones y Discord](https://github.com/AshenAF92/crimesight-revival/wiki/Repeticiones-y-Discord)
 - **Ver partidas** públicas en curso, con hasta 4 espectadores cada una.
   [Ver partidas](https://github.com/AshenAF92/crimesight-revival/wiki/Ver-partidas)

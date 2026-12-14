@@ -17,7 +17,8 @@ them before updating.
   [Forfeit and rejoining](https://github.com/AshenAF92/crimesight-revival/wiki/Forfeit-and-rejoining)
 - **Async matches** on community servers: play a match over several days, with Discord pings.
   [Async matches](https://github.com/AshenAF92/crimesight-revival/wiki/Async-matches)
-- **Replays** of your last 10 matches, Discord Rich Presence and invites.
+- **Replays** of your last 10 matches (lock the ones you want to keep), shown as they were played;
+  Discord Rich Presence and invites.
   [Replays and Discord](https://github.com/AshenAF92/crimesight-revival/wiki/Replays-and-Discord)
 - **Watch** public matches in progress, up to 4 spectators each.
   [Watching matches](https://github.com/AshenAF92/crimesight-revival/wiki/Watching-matches)

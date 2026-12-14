@@ -9,6 +9,10 @@ Pon a los personajes tus propios modelos 3D y animaciones desde **Mods → Model
 - Mete archivos `.fbx` o `.glb` (o una subcarpeta con un modelo y sus texturas) en `mods\models\` y elige a
   qué personaje sustituye cada uno. Los modelos humanoides (Mixamo, VRChat/Unity, VRoid, Blender, DAZ,
   MMD…) se ajustan solos, y en ellos se ven las animaciones del juego.
+- La fila de cada personaje también muestra los modelos de **Sherlock** y **Moriarty** del juego, y la del
+  **Traidor** admite el modelo de la **Superviviente**. Cada fila solo muestra los modelos que le van.
+- Un personaje con el modelo de otro mantiene las proporciones de ese modelo, y lo que sujeta se queda en
+  sus manos.
 - **Tus propias animaciones:** sustituye el reposo, el andar o el correr de cualquier personaje por una
   animación `.fbx` o `.glb` (por ejemplo de Mixamo), en los modelos del juego o en los tuyos.
 - Los materiales transparentes (cristal, lentes…) mantienen su transparencia, también en los modelos `.fbx`.
@@ -31,12 +35,14 @@ sustituir a uno:
   sitio ocupa; sin retrato, se hace uno a partir de su modelo.
 - Siempre juega como el personaje cuyo sitio ocupa.
 - Los personajes nuevos se comparten con la sala igual que los modelos.
-- Los personajes de tipo **Traidor** todavía no salen en las partidas.
+- Un personaje nuevo también puede ser de tipo **Traidor**: entra en el sorteo del traidor con la misma
+  probabilidad que el original. En las partidas se sigue llamando el Traidor.
 
 ## Selección de personajes
 
 El botón **Selección de personajes** de la sala de espera del juego (junto a «Manual online») enseña a todos
 los personajes con su retrato, su nombre y su modelo 3D girando. El anfitrión marca quién puede salir
-(mínimo 6), y se guarda para la próxima vez. Los demás pueden verlo, pero no cambiarlo.
+(mínimo 6), y se guarda para la próxima vez. Los demás pueden verlo, pero no cambiarlo. En las salas de
+Project Winter también muestra los traidores.
 
 Siguiente: **[Creador de escenarios](https://github.com/AshenAF92/crimesight-revival/wiki/Creador-de-escenarios)**.

@@ -7,11 +7,18 @@
 Cada partida que terminas se guarda en tu PC, las 10 últimas, y se vuelve a ver en el visor de repeticiones
 del propio juego. El botón **Repetición** de la pantalla de resultados también vuelve a funcionar.
 
-- **Repeticiones**, en el menú Jugar, las muestra con la fecha, el escenario, quién llevó cada papel y tu
-  resultado. **Eliminar** borra una, tras preguntar.
+- **Repeticiones**, en el menú Jugar, las muestra con tu papel, el escenario, la fecha, tu resultado y quién
+  jugó. **Eliminar** borra una, tras preguntar.
+- Ponle el **candado** a una repetición para guardarla: con candado se guarda para siempre y no cuenta entre
+  las 10 últimas. Quítale el candado para borrarla.
 - En el visor, las flechas cambian de turno, **Cambiar visualización de indicador** muestra u oculta las
   órdenes de todos y **Abandonar** vuelve. Con mando: la cruceta y X.
-- Las repeticiones usan el aspecto original del juego: sin modelos 3D, personajes nuevos ni avatares.
+- **Tal como se jugó:** cada repetición muestra su partida con los modelos 3D, las animaciones y los
+  personajes nuevos (nombres, frases y retratos) que tenía, no los mods que tengas puestos ahora. Las
+  guardadas antes de la 1.5.3 usan los mods que tengas puestos ahora.
+- Las repeticiones se guardan en la carpeta propia de Revival (`%APPDATA%\CrimeSightRevival\replays`), así
+  que quitar BepInEx no las borra. Las de partidas con los mismos mods comparten sus archivos, y al borrar
+  una también se borran los archivos que ya no necesita ninguna otra.
 
 ## Discord
 
