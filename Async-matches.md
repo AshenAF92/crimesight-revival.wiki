@@ -5,6 +5,7 @@
 On a community server (**Custom server**), tick **Async match** when you create a room: nobody has to play
 in one sitting. Everyone sends their commands when they have time, and the match waits for them.
 
+- **In the room:** **Room Info** says **Public · Async match** (or Private), so everyone who joins knows.
 - **Leave for now:** in **System Settings**, next to **Forfeit** (**Y** on a controller). It isn't a loss,
   and nobody plays for you while you're away: no AI takes your role.
 - **Come back:** your async matches are listed in **Room Selection**, only to their players. They show

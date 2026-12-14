@@ -5,6 +5,8 @@
 En un servidor de la comunidad (**Servidor propio**), marca **Partida asíncrona** al crear la sala: nadie
 tiene que jugar de una sentada. Cada uno manda sus órdenes cuando tiene tiempo, y la partida le espera.
 
+- **En la sala:** **Información de sala** dice **Pública · Partida asíncrona** (o Privada), para que lo sepa
+  todo el que entre.
 - **Salir por ahora:** en los **Ajustes del sistema**, junto a **Penalización** (**Y** con el mando). No
   cuenta como derrota, y nadie juega por ti mientras no estás: ninguna IA ocupa tu papel.
 - **Volver:** tus partidas asíncronas salen en **Selección de sala**, solo para sus jugadores. Enseñan

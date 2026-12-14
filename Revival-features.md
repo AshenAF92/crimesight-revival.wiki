@@ -44,6 +44,9 @@ them before updating.
 - **Reveal Partner (Detective Team):** a room setting (off by default, as in the original game). When the
   host turns it on, Sherlock sees Watson's icon next to his name in the player list, and Watson sees
   Sherlock's.
+- **Room settings:** the waiting room's Match Settings also shows the room's Max. Turns and Reveal Partner.
+  New rooms and **Reset to Default** use the original game's defaults (90 seconds per turn, 10 turns), with
+  the stage on Random.
 - **Watson finds food** every turn again. The ability relied on the official server, and Revival brings it
   back.
 

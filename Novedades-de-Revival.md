@@ -44,6 +44,9 @@ enseña antes de actualizar.
 - **Revelar compañero (equipo detective):** un ajuste de sala (desactivado por defecto, como en el juego
   original). Si el anfitrión lo activa, Sherlock ve el icono de Watson junto a su nombre en la lista de
   jugadores, y Watson ve el de Sherlock.
+- **Ajustes de la sala:** los Ajustes del juego de la sala de espera también muestran el Máximo de turnos y
+  Revelar compañero. Las salas nuevas y **Restablecer valores predeterminados** usan los valores del juego
+  original (90 segundos por turno, 10 turnos), con el escenario en Aleatorio.
 - **Watson descubre comida** cada turno otra vez. La habilidad dependía del servidor oficial, y Revival la
   recupera.
 
