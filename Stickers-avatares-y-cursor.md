@@ -38,11 +38,11 @@ mods\
 
 ## En salas de otros
 
-- Antes de entrar en la sala de alguien, ves sus mods: **Descargar y unirme** o **No unirme**. Sus mods se
-  descargan como temporales, los tuyos quedan en pausa durante la partida, y al salir se borran los
-  temporales y vuelven los tuyos.
-- Si entras con stickers y avatares tuyos, se añaden a la sala y los ve todo el mundo (el anfitrión
-  necesita la recarga en caliente activada). Solo los modelos 3D se le preguntan antes al anfitrión.
+- Al unirte a una sala que usa stickers, avatares o modelos 3D que no tienes (desde la lista de salas, una
+  invitación, su ID o la partida rápida), el juego pregunta antes: **Descargar y unirme** o **No unirme**. Sus mods se descargan como temporales y se borran
+  al salir.
+- Tus stickers y avatares van contigo: los ve todo el mundo en la sala (si entras en el servidor de alguien,
+  el anfitrión necesita la recarga en caliente activada).
 - Los cambios de mods nunca se aplican en mitad de una partida: esperan al menú, para que todos tengan la
   misma lista.
 

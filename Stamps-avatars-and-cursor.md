@@ -37,11 +37,11 @@ mods\
 
 ## In other people's rooms
 
-- Before you join someone's room, you see their mods: **Download and join** or **Don't join**. Their mods are
-  downloaded as temporary ones, yours are paused during the match, and when you leave the temporary ones are
-  deleted and yours come back.
-- If you join with stamps and avatars of your own, they're added to the room and everyone sees them (the
-  host needs hot reload on). Only 3D models ask the host first.
+- When you join a room that uses stamps, avatars or 3D models you don't have (from the room list, an invite,
+  its room ID or Quick Match), the game asks first: **Download and join** or **Don't join**. Their mods are downloaded as temporary ones and deleted
+  when you leave.
+- Your own stamps and avatars go with you: everyone in the room sees them (when you join someone's server,
+  the host needs hot reload on).
 - Mod changes never apply mid-match: they wait for the menu, so everyone keeps the same list.
 
 ## Custom cursor

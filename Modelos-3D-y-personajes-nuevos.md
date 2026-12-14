@@ -14,12 +14,10 @@ Pon a los personajes tus propios modelos 3D y animaciones desde **Mods → Model
 - Los materiales transparentes (cristal, lentes…) mantienen su transparencia, también en los modelos `.fbx`.
 - Para que encajen perfectos, el lanzador crea un esqueleto por personaje a partir de tu copia del juego. El
   `README.txt` de la carpeta de modelos explica cómo usarlo en Blender.
-- **Se comparten con la sala:** en tu sala todos ven tus modelos. Si entras en la sala de otro con los tuyos,
-  se le ofrecen al anfitrión; si los acepta, todos los ven en los personajes que el anfitrión no ha cambiado.
-  Los modelos descargados se borran al cerrarse la sala.
-- **Mods de los invitados** (**Mods → Ajustes**): cuando hosteas y alguien entra con sus propios modelos,
-  elige **Preguntarme** (se te pregunta en el juego y en el lanzador), **Aceptar siempre** o **No aceptar
-  nunca**. Solo afecta a los modelos 3D: los stickers y avatares de los invitados se añaden siempre.
+- **Se comparten con la sala:** en una sala todos ven los modelos de todos los que están en ella. Si dos
+  jugadores cambian el mismo personaje, gana el que entró antes en la sala (el anfitrión cuando juegas en su
+  servidor). Si entras en el servidor de alguien, el anfitrión necesita la recarga en caliente activada. Los
+  modelos descargados se borran al salir.
 
 ## Personajes nuevos
 

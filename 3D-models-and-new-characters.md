@@ -14,12 +14,9 @@ Give the characters your own 3D models and animations from **Mods → Models**.
 - Transparent materials (glass, lenses…) stay see-through, in `.fbx` models too.
 - For a perfect fit, the launcher makes one skeleton per character from your copy of the game. The
   `README.txt` in the models folder explains how to use it in Blender.
-- **Shared with the room:** everyone in your room sees your models. If you join someone else's room with
-  your own, they're offered to the host; if they accept, everyone sees them on the characters the host
-  hasn't changed. Downloaded models are deleted when the room closes.
-- **Guests' mods** (**Mods → Settings**): when you host and someone joins with their own models, choose
-  **Ask me** (you're asked in the game and in the launcher), **Always accept** or **Never accept**. This is
-  only for 3D models: guests' stamps and avatars are always added.
+- **Shared with the room:** everyone in a room sees the models of everyone in it. When two players change
+  the same character, the one who came into the room first wins (the host when you play on their server).
+  When you join someone's server, the host needs hot reload on. Downloaded models are deleted when you leave.
 
 ## New characters
 
