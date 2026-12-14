@@ -17,8 +17,8 @@ The Results screen's **Replay** button works again too.
   (names, lines and portraits) it had, not the mods you have on now.
 - Replays are saved in Revival's own folder (`%APPDATA%\CrimeSightRevival\replays`), so removing BepInEx
   keeps them. Each replay is one `.replay` file that carries its match's mods, so you can share it as it is:
-  put it in that folder on the other PC and it shows up in their list. Replays saved before 1.5.5 are
-  deleted on the update.
+  put it in that folder on the other PC and it shows up in their list. Replays saved before 1.5.5 don't
+  show in the list.
 
 ## Discord
 
