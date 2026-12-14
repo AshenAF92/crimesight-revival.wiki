@@ -41,9 +41,9 @@ them before updating.
 - **Revival Guide:** a button in the Play menu, next to Tutorial, that explains what Revival adds, with
   your controller's buttons if you use one.
 - **Revival Credits:** a button in the Options window, under Staff Credits.
-- **Reveal Partner (Detective Team):** a room setting (off by default, as in the original game). When the
-  host turns it on, Sherlock sees Watson's icon next to his name in the player list, and Watson sees
-  Sherlock's.
+- **Reveal Partner:** a room setting (off by default, as in the original game). When the
+  host turns it on, every Sherlock and Watson sees the icons of the whole detective team in the player
+  list, as Moriarty and Irene always see each other's.
 - **Room settings:** the waiting room's Match Settings also shows the room's Max. Turns and Reveal Partner.
   New rooms and **Reset to Default** use the original game's defaults (90 seconds per turn, 10 turns), with
   the stage on Random.

@@ -41,9 +41,9 @@ enseña antes de actualizar.
 - **Guía Revival:** un botón en el menú Jugar, junto a Tutorial, que explica lo que añade Revival, con los
   botones de tu mando si usas uno.
 - **Créditos Revival:** un botón en la ventana de Opciones, debajo de Títulos de crédito.
-- **Revelar compañero (equipo detective):** un ajuste de sala (desactivado por defecto, como en el juego
-  original). Si el anfitrión lo activa, Sherlock ve el icono de Watson junto a su nombre en la lista de
-  jugadores, y Watson ve el de Sherlock.
+- **Revelar compañero:** un ajuste de sala (desactivado por defecto, como en el juego
+  original). Si el anfitrión lo activa, cada Sherlock y Watson ve los iconos de todo el equipo detective
+  en la lista de jugadores, igual que Moriarty e Irene siempre ven los del otro.
 - **Ajustes de la sala:** los Ajustes del juego de la sala de espera también muestran el Máximo de turnos y
   Revelar compañero. Las salas nuevas y **Restablecer valores predeterminados** usan los valores del juego
   original (90 segundos por turno, 10 turnos), con el escenario en Aleatorio.
