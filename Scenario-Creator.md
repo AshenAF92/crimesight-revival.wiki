@@ -18,7 +18,9 @@ one. The original scenarios are never changed.
 - Save as many as you like, with up to **20 turned on** at once. The ones turned off keep their design.
 - **Export / Import** shares them as `.csrstage` files. They only hold the room layout, nothing from the
   game: the creator reads the rooms from your own copy.
-- **In a room**, everyone downloads the host's scenarios when joining. With a custom scenario picked, the
-  match can't start until everyone has it: the name of whoever is missing it says so ("loading stage…").
+- **In a room**, like mods: your turned-on scenarios go with you, and the room's list has the scenarios of
+  everyone in it, on any server. When you join a room with scenarios you don't have, the game asks first,
+  together with its other mods. With a custom scenario picked, the match can't start until everyone has it:
+  the name of whoever is missing it says so ("loading stage…").
 
 Next: **[FAQ](https://github.com/AshenAF92/crimesight-revival/wiki/FAQ)**.

@@ -91,14 +91,15 @@ Yes, on any computer or VPS with Python. See
 
 ### How do I choose which characters can appear?
 
-As the host, press **Character Selection** in the game's waiting room and tick who can appear (at least 6).
+As the host (on other servers, as the room's creator), press **Character Selection** in the game's waiting room and tick who can appear (at least 6).
 Each match picks 6 of the ticked ones at random.
 
 ### I can't see my scenarios in the game's list
 
 - Check they're **turned on** in the creator (20 at most at once) and have no problems marked in red.
 - Check that BepInEx is turned on in **Mods → Settings**.
-- If you're in someone else's room, you see that room's scenarios; yours come back when you leave.
+- In a room, the list has the scenarios of everyone in it, yours included. On a dedicated server started
+  without `--accept-player-mods`, only the server's own show.
 
 ### I found a bug
 

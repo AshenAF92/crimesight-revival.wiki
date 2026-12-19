@@ -14,8 +14,10 @@ Para jugar con amigos de vez en cuando, basta con **Ser anfitrión** en el lanza
 3. Los jugadores usan «Servidor propio» con `IP_O_DOMINIO:18080` y la contraseña.
 4. Opcional: `--mods-dir CARPETA` ofrece a los jugadores los mods de esa carpeta (misma estructura que la
    carpeta de mods del lanzador; necesita `pip install pillow`).
-5. Opcional: `--stages-dir CARPETA` ofrece a los jugadores los escenarios del creador que haya en esa
-   carpeta (los `.json` de `%APPDATA%\CrimeSightRevival\mods\stages`).
+5. Opcional: `--stages-dir CARPETA` añade a todas las salas los escenarios del creador que haya en esa
+   carpeta (los `.json` de `%APPDATA%\CrimeSightRevival\mods\stages`). Con `--accept-player-mods`, los
+   mods, modelos 3D y escenarios que traen los jugadores llegan a las salas en las que entran, como en un
+   servidor que alguien hospeda; sin él, solo se usan los del propio servidor.
 6. Las partidas asíncronas vienen activadas; `--no-async` las desactiva. Se guardan en memoria: reiniciar el
    servidor las termina.
 7. Opcional, avisos por Discord de las partidas asíncronas: `--discord ARCHIVO`, un JSON que se queda en el

@@ -18,8 +18,9 @@ como uno nuevo. Los escenarios originales no se tocan nunca.
 - Guarda todos los que quieras, con hasta **20 activados** a la vez. Los desactivados conservan su diseño.
 - **Exportar / Importar** los comparte como archivos `.csrstage`. Solo guardan la distribución de las
   habitaciones, nada del juego: el creador lee las habitaciones de tu propia copia.
-- **En una sala**, todos se bajan los escenarios del anfitrión al unirse. Con un escenario propio elegido, la
-  partida no puede empezar hasta que todos lo tienen: el nombre de quien falta lo indica («cargando
-  escenario…»).
+- **En una sala**, como los mods: tus escenarios activados van contigo y la lista de la sala junta los de
+  todos los que están en ella, en cualquier servidor. Al entrar en una sala con escenarios que no tienes, el
+  juego pregunta antes, junto con sus otros mods. Con un escenario propio elegido, la partida no puede
+  empezar hasta que todos lo tienen: el nombre de quien falta lo indica («cargando escenario…»).
 
 Siguiente: **[Preguntas frecuentes](https://github.com/AshenAF92/crimesight-revival/wiki/Preguntas-frecuentes)**.

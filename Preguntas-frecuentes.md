@@ -95,7 +95,7 @@ Sí, en cualquier ordenador o VPS con Python. Mira
 
 ### ¿Cómo elijo qué personajes pueden salir?
 
-Si eres el anfitrión, pulsa **Selección de personajes** en la sala de espera del juego y marca quién puede
+Si eres el anfitrión (en otros servidores, si creaste la sala), pulsa **Selección de personajes** en la sala de espera del juego y marca quién puede
 salir (mínimo 6). En cada partida salen 6 de los marcados, al azar.
 
 ### No veo mis escenarios en la lista del juego
@@ -103,7 +103,8 @@ salir (mínimo 6). En cada partida salen 6 de los marcados, al azar.
 - Comprueba que están **activados** en el creador (máximo 20 a la vez) y que no tienen problemas marcados
   en rojo.
 - Comprueba que BepInEx está activado en **Mods → Ajustes**.
-- Si estás en la sala de otra persona, ves los escenarios de esa sala; los tuyos vuelven al salir.
+- En una sala, la lista tiene los escenarios de todos los que están en ella, los tuyos incluidos. En un
+  servidor dedicado iniciado sin `--accept-player-mods`, solo salen los del propio servidor.
 
 ### He encontrado un fallo
 

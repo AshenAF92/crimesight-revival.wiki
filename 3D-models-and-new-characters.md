@@ -39,8 +39,8 @@ A model can also be a **new character** (**Mods → Models → New characters**)
 ## Character Selection
 
 The **Character Selection** button in the game's waiting room (next to "Online Manual") shows every
-character with their portrait, name and spinning 3D model. The host ticks who can appear (at least 6), and
-it's saved for next time. The other players can look but can't change it. In Project Winter rooms it also
+character with their portrait, name and spinning 3D model. The host (on other servers, the room's creator) ticks who
+can appear (at least 6), and it's saved for next time. The other players can look but can't change it. In Project Winter rooms it also
 lists the traitors.
 
 Next: **[Scenario Creator](https://github.com/AshenAF92/crimesight-revival/wiki/Scenario-Creator)**.

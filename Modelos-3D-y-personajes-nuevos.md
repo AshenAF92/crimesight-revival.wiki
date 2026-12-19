@@ -41,8 +41,8 @@ sustituir a uno:
 ## Selección de personajes
 
 El botón **Selección de personajes** de la sala de espera del juego (junto a «Manual online») enseña a todos
-los personajes con su retrato, su nombre y su modelo 3D girando. El anfitrión marca quién puede salir
-(mínimo 6), y se guarda para la próxima vez. Los demás pueden verlo, pero no cambiarlo. En las salas de
+los personajes con su retrato, su nombre y su modelo 3D girando. El anfitrión (en otros servidores, quien creó la sala)
+marca quién puede salir (mínimo 6), y se guarda para la próxima vez. Los demás pueden verlo, pero no cambiarlo. En las salas de
 Project Winter también muestra los traidores.
 
 Siguiente: **[Creador de escenarios](https://github.com/AshenAF92/crimesight-revival/wiki/Creador-de-escenarios)**.

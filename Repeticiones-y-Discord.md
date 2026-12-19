@@ -14,7 +14,9 @@ del propio juego. El botón **Repetición** de la pantalla de resultados tambié
 - En el visor, las flechas cambian de turno, **Cambiar visualización de indicador** muestra u oculta las
   órdenes de todos y **Abandonar** vuelve. Con mando: la cruceta y X.
 - **Tal como se jugó:** cada repetición muestra su partida con los modelos 3D, las animaciones y los
-  personajes nuevos (nombres, frases y retratos) que tenía, no los mods que tengas puestos ahora.
+  personajes nuevos (nombres, frases y retratos) que tenía, no los mods que tengas puestos ahora. Una
+  partida en un escenario propio también lo guarda tal como era: el de otro jugador, o el tuyo aunque lo
+  cambies después.
 - Las repeticiones se guardan en la carpeta propia de Revival (`%APPDATA%\CrimeSightRevival\replays`), así
   que quitar BepInEx no las borra. Cada repetición es un solo archivo `.replay` que lleva los mods de su
   partida, así que puedes compartirla tal cual: ponla en esa carpeta en el otro PC y aparece en su lista. Las

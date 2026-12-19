@@ -14,7 +14,8 @@ The Results screen's **Replay** button works again too.
 - In the viewer, the arrows change the turn, **Switch Ping Display** shows or hides everyone's orders and
   **Quit** goes back. With a controller: the D-pad and X.
 - **As it was played:** each replay shows its match with the 3D models, animations and new characters
-  (names, lines and portraits) it had, not the mods you have on now.
+  (names, lines and portraits) it had, not the mods you have on now. A match on a custom scenario keeps
+  that scenario too, as it was: someone else's, or yours after you change it.
 - Replays are saved in Revival's own folder (`%APPDATA%\CrimeSightRevival\replays`), so removing BepInEx
   keeps them. Each replay is one `.replay` file that carries its match's mods, so you can share it as it is:
   put it in that folder on the other PC and it shows up in their list. Replays saved before 1.5.5 don't

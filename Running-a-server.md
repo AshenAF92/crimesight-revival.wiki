@@ -15,8 +15,10 @@ now and then, **Host a game** in the launcher is enough.
 3. Players use "Custom server" with `IP_OR_DOMAIN:18080` and the password.
 4. Optional: `--mods-dir FOLDER` offers players the mods in that folder (same layout as the launcher's mods
    folder; needs `pip install pillow`).
-5. Optional: `--stages-dir FOLDER` offers players the Scenario Creator scenarios in that folder (the `.json`
-   files from `%APPDATA%\CrimeSightRevival\mods\stages`).
+5. Optional: `--stages-dir FOLDER` adds the Scenario Creator scenarios in that folder to every room (the
+   `.json` files from `%APPDATA%\CrimeSightRevival\mods\stages`). With `--accept-player-mods`, the mods,
+   3D models and scenarios players bring reach the rooms they join, like on a server someone hosts; without
+   it, only the server's own are used.
 6. Async matches are on by default; `--no-async` turns them off. They're kept in memory: restarting the
    server ends them.
 7. Optional, Discord pings for async matches: `--discord FILE`, a JSON file kept on the server (never share
