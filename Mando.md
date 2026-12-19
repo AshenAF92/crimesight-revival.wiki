@@ -91,7 +91,7 @@ tu mando justo delante de su texto (**B** no lleva).
 | Selección de sala | **Y** te rinde en la partida asíncrona que señalas |
 | Ajustes del sistema en una partida asíncrona | **Y** Salir por ahora |
 | Selección de personajes | **Start** guarda (anfitrión), **B** cancela, **LB / RB** cambian de página |
-| Lista de repeticiones | **Cruceta arriba / abajo** repetición siguiente / anterior, **cruceta izquierda / derecha** la repetición o su Eliminar, **B** cierra |
+| Lista de repeticiones | **Cruceta arriba / abajo** repetición siguiente / anterior, **cruceta izquierda / derecha** la repetición, su candado o su Eliminar, **Start** confirma la eliminación, **B** cierra |
 | Viendo una repetición | **Cruceta izquierda / derecha** turno anterior / siguiente, **X** Cambiar visualización de indicador, **B** Abandonar |
 | Mods de una sala (antes de entrar) | **Start** descarga y entra, **B** no entra |
 | Votación de rendición de tu compañero | **Start** sí, **B** no |

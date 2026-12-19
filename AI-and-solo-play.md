@@ -9,7 +9,7 @@ friends.
 
 - **Empty seats** in a room are filled with AI (`AI_1 (Normal)`…). When a friend joins, they take an AI's
   seat.
-- **Five difficulties:** Easy, Normal, Hard, Expert and Nightmare. **Kick an AI** to open a window where you
+- **Five difficulties:** Easy, Normal, Hard, Expert and Nightmare. The **wrench** next to an AI opens a window where you
   choose its difficulty (with a line explaining each one), apply it to every AI at once, or free the seat
   for a friend.
 - **Each level plays to its name:** Easy makes many mistakes, Normal some, Hard fewer, Expert rarely and

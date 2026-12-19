@@ -56,7 +56,7 @@ whether there will be an Irene and a Watson; empty seats are filled by the AI.
 ## Playing against the AI
 
 Revival has AI for all four roles, with five difficulties (**Easy**, **Normal**, **Hard**, **Expert** and
-**Nightmare**). In the room, **kicking an AI** opens a window to choose its difficulty or free the seat.
+**Nightmare**). In the room, the **wrench** next to an AI opens a window to choose its difficulty or free the seat.
 
 If you play **solo as Irene or Watson**, your AI teammate plays on Hard and you can give it instructions
 with your pings. See **[AI and solo play](https://github.com/AshenAF92/crimesight-revival/wiki/AI-and-solo-play)**.

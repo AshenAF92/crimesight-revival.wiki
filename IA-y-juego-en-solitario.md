@@ -9,7 +9,7 @@ ellos.
 
 - **Los huecos libres** de una sala se llenan con IA (`IA_1 (Normal)`…). Cuando entra un amigo, ocupa el
   sitio de una IA.
-- **Cinco dificultades:** Fácil, Normal, Difícil, Experto y Pesadilla. **Expulsa a una IA** para abrir una
+- **Cinco dificultades:** Fácil, Normal, Difícil, Experto y Pesadilla. La **llave inglesa** junto a una IA abre una
   ventana en la que eliges su dificultad (con una frase que explica cada una), la aplicas a todas las IA a
   la vez o dejas el hueco libre para un amigo.
 - **Cada nivel juega como dice su nombre:** Fácil comete muchos errores, Normal algunos, Difícil menos,

@@ -57,7 +57,7 @@ Watson; los huecos sin persona los ocupa la IA.
 ## Jugar contra la IA
 
 Revival trae IA para los cuatro papeles, con cinco dificultades (**Fácil**, **Normal**, **Difícil**,
-**Experto** y **Pesadilla**). En la sala, **expulsar a una IA** abre una ventana para elegir su dificultad
+**Experto** y **Pesadilla**). En la sala, la **llave inglesa** junto a una IA abre una ventana para elegir su dificultad
 o dejar el hueco libre.
 
 Si juegas **en solitario con Irene o Watson**, tu compañero IA juega en Difícil y puedes darle

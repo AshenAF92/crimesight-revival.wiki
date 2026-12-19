@@ -21,6 +21,6 @@ one. The original scenarios are never changed.
 - **In a room**, like mods: your turned-on scenarios go with you, and the room's list has the scenarios of
   everyone in it, on any server. When you join a room with scenarios you don't have, the game asks first,
   together with its other mods. With a custom scenario picked, the match can't start until everyone has it:
-  the name of whoever is missing it says so ("loading stage…").
+  the name of whoever is missing it says so ("loading scenario…").
 
 Next: **[FAQ](https://github.com/AshenAF92/crimesight-revival/wiki/FAQ)**.
