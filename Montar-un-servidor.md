@@ -27,6 +27,16 @@ Para jugar con amigos de vez en cuando, basta con **Ser anfitrión** en el lanza
    (OAuth2), con `http://localhost:18089/discord` añadido como redirección. Los jugadores solo comparten con
    tu servidor el ID y el nombre de su cuenta de Discord.
 
+8. Opcional, una página de administración: `--admin-password OTRA_CONTRASEÑA` (o la variable de entorno
+   `CSR_ADMIN_PASSWORD`) y abre `http://IP_O_DOMINIO:18080/revival/admin`. Muestra las salas y partidas (a
+   quién espera una partida asíncrona y su plazo), los jugadores conectados, los stickers, avatares, modelos
+   3D y escenarios que comparten los jugadores, las últimas partidas y el registro del servidor. Desde ella
+   puedes cerrar una sala atascada, desconectar a un jugador, quitar algo que ha compartido un jugador (queda
+   rechazado para ese jugador), enviar un aviso y reiniciar el servidor. Reiniciar solo lo vuelve a poner en
+   marcha si algo lo arranca de nuevo, como un servicio de systemd con `Restart=always`. Sin la opción, la
+   página no existe. La página no va cifrada (HTTP normal), así que usa una contraseña que no uses en ningún
+   otro sitio.
+
 La contraseña protege la sincronización de perfiles: el juego solo se identifica con su ID de Steam,
 así que un servidor sin contraseña permitiría a cualquiera hacerse pasar por otro jugador.
 

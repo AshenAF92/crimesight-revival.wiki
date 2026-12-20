@@ -23,7 +23,7 @@
 | **Play solo** | Matches against the AI on your PC. |
 | **Host a game** | Your friends connect to your PC. The launcher tries to open your router's port and gives you the address to share. |
 | **Join a friend** | Enter the address your host friend gives you. |
-| **Custom server** | Join a community server, with its password if it has one. |
+| **Custom server** | Join a community server, with its password if it has one. Before you connect, the panel shows how many people are online, the open rooms and the matches being played. |
 
 The launcher is in your game's language (all 11 of the game's languages). **Restore original game** undoes
 everything Revival changed.
@@ -77,6 +77,6 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 ```
 
 Linux is still being tested. If something doesn't work, please
-[open an issue](https://github.com/AshenAF92/crimesight-revival/issues).
+tell us in our [Discord bug reports channel](https://discord.gg/RAdXm7RQA3).
 
 Next: **[How to play](https://github.com/AshenAF92/crimesight-revival/wiki/How-to-play)**.

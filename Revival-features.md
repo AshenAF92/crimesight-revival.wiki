@@ -49,5 +49,9 @@ them before updating.
   the stage on Random.
 - **Watson finds food** every turn again. The ability relied on the official server, and Revival brings it
   back.
+- **The taskbar button flashes** when the match needs you and the game is in the background: the countdown,
+  each turn, the final deduction and the end of the match.
+- **Server announcements:** a community server can show a message along the top of the screen, such as a
+  planned restart. Times in it show in your own time zone.
 
 Next: **[FAQ](https://github.com/AshenAF92/crimesight-revival/wiki/FAQ)**.

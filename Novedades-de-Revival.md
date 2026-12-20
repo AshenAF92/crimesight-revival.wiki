@@ -49,5 +49,9 @@ enseña antes de actualizar.
   original (90 segundos por turno, 10 turnos), con el escenario en Aleatorio.
 - **Watson descubre comida** cada turno otra vez. La habilidad dependía del servidor oficial, y Revival la
   recupera.
+- **El botón de la barra de tareas parpadea** cuando la partida te necesita y el juego está en segundo plano:
+  la cuenta atrás, cada turno, la deducción final y el final de la partida.
+- **Avisos del servidor:** un servidor de la comunidad puede mostrar un mensaje en la parte de arriba de la
+  pantalla, como un reinicio previsto. Las horas que incluya se ven en tu propia zona horaria.
 
 Siguiente: **[Preguntas frecuentes](https://github.com/AshenAF92/crimesight-revival/wiki/Preguntas-frecuentes)**.

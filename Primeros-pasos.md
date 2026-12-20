@@ -22,7 +22,7 @@
 | **Jugar solo** | Partidas contra la IA en tu PC. |
 | **Ser anfitrión** | Tus amigos se conectan a tu PC. El lanzador intenta abrir el puerto del router y te da la dirección para pasársela. |
 | **Unirme a un amigo** | Escribes la dirección que te pase tu amigo anfitrión. |
-| **Servidor propio** | Entras en un servidor de la comunidad, con su contraseña si la tiene. |
+| **Servidor propio** | Entras en un servidor de la comunidad, con su contraseña si la tiene. Antes de conectarte, el panel muestra cuánta gente hay conectada, las salas abiertas y las partidas en juego. |
 
 El lanzador sale en el idioma de tu juego (los 11 idiomas del juego). **Dejar el juego original** deshace
 todo lo que cambia Revival.
@@ -77,6 +77,6 @@ WINEDLLOVERRIDES="winhttp=n,b" %command%
 ```
 
 Linux todavía está en pruebas. Si algo no funciona, por favor
-[abre una incidencia](https://github.com/AshenAF92/crimesight-revival/issues).
+cuéntanoslo en nuestro [canal de fallos de Discord](https://discord.gg/RAdXm7RQA3).
 
 Siguiente: **[Cómo se juega](https://github.com/AshenAF92/crimesight-revival/wiki/C%C3%B3mo-se-juega)**.

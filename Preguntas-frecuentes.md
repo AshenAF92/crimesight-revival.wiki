@@ -108,6 +108,6 @@ salir (mínimo 6). En cada partida salen 6 de los marcados, al azar.
 
 ### He encontrado un fallo
 
-Abre una [incidencia en GitHub](https://github.com/AshenAF92/crimesight-revival/issues) contando qué pasó, en
-qué escenario y con qué papel. Si puedes, adjunta el registro del servidor
-(`%APPDATA%\CrimeSightRevival\data\server.log`).
+Pulsa **Informar de un fallo** abajo en el lanzador. Guarda un zip en tu Escritorio con los registros y tu última
+repetición, y abre nuestro [canal de fallos de Discord](https://discord.gg/RAdXm7RQA3). Cuenta allí qué pasó, en
+qué escenario y con qué papel, y adjunta el zip.

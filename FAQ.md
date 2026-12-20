@@ -103,6 +103,6 @@ Each match picks 6 of the ticked ones at random.
 
 ### I found a bug
 
-Open an [issue on GitHub](https://github.com/AshenAF92/crimesight-revival/issues) explaining what happened,
-on which scenario and with which role. If you can, attach the server log
-(`%APPDATA%\CrimeSightRevival\data\server.log`).
+Press **Report a bug** at the bottom of the launcher. It saves a zip on your Desktop with the logs and your last
+replay, and opens our [Discord bug reports channel](https://discord.gg/RAdXm7RQA3). Post there what happened, on
+which scenario and with which role, and attach the zip.
