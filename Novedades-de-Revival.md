@@ -33,7 +33,7 @@ enseña antes de actualizar.
   [Stickers, avatares y cursor](https://github.com/AshenAF92/crimesight-revival/wiki/Stickers-avatares-y-cursor)
 - **Modelos 3D, animaciones y personajes nuevos**, y Selección de personajes para elegir quién sale.
   [Modelos 3D y personajes nuevos](https://github.com/AshenAF92/crimesight-revival/wiki/Modelos-3D-y-personajes-nuevos)
-- **Tus propios escenarios**, recolocando las habitaciones de la mansión.
+- **Tus propios escenarios**, recolocando las habitaciones de la mansión, y los que comparten otros jugadores.
   [Creador de escenarios](https://github.com/AshenAF92/crimesight-revival/wiki/Creador-de-escenarios)
 
 ## Dentro del juego

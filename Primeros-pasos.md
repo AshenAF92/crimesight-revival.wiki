@@ -24,7 +24,7 @@
 | **Unirme a un amigo** | Escribes la dirección que te pase tu amigo anfitrión. |
 | **Servidor propio** | Entras en un servidor de la comunidad, con su contraseña si la tiene. Antes de conectarte, el panel muestra cuánta gente hay conectada, las salas abiertas y las partidas en juego. |
 
-El lanzador sale en el idioma de tu juego (los 11 idiomas del juego). **Dejar el juego original** deshace
+El lanzador sale en el idioma de tu juego (los 11 idiomas del juego). **Juego → Dejar el juego original** deshace
 todo lo que cambia Revival.
 
 ## Actualizaciones
@@ -46,7 +46,7 @@ el juego abierto (**recarga en caliente**).
   instala en la carpeta del juego junto al plugin de Revival. El primer arranque tarda un minuto mientras se
   prepara.
 - Si la descarga falla, puedes jugar igualmente sin él, y el lanzador lo vuelve a intentar la próxima vez.
-- **Mods → Ajustes → Quitar BepInEx** (o **Dejar el juego original**) lo quita. El lanzador no lo vuelve a
+- **Mods → Ajustes → Quitar BepInEx** (o **Juego → Dejar el juego original**) lo quita. El lanzador no lo vuelve a
   instalar hasta que pulses **Activar**.
 
 ## Si tu amigo no puede entrar

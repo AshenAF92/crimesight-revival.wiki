@@ -27,6 +27,9 @@ Unity 2020.3 with IL2CPP. The server address (`https://cott-game.cs.konami.net`)
 the server drives the turn phases, hands out items and decides hazards and murders; the visual
 simulation runs on the client. Community server extras: `POST /revival/sync` (profiles), `GET /revival/info`,
 `GET /revival/mods` (the room's mod pack) and `GET/POST /revival/discord` (linking Discord for async pings).
+The project's public server also keeps the scenario catalog (`--catalog`, `server/catalog.py`):
+`/revival/catalog` to browse, get, publish and remove scenarios; each launcher keeps its publish keys in
+`catalog.json` in its settings folder.
 
 **Mods (`server/modpack.py`, `server/modimage.py`, `launcher/modinject.py`):**
 

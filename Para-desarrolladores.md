@@ -28,7 +28,9 @@ propio juego. La API es `POST /cott/api/index.php` y las partidas van por WebSoc
 servidor marca las fases del turno, reparte objetos y decide peligros y asesinatos; la simulación visual
 va en el cliente. Extras del servidor comunitario: `POST /revival/sync` (perfiles), `GET /revival/info`,
 `GET /revival/mods` (paquete de mods de la sala) y `GET/POST /revival/discord` (vincular Discord para los
-avisos de las partidas asíncronas).
+avisos de las partidas asíncronas). El servidor público del proyecto guarda además el catálogo de escenarios
+(`--catalog`, `server/catalog.py`): `/revival/catalog` para explorar, obtener, publicar y quitar escenarios;
+cada lanzador guarda sus claves de publicación en `catalog.json`, en su carpeta de ajustes.
 
 **Mods (`server/modpack.py`, `server/modimage.py`, `launcher/modinject.py`):**
 

@@ -33,7 +33,7 @@ them before updating.
   [Stamps, avatars and cursor](https://github.com/AshenAF92/crimesight-revival/wiki/Stamps-avatars-and-cursor)
 - **3D models, animations and new characters**, and Character Selection to choose who appears.
   [3D models and new characters](https://github.com/AshenAF92/crimesight-revival/wiki/3D-models-and-new-characters)
-- **Your own scenarios**, made by rearranging the mansion's rooms.
+- **Your own scenarios**, made by rearranging the mansion's rooms, and the ones other players share.
   [Scenario Creator](https://github.com/AshenAF92/crimesight-revival/wiki/Scenario-Creator)
 
 ## In the game

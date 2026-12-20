@@ -25,7 +25,7 @@
 | **Join a friend** | Enter the address your host friend gives you. |
 | **Custom server** | Join a community server, with its password if it has one. Before you connect, the panel shows how many people are online, the open rooms and the matches being played. |
 
-The launcher is in your game's language (all 11 of the game's languages). **Restore original game** undoes
+The launcher is in your game's language (all 11 of the game's languages). **Game → Restore original game** undoes
 everything Revival changed.
 
 ## Updates
@@ -45,7 +45,7 @@ It also makes mod changes show up while the game is open (**hot reload**).
 - It's **on by default**. The launcher downloads it from its GitHub (34 MB, not bundled) and installs it in
   the game folder with Revival's plugin. The first game start takes about a minute while it sets up.
 - If the download fails, you can still play without it, and the launcher tries again next time.
-- **Mods → Settings → Remove BepInEx** (or **Restore original game**) takes it out. The launcher won't
+- **Mods → Settings → Remove BepInEx** (or **Game → Restore original game**) takes it out. The launcher won't
   install it again until you press **Turn on**.
 
 ## If your friend can't join
