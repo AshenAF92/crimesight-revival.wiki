@@ -32,8 +32,9 @@ Para jugar con amigos de vez en cuando, basta con **Ser anfitrión** en el lanza
    quién espera una partida asíncrona y su plazo), los jugadores conectados, los stickers, avatares, modelos
    3D y escenarios que comparten los jugadores, las últimas partidas y el registro del servidor. Desde ella
    puedes cerrar una sala atascada, desconectar a un jugador, quitar algo que ha compartido un jugador (queda
-   rechazado para ese jugador), enviar un aviso y reiniciar el servidor. Reiniciar solo lo vuelve a poner en
-   marcha si algo lo arranca de nuevo, como un servicio de systemd con `Restart=always`. Sin la opción, la
+   rechazado para ese jugador), enviar un aviso, dejar que
+   [una IA externa](Para-desarrolladores#jugador-ia) juegue en un asiento de IA y reiniciar el
+   servidor. Reiniciar solo lo vuelve a poner en marcha si algo lo arranca de nuevo, como un servicio de systemd con `Restart=always`. Sin la opción, la
    página no existe. La página no va cifrada (HTTP normal), así que usa una contraseña que no uses en ningún
    otro sitio.
 

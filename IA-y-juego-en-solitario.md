@@ -14,11 +14,10 @@ ellos.
   la vez o dejas el hueco libre para un amigo.
 - **Cada nivel juega como dice su nombre:** Fácil comete muchos errores, Normal algunos, Difícil menos,
   Experto pocas veces y Pesadilla ninguno. **Pesadilla** además aprende cómo juegas de tus partidas
-  anteriores en ese servidor; hasta que tengas 3 partidas de al menos 3 turnos en ese papel, juega como
-  Experto.
-- **Las IA usan todas las órdenes** de un jugador: además de mover, registrar y Atacar, recogen objetos,
-  curan, dan comida, usan el gas lacrimógeno, atacan a perros y traidores, rompen y arreglan cajas
-  de fusibles, arreglan fugas de gas y abren pasadizos secretos. Las fáciles se dejan las más difíciles.
+  anteriores en ese servidor; empieza cuando tienes 3 partidas de al menos 3 turnos en ese papel.
+- **Las IA usan todas las órdenes** de su papel: además de mover, registrar y Atacar, recogen objetos,
+  curan, dan comida, usan el gas lacrimógeno, atacan a perros y traidores, rompen cajas de
+  fusibles (solo Moriarty) y las arreglan, arreglan fugas de gas y abren pasadizos secretos. Las fáciles se dejan las más difíciles.
 - **Sin trampas:** una IA solo planea con lo que puede saber un jugador en su papel.
 - **Partida rápida** con «Sin preferencias» elige al azar uno de los modos del juego (2, 3 o 4 jugadores, o
   4 con Irene y Watson) y llena los huecos libres con IA.

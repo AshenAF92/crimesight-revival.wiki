@@ -82,8 +82,7 @@ If two players order the same character:
 | **Fatigue** | After moving 3 areas, can only move 2 the next turn. | Wears off the next turn. |
 | **Critical** | Two or more conditions at once: moves 1 area and can barely see. **Can't act as a witness.** | Remove the conditions. |
 
-Hungry or injured characters **can't be controlled by anyone** (not even Moriarty), so they're unlikely to be
-the villain.
+Hungry or injured characters **can still be given orders**, but they move less or act later.
 
 ## Moriarty's Assail and the final turn
 

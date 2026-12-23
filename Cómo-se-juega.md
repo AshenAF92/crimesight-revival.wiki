@@ -81,8 +81,7 @@ Si dos jugadores dan órdenes al mismo personaje:
 | **Fatiga** | Tras moverse 3 áreas, solo puede moverse 2 el turno siguiente. | Se va sola al turno siguiente. |
 | **Crítico** | Dos o más estados a la vez: se mueve 1 área y apenas ve. **No sirve de testigo.** | Quitarle los estados. |
 
-Los personajes con hambre o heridas **no pueden ser controlados por nadie** (ni por Moriarty), así que es
-poco probable que sean el asesino. Los que están mal también bajan en el orden de actuación.
+Los personajes con hambre o heridas **pueden seguir recibiendo órdenes**, pero se mueven menos o actúan más tarde.
 
 ## El ataque de Moriarty y el último turno
 

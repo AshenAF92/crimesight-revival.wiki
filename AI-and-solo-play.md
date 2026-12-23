@@ -13,11 +13,11 @@ friends.
   choose its difficulty (with a line explaining each one), apply it to every AI at once, or free the seat
   for a friend.
 - **Each level plays to its name:** Easy makes many mistakes, Normal some, Hard fewer, Expert rarely and
-  Nightmare none. **Nightmare** also learns how you play from your previous matches on that server; until
-  you have 3 matches of at least 3 turns in that role, it plays like Expert.
-- **AIs use every order** a player has: besides moving, searching and Assailing, they pick up items, heal,
-  give food, use Tear Gas Spray, attack dogs and traitors, break and fix fuse boxes, fix gas leaks and open
-  secret passages. Easy ones leave the trickiest out.
+  Nightmare none. **Nightmare** also learns how you play from your previous matches on that server; that
+  starts once you have 3 matches of at least 3 turns in that role.
+- **AIs use every order** their role has: besides moving, searching and Assailing, they pick up items, heal,
+  give food, use Tear Gas Spray, attack dogs and traitors, break fuse boxes (only Moriarty) and fix them, fix gas
+  leaks and open secret passages. Easy ones leave the trickiest out.
 - **No cheating:** an AI only plans with what a player in its role can know.
 - **Quick Match** with "No preference" picks one of the game's modes at random (2, 3 or 4 players, or 4
   with Irene and Watson) and fills the free seats with AI.

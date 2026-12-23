@@ -33,8 +33,8 @@ now and then, **Host a game** in the launcher is enough.
    async match waits for, and its deadline), the connected players, the stamps, avatars, 3D models and
    scenarios players share, the recent matches and the server log. From it you can close a stuck room,
    disconnect a player, remove something a player shared (it stays refused for that player), send an
-   announcement and restart the server. Restarting only brings it back if something starts it again, such
-   as a systemd service with `Restart=always`. Without the option, the page doesn't exist. The page isn't
+   announcement, let [an outside AI](For-developers#ai-player) play an AI seat and restart the
+   server. Restarting only brings it back if something starts it again, such as a systemd service with `Restart=always`. Without the option, the page doesn't exist. The page isn't
    encrypted (plain HTTP), so use a password you don't use anywhere else.
 
 The password protects profile sync: the game only identifies itself with its Steam ID, so a server

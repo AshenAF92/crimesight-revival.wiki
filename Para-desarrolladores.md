@@ -10,7 +10,8 @@
   actualización, si el archivo cambia en la subida; si no, enseña el mensaje del commit.
 - `plugin/`: código del plugin opcional de BepInEx y su `.dll` ya compilado. Se compila contra los ensamblados
   que genera BepInEx 6 (IL2CPP) en `BepInEx\interop` al arrancar el juego por primera vez; no se incluye
-  ningún archivo del juego.
+  ningún archivo del juego. Si lo cambias, vuelve a compilarlo y sube también el `.dll`: una prueba comprueba que
+  coinciden.
 - Cada vez que se sube algo a `main`, GitHub Actions compila el `.exe` en Windows y publica una release
   (`.github/workflows/release.yml`). Los lanzadores instalados la descargan, comprueban su huella
   SHA-256 y se sustituyen solos.
@@ -19,6 +20,81 @@
   (`.github/workflows/checks.yml`). Para pasarlas tú: `python -m unittest discover -s tests -v`.
 - Scripts sin lanzador: `1_setup.bat` (dependencias, claves y redirección), `2_server.bat` y
   `3_restore_original_game.bat`.
+
+## Modo desarrollador
+
+Solo en el lanzador abierto desde el código (`4_launcher.bat`); las versiones publicadas no lo tienen. Activa **Developer
+mode** en la ventana de mods, al final de **Ajustes**. Ahí aparece una pestaña **Developer** con dos secciones, que solo
+cuentan en las partidas que alojas o juegas en solitario:
+
+- **Villain and target**: elige quiénes son el villano y el objetivo.
+- **AI player**: deja que Claude, otra IA o un script juegue en un asiento de IA.
+
+### Jugador IA
+
+La IA tiene que poder leer y escribir archivos en el PC que aloja. Dale esta sección y dile que juegue.
+
+1. Actívalo, ponle un nombre y pulsa **Jugar solo** o **Ser anfitrión**. El juego puede quedarse en
+   los menús.
+2. Alguien crea una sala con un asiento de IA y un límite de tiempo largo. Las salas asíncronas no valen.
+3. La IA entra en la sala y su nombre aparece allí con «(IA)». Luego la partida empieza como siempre.
+
+Todo pasa por dos archivos en `%APPDATA%\CrimeSightRevival\data\ai_player`. El servidor los mira una vez por segundo.
+
+En un servidor dedicado con página de administración, actívalo ahí, en **AI player** (tras un reinicio vuelve a estar
+apagado). Los archivos están en la carpeta `ai_player` de la carpeta de datos del servidor.
+
+**`board.json`** (lo lee la IA) se reescribe cada vez que algo cambia. `phase` dice qué está pasando:
+
+| `phase` | Qué hacer |
+|---|---|
+| `no room` | `rooms` tiene las salas en las que puede entrar |
+| `waiting for the match` | esperar |
+| `orders` | dar las órdenes del turno antes de `answer_before` |
+| `wait` | el turno se está jugando |
+| `deduction` | acusar a alguien (60 segundos) |
+| `ended` | `villain`, `target` y `winner` |
+
+`people` tiene los jugadores que hay en la sala, así la IA sabe cuándo se va alguien. Tras una revancha, `phase` pasa
+de `ended` a `waiting for the match`.
+
+Solo tiene lo que sabe el rol de ese asiento. `characters` tiene los seis personajes (del 0 al 5) y, en `options`, todas
+las órdenes que la IA puede dar a cada uno en ese turno. `history` tiene lo que hizo cada uno en los turnos anteriores.
+`reply` dice si se aceptó el último `orders.json` y, si no, por qué.
+
+**`orders.json`** (lo escribe la IA) lleva un mensaje cada vez:
+
+```json
+{"room": "000001"}
+{"turn": 3, "orders": [{"character": 2, "option": "search:31:3"}], "final": false}
+{"turn": 3, "orders": [{"character": 2, "option": "move:14"}], "accuse": 4, "final": true}
+{"turn": 10, "accuse": 4}
+{"leave": true}
+```
+
+- Hasta `orders_allowed` órdenes, cada una para un personaje distinto, con una opción copiada de `options`.
+- Puede mandar órdenes las veces que quiera: cuentan las últimas válidas. **Mejor mandar pronto unas buenas y luego
+  mejorarlas.** El turno espera hasta que `final` sea true o se acabe el tiempo, y entonces se juegan las últimas. Si no
+  mandó ninguna, las da la IA normal. Una lista vacía significa no dar órdenes.
+- El bando de Sherlock puede mandar `accuse` en cualquier turno: es su sospechoso si no contesta a tiempo en la
+  deducción final. En la fase `deduction`, la acusación no se puede cambiar.
+
+| Opción | Qué hace |
+|---|---|
+| `move:SQUARE` | ir allí. `run` es true si tiene que correr, lo que parece sospechoso. `distance` tiene los pasos desde esa casilla hasta cada personaje, del 0 al 5, donde está ahora |
+| `search:SQUARE:FURNITURE` | registrar ese mueble |
+| `pick:SQUARE:ITEM` | recoger ese objeto del suelo |
+| `heal:SQUARE:CHARACTER`, `feed:SQUARE:CHARACTER` | usar una medicina en alguien de esa casilla, o darle comida. Solo funciona si se queda allí |
+| `spray:SQUARE:SPRAYED` | ir a una casilla y rociar la de al lado |
+| `attack:SQUARE:ID` | atacar a un perro salvaje o al traidor |
+| `fix_gas:SQUARE:LEAK` | arreglar una fuga de gas |
+| `break_fusebox:SQUARE:FURNITURE` | Moriarty: romper una caja de fusibles (a oscuras desde el turno siguiente) |
+| `fix_light:SQUARE:FURNITURE` | bando de Sherlock, a oscuras: devolver la luz |
+| `open_passage:SQUARE:PASSAGE` | abrir un pasadizo secreto que alguien haya encontrado |
+| `assail` | Moriarty: el villano va a por el objetivo |
+
+El número de una casilla es `x * 10 + z`, y `rooms` dice qué casillas tiene cada sala. Las reglas son las de siempre: si
+los dos bandos dan órdenes al mismo personaje, gana Moriarty, y los personajes sin órdenes actúan por su cuenta.
 
 ## Cómo funciona por dentro
 
