@@ -29,7 +29,9 @@ dentro: comida, un arma, medicamentos, notas u otros objetos.
 - A oscuras, **estar en la misma habitación no basta**: para impedir el asesinato hay que estar **en la
   misma área** que el objetivo.
 - La luz vuelve sola, o antes si alguien **repara** otra caja de fusibles.
-- Si el bando de Sherlock llega primero a una caja, puede **protegerla** para que nadie la manipule.
+- Moriarty solo puede romper las cajas que se encuentran con una **orden de Moriarty o de Irene**. Cualquier otra,
+  también si el personaje que la encuentra actuaba por su cuenta, queda **protegida** el resto de la partida. Moriarty
+  ve en ella que está protegida; al bando de Sherlock no se le dice. Una caja protegida aún sirve para devolver la luz.
 - Las **áreas del exterior** (patios) no se oscurecen: son un buen refugio durante un apagón.
 
 ## Fuga de gas

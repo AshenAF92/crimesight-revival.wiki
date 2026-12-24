@@ -11,8 +11,8 @@
   see properly.
 - **Watch hunger and injuries.** A character in critical condition doesn't count as a witness. Handing out
   food and medicine matters as much as chasing the villain.
-- **Look for fuse boxes early.** If you get there before Moriarty, you can protect them and prevent a
-  blackout.
+- **Look for fuse boxes early.** The ones found before Moriarty or Irene get to them are protected, so
+  they can't cause a blackout.
 - **In a blackout, stick to the target**, in their very area, or head outdoors (if the scenario has an
   outdoor area), which doesn't go dark.
 - **Watch who gets fatigued.** A fatigued character who still moves 3 areas is controlled by Moriarty: he

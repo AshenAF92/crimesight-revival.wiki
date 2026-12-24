@@ -87,7 +87,7 @@ the AI can give each one this turn. `history` has what everyone did in the turns
 | `spray:SQUARE:SPRAYED` | go to a square and spray the one next to it |
 | `attack:SQUARE:ID` | attack a wild dog or the traitor |
 | `fix_gas:SQUARE:LEAK` | fix a gas leak |
-| `break_fusebox:SQUARE:FURNITURE` | Moriarty: break a fuse box (dark from the next turn) |
+| `break_fusebox:SQUARE:FURNITURE` | Moriarty: break a fuse box that isn't protected (dark from the next turn) |
 | `fix_light:SQUARE:FURNITURE` | Sherlock's side, in the dark: bring the light back |
 | `open_passage:SQUARE:PASSAGE` | open a secret passage someone found |
 | `assail` | Moriarty: the villain goes for the target |

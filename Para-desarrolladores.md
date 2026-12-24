@@ -88,7 +88,7 @@ las órdenes que la IA puede dar a cada uno en ese turno. `history` tiene lo que
 | `spray:SQUARE:SPRAYED` | ir a una casilla y rociar la de al lado |
 | `attack:SQUARE:ID` | atacar a un perro salvaje o al traidor |
 | `fix_gas:SQUARE:LEAK` | arreglar una fuga de gas |
-| `break_fusebox:SQUARE:FURNITURE` | Moriarty: romper una caja de fusibles (a oscuras desde el turno siguiente) |
+| `break_fusebox:SQUARE:FURNITURE` | Moriarty: romper una caja de fusibles que no esté protegida (a oscuras desde el turno siguiente) |
 | `fix_light:SQUARE:FURNITURE` | bando de Sherlock, a oscuras: devolver la luz |
 | `open_passage:SQUARE:PASSAGE` | abrir un pasadizo secreto que alguien haya encontrado |
 | `assail` | Moriarty: el villano va a por el objetivo |

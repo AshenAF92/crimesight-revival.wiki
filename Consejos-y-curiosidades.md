@@ -10,8 +10,8 @@
 - **Nunca dejes a nadie solo.** Un personaje acompañado no puede morir mientras el acompañante vea bien.
 - **Vigila el hambre y las heridas.** Un personaje en estado crítico no sirve de testigo. Repartir comida
   y medicamentos es tan importante como perseguir al asesino.
-- **Busca las cajas de fusibles pronto.** Si llegas antes que Moriarty, puedes protegerlas y evitar el
-  apagón.
+- **Busca las cajas de fusibles pronto.** Las que se encuentran antes que Moriarty o Irene quedan
+  protegidas y no pueden causar un apagón.
 - **En un apagón, pegaos al objetivo**, en su misma área, o salid al exterior (si el escenario lo tiene), que no se oscurece.
 - **Mira quién se cansa.** Un personaje fatigado que aun así se mueve 3 áreas está controlado por
   Moriarty: él puede forzarlo, tú no.

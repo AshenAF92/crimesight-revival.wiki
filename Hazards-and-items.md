@@ -28,7 +28,9 @@ food, a weapon, medicine, notes or other items.
 - In the dark, **being in the same room isn't enough**: to stop the murder, someone has to be **in the same
   area** as the target.
 - The lights come back on their own, or sooner if someone **repairs** another fuse box.
-- If Sherlock's side reaches a fuse box first, they can **protect** it so nobody can tamper with it.
+- Moriarty can only break the fuse boxes found by an **order from Moriarty or Irene**. Any other one, also if the
+  character who found it was acting on their own, is **protected** for the rest of the match. Moriarty sees "Fuse Box
+  (Protected)" on it; Sherlock's side isn't told. A protected one can still be used to bring the lights back.
 - **Outdoor areas** (courtyards) don't go dark: they're a good refuge during a blackout.
 
 ## Gas leaks
