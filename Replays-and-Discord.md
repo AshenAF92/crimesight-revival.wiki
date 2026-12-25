@@ -13,6 +13,8 @@ The Results screen's **Replay** button works again too.
   to delete it.
 - In the viewer, the arrows change the turn, **Switch Ping Display** shows or hides everyone's orders and
   **Quit** goes back. With a controller: the D-pad and X.
+- On the last turn, **the knife button** (where the right arrow was) shows how the match ended: the murder, or
+  Sherlock stopping it. Matches that end by forfeit don't have it.
 - **As it was played:** each replay shows its match with the 3D models, animations and new characters
   (names, lines and portraits) it had, not the mods you have on now. A match on a custom scenario keeps
   that scenario too, as it was: someone else's, or yours after you change it.

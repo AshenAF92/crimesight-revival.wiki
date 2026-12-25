@@ -92,7 +92,7 @@ tu mando justo delante de su texto (**B** no lleva).
 | Ajustes del sistema en una partida asíncrona | **Y** Salir por ahora |
 | Selección de personajes | **Start** guarda (anfitrión), **B** cancela, **LB / RB** cambian de página |
 | Lista de repeticiones | **Cruceta arriba / abajo** repetición siguiente / anterior, **cruceta izquierda / derecha** la repetición, su candado o su Eliminar, **Start** confirma la eliminación, **B** cierra |
-| Viendo una repetición | **Cruceta izquierda / derecha** turno anterior / siguiente, **X** Cambiar visualización de indicador, **B** Abandonar |
+| Viendo una repetición | **Cruceta izquierda / derecha** turno anterior / siguiente (en el último, **derecha** muestra el final), **X** Cambiar visualización de indicador, **B** Abandonar |
 | Mods de una sala (antes de entrar) | **Start** descarga y entra, **B** no entra |
 | Votación de rendición de tu compañero | **Start** sí, **B** no |
 | Rueda de ajustes (la llave inglesa en la partida) | **Cruceta arriba** |

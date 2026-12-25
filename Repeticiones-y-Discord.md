@@ -13,6 +13,8 @@ del propio juego. El botón **Repetición** de la pantalla de resultados tambié
   las 10 últimas. Quítale el candado para borrarla.
 - En el visor, las flechas cambian de turno, **Cambiar visualización de indicador** muestra u oculta las
   órdenes de todos y **Abandonar** vuelve. Con mando: la cruceta y X.
+- En el último turno, **el botón del cuchillo** (donde estaba la flecha derecha) muestra cómo acabó la partida: el
+  asesinato, o Sherlock impidiéndolo. Las partidas que acaban por abandono no lo tienen.
 - **Tal como se jugó:** cada repetición muestra su partida con los modelos 3D, las animaciones y los
   personajes nuevos (nombres, frases y retratos) que tenía, no los mods que tengas puestos ahora. Una
   partida en un escenario propio también lo guarda tal como era: el de otro jugador, o el tuyo aunque lo

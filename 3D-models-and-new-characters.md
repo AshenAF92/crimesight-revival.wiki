@@ -16,6 +16,8 @@ Give the characters your own 3D models and animations from **Mods → Models**.
 - **Your own animations:** replace any character's idle, walk or run with an `.fbx` or `.glb` animation
   (for example from Mixamo), on the game's models or yours.
 - Transparent materials (glass, lenses…) stay see-through, in `.fbx` models too.
+- The villain's eyes turn red like the originals' if the model's eyes are a separate material or mesh with
+  "eye" or "iris" in its name (EyeWhite, EyeIris…).
 - For a perfect fit, the launcher makes one skeleton per character from your copy of the game. The
   `README.txt` in the models folder explains how to use it in Blender.
 - **Shared with the room:** everyone in a room sees the models of everyone in it. When two players change

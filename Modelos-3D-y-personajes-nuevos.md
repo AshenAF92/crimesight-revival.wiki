@@ -16,6 +16,8 @@ Pon a los personajes tus propios modelos 3D y animaciones desde **Mods → Model
 - **Tus propias animaciones:** sustituye el reposo, el andar o el correr de cualquier personaje por una
   animación `.fbx` o `.glb` (por ejemplo de Mixamo), en los modelos del juego o en los tuyos.
 - Los materiales transparentes (cristal, lentes…) mantienen su transparencia, también en los modelos `.fbx`.
+- Los ojos del asesino se vuelven rojos como los de los originales si los del modelo son un material o una
+  malla aparte con «eye» o «iris» en el nombre (EyeWhite, EyeIris…).
 - Para que encajen perfectos, el lanzador crea un esqueleto por personaje a partir de tu copia del juego. El
   `README.txt` de la carpeta de modelos explica cómo usarlo en Blender.
 - **Se comparten con la sala:** en una sala todos ven los modelos de todos los que están en ella. Si dos

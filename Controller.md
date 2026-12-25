@@ -91,7 +91,7 @@ right in front of its text (**B** has none).
 | System Settings in an async match | **Y** Leave for now |
 | Character Selection | **Start** saves (host), **B** cancels, **LB / RB** change page |
 | Replays list | **D-pad up / down** next / previous replay, **D-pad left / right** the replay, its lock or its Delete, **Start** confirms deleting, **B** closes |
-| Watching a replay | **D-pad left / right** previous / next turn, **X** Switch Ping Display, **B** Quit |
+| Watching a replay | **D-pad left / right** previous / next turn (on the last one, **right** plays the ending), **X** Switch Ping Display, **B** Quit |
 | A room's mods (before joining) | **Start** downloads and joins, **B** doesn't join |
 | Teammate's forfeit vote | **Start** yes, **B** no |
 | Settings cog (the wrench in the match) | **D-pad up** |
