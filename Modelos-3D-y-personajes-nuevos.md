@@ -11,6 +11,8 @@ Pon a los personajes tus propios modelos 3D y animaciones desde **Mods → Model
   MMD…) se ajustan solos, y en ellos se ven las animaciones del juego.
 - La fila de cada personaje también muestra los modelos de **Sherlock** y **Moriarty** del juego, y la del
   **Traidor** admite el modelo de la **Superviviente**. Cada fila solo muestra los modelos que le van.
+- **Sherlock** y **Moriarty** también tienen su propia fila: sus escenas, diálogos e imágenes usan el modelo nuevo.
+  En las escenas 3D pone las caras del original si el modelo trae sus propias expresiones (shape keys).
 - Un personaje con el modelo de otro mantiene las proporciones de ese modelo, y lo que sujeta se queda en
   sus manos.
 - **Tus propias animaciones:** sustituye el reposo, el andar o el correr de cualquier personaje por una

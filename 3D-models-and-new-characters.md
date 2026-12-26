@@ -11,6 +11,8 @@ Give the characters your own 3D models and animations from **Mods → Models**.
   fitted automatically, and the game's animations play on them.
 - Every character's row also lists the game's **Sherlock** and **Moriarty** models, and the **Traitor** can
   wear the **Survivor** model. Each row only lists the models that fit it.
+- **Sherlock** and **Moriarty** have their own rows too: their scenes, lines and pictures use the new model.
+  In the 3D scenes it makes the original's faces if the model has expressions (face shapes) of its own.
 - A character wearing another character's model keeps that model's proportions, and what they hold stays in
   its hands.
 - **Your own animations:** replace any character's idle, walk or run with an `.fbx` or `.glb` animation
